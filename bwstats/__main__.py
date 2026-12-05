@@ -1,0 +1,77 @@
+"""Command line: python -m bwstats <command> [options]"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import logging
+import os
+from pathlib import Path
+
+from . import crawl, pipeline, store
+from .http import PoliteClient
+
+BASE_URL = "https://www.statsbots.org.bw/"
+
+
+def main(argv: list[str] | None = None) -> None:
+    p = argparse.ArgumentParser(prog="bwstats", description="Statistics Botswana PDFs -> versioned open data")
+    p.add_argument("--data-dir", default="data", help="where raw PDFs, the DuckDB file and exports live")
+    p.add_argument("--base-url", default=BASE_URL)
+    p.add_argument("-v", "--verbose", action="store_true")
+    sub = p.add_subparsers(dest="cmd", required=True)
+
+    r = sub.add_parser("run", help="crawl, download, extract and export")
+    r.add_argument("--max-pages", type=int, default=400, help="HTML pages to crawl at most")
+    r.add_argument("--max-files", type=int, default=None, help="limit downloads (useful for a first test)")
+    r.add_argument("--delay", type=float, default=1.5, help="seconds between requests")
+
+    sub.add_parser("discover", help="only list PDF links found (no downloads)")
+
+    i = sub.add_parser("ingest", help="register PDFs from a local folder, then extract and export")
+    i.add_argument("folder")
+
+    sub.add_parser("export", help="re-write Parquet/CSV outputs from the warehouse")
+
+    a = p.parse_args(argv)
+    logging.basicConfig(level=logging.INFO if a.verbose else logging.WARNING, format="%(levelname)s %(message)s")
+
+    data_dir = Path(a.data_dir)
+    data_dir.mkdir(parents=True, exist_ok=True)
+    con = store.connect(data_dir / "bwstats.duckdb")
+    try:
+        _run(a, con, data_dir)
+    finally:
+        con.close()
+
+
+def _run(a, con, data_dir: Path) -> None:
+    report: dict = {}
+
+    if a.cmd in ("run", "discover"):
+        client = PoliteClient(a.base_url, delay=getattr(a, "delay", 1.5), contact=os.environ.get("BWSTATS_CONTACT"))
+        links = crawl.discover(client, max_pages=getattr(a, "max_pages", 400))
+        report["pdf_links_found"] = len(links)
+        if a.cmd == "discover":
+            for link in links:
+                print(link.url)
+            return
+        if a.max_files:
+            links = links[: a.max_files]
+        report["download"] = pipeline.download_all(con, client, links, data_dir)
+    elif a.cmd == "ingest":
+        report["ingest"] = pipeline.ingest_dir(con, Path(a.folder), data_dir)
+
+    if a.cmd in ("run", "ingest"):
+        report["extract"] = pipeline.extract_pending(con, data_dir)
+
+    written = store.export(con, data_dir / "open")
+    report["exported_files"] = len(written)
+    report["warehouse"] = dict(zip(
+        ["files", "versions", "cells"],
+        con.execute("SELECT (SELECT count(DISTINCT url) FROM files), (SELECT count(*) FROM files), (SELECT count(*) FROM cells)").fetchone()))
+    print(json.dumps(report, indent=2))
+
+
+if __name__ == "__main__":
+    main()
