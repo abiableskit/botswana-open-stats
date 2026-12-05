@@ -27,6 +27,9 @@ DEFAULT_SEEDS = [
 
 # Paths that never lead to publications; skipping them keeps the crawl small.
 SKIP_PREFIXES = ("/user", "/search", "/contact", "/terms-use", "/admin", "/node/add", "/filter")
+# The site also has relative links such as href="terms-use", which resolve under every section
+# (/document-groups/terms-use, ...) and all return 404. Skip those path segments wherever they appear.
+SKIP_SEGMENTS = {"user", "search", "contact", "terms-use", "admin", "filter"}
 SKIP_EXT = (".jpg", ".jpeg", ".png", ".gif", ".svg", ".zip", ".doc", ".docx", ".css", ".js")
 
 
@@ -43,13 +46,16 @@ def _clean(url: str) -> str:
     return urldefrag(url)[0]
 
 
-def discover(client: PoliteClient, seeds: list[str] | None = None, max_pages: int = 400) -> list[FileLink]:
+def discover(client: PoliteClient, seeds: list[str] | None = None, max_pages: int = 400,
+             max_files: int | None = None) -> list[FileLink]:
+    """Crawl breadth-first. With max_files, stop as soon as that many PDF links are known,
+    so a small test run doesn't first crawl hundreds of pages."""
     seeds = seeds or DEFAULT_SEEDS
     queue = deque(_clean(urljoin(client.base_url, s)) for s in seeds)
     seen_pages: set[str] = set()
     files: dict[str, FileLink] = {}
 
-    while queue and len(seen_pages) < max_pages:
+    while queue and len(seen_pages) < max_pages and not (max_files and len(files) >= max_files):
         url = queue.popleft()
         if url in seen_pages:
             continue
@@ -80,7 +86,8 @@ def discover(client: PoliteClient, seeds: list[str] | None = None, max_pages: in
                         page_title=title,
                     )
                 continue
-            if path.startswith(SKIP_PREFIXES) or path.endswith(SKIP_EXT) or "/sites/default/files/" in path:
+            if (path.startswith(SKIP_PREFIXES) or path.endswith(SKIP_EXT) or "/sites/default/files/" in path
+                    or SKIP_SEGMENTS.intersection(path.split("/"))):
                 continue
             if href not in seen_pages:
                 queue.append(href)

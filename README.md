@@ -14,7 +14,7 @@ Statistics Botswana publishes its releases (CPI, trade, GDP, mining, labour and 
 
 ```bash
 pip install -r requirements.txt
-python -m bwstats -v run --max-files 5     # small first test against the live site
+python -m bwstats -v run --max-files 5     # small first test: stops crawling once 5 PDFs are found
 python -m bwstats -v run                   # full run
 python -m bwstats discover                 # list PDF links only
 python -m bwstats ingest path/to/pdfs      # use PDFs you already downloaded
@@ -74,6 +74,20 @@ Projects 2–4 depend on series-specific parsers (GDP, trade, mining index), the
 
 ## Known limits (v0.1)
 
-- Table extraction is generic. Complex multi-level headers and tables printed as images (scanned pages) need series-specific parsers or OCR. That is the next step for CPI and trade.
-- Series and period detection uses file names. Unusual names fall into `OTHER` or have no period. Check `catalogue.csv`.
+**Extraction**
+- Table extraction is generic: the first row of each table is taken as the header and the first column as the row label. Multi-level headers, tables that continue across pages and merged cells come out flattened or misaligned. Series-specific parsers (CPI and trade first) are the next step.
+- Tables printed as images (scanned pages) produce nothing; that needs OCR.
+- `value_num` is a best guess. Years in headers parse as numbers, footnote markers (`123*`) and ranges do not parse, and units (P million, %, index points) are not recorded. `value_raw` is always kept so values can be re-parsed.
+- A file that fails to extract is not retried automatically.
+
+**Classification**
+- Series and period come from file names and link text only. Event documents, speeches and unusual names land in `OTHER` or have no period. Fiscal years (`2024/25`) resolve to the first year. Check `catalogue.csv`.
+
+**Crawling and refreshes**
+- The crawl is breadth-first and capped at `--max-pages` (400 by default). The site holds more than that, so some releases are only found once the cap is raised.
+- The site is slow (often 10–16 s a request) and drops connections; with the 1.5 s politeness delay a first full run takes many hours. Later runs send `If-Modified-Since` and skip unchanged files, so they are much faster.
+- Change detection trusts the server's `Last-Modified` date. A file replaced without its date changing is missed until its date moves.
+- Only one run can use a warehouse at a time (DuckDB allows a single writer).
+
+**Data use**
 - Use of the data is subject to Statistics Botswana's terms of use. Credit them as the source.

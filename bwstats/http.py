@@ -48,5 +48,9 @@ class PoliteClient:
             r = self.session.get(url, timeout=self.timeout, **kw)
         finally:
             self._last = time.monotonic()
-        r.raise_for_status()
+        try:
+            r.raise_for_status()
+        except requests.HTTPError:
+            r.close()  # with stream=True the connection would otherwise stay checked out
+            raise
         return r

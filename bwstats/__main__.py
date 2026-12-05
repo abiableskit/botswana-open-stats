@@ -47,10 +47,14 @@ def main(argv: list[str] | None = None) -> None:
 
 def _run(a, con, data_dir: Path) -> None:
     report: dict = {}
+    if a.cmd in ("run", "ingest"):
+        removed = pipeline.clean_tmp(data_dir)
+        if removed:
+            logging.info("removed %d partial download(s) from an earlier interrupted run", removed)
 
     if a.cmd in ("run", "discover"):
         client = PoliteClient(a.base_url, delay=getattr(a, "delay", 1.5), contact=os.environ.get("BWSTATS_CONTACT"))
-        links = crawl.discover(client, max_pages=getattr(a, "max_pages", 400))
+        links = crawl.discover(client, max_pages=getattr(a, "max_pages", 400), max_files=getattr(a, "max_files", None))
         report["pdf_links_found"] = len(links)
         if a.cmd == "discover":
             for link in links:
