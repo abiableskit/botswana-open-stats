@@ -22,6 +22,32 @@ python -m bwstats ingest path/to/pdfs      # use PDFs you already downloaded
 
 Set `BWSTATS_CONTACT=you@example.com` so the site operators can reach you. It is added to the user agent.
 
+## The CPI series: from PDFs to a checked time series
+
+The generic extraction above turns tables into loose cells. For the Consumer Price Index the pipeline goes further:
+
+```bash
+python -m bwstats cpi            # every monthly CPI release on the prices archive page
+python -m bwstats cpi --limit 6  # the six most recent, for a quick test
+```
+
+It downloads every monthly release (versioned like any other file), reads the **CPI by tradeability** table that every
+release has carried since 2012 (all items, non-tradeables, domestic and imported tradeables, all tradeables: an index and
+an annual inflation rate for each), and checks the result three independent ways:
+
+1. **Arithmetic**: each published inflation rate must match the published index against a year earlier (within rounding).
+2. **Agreement**: each release restates about three years of months, so every restated value must match the other
+   releases. Differences are revisions, reported rather than hidden.
+3. **The agency's spreadsheets**: since mid-2024 Statistics Botswana also publishes Excel tables. Each release's PDF values
+   must be correct roundings of its own workbook, and the final series must match the newest workbook.
+
+Outputs in `data/open/series/`: `cpi_monthly` (one value per month and measure, from the latest release),
+`cpi_all_vintages` (every value as each release printed it, for revision analysis) and `cpi_checks.json` (the check report).
+
+The checks have already earned their keep: they caught a decimal-comma typo in one release (`6,0` read as 60%), an index
+value inconsistent with its own published inflation rate, and an Excel link on the website that opens the wrong month's
+tables. See `cpi_checks.json` for the current results.
+
 ## Query it
 
 ```python
@@ -64,21 +90,28 @@ This pipeline is the foundation. Each project below reads its output instead of 
 
 | # | Project | What it does | Status |
 |---|---|---|---|
-| 1 | **Open-data pipeline** (this repo) | Crawl, version and extract every Statistics Botswana release into Parquet/CSV | v0.1 working |
+| 1 | **Open-data pipeline** (this repo) | Crawl, version and extract every Statistics Botswana release into Parquet/CSV; CPI parsed into a checked monthly series | Working |
 | 2 | **Diamond-shock GDP nowcaster** | Estimate quarterly GDP before the official release, from diamond prices, mining output and trade data | Planned |
 | 3 | **Diversification map** | Apply Hausmann & Klinger's product-space method to rank non-diamond products Botswana is closest to exporting | Planned |
 | 4 | **Public debt tracker** | Track government debt against the statutory ceiling as each budget and debt release lands | Planned |
 | 5 | **Barriers to hiring** | Re-analyse the World Bank Enterprise Survey to show which obstacles hold back hiring, by sector | Planned |
 
-Projects 2–4 depend on series-specific parsers (GDP, trade, mining index), the next step for this pipeline.
+Projects 2–4 need more series-specific parsers like the CPI one (GDP, trade, mining index); trade and GDP are next.
 
 ## Known limits (v0.1)
 
 **Extraction**
-- Table extraction is generic: the first row of each table is taken as the header and the first column as the row label. Multi-level headers, tables that continue across pages and merged cells come out flattened or misaligned. Series-specific parsers (CPI and trade first) are the next step.
+- Table extraction is generic: the first row of each table is taken as the header and the first column as the row label. Multi-level headers, tables that continue across pages and merged cells come out flattened or misaligned. That is why series get their own parsers: CPI has one (above); trade and GDP are next.
 - Tables printed as images (scanned pages) produce nothing; that needs OCR.
 - `value_num` is a best guess. Years in headers parse as numbers, footnote markers (`123*`) and ranges do not parse, and units (P million, %, index points) are not recorded. `value_raw` is always kept so values can be re-parsed.
 - A file that fails to extract is not retried automatically.
+
+**CPI series**
+- Only the tradeability table is read: headline and four tradeability measures, not the twelve group indices or regions.
+- Index levels before December 2018 use the old base (September 2006 = 100). Inflation rates are comparable throughout;
+  index levels across the two bases are not.
+- The Excel cross-check covers the releases since mid-2024 (the agency's spreadsheets start then); older months are covered
+  by the arithmetic and agreement checks only.
 
 **Classification**
 - Series and period come from file names and link text only. Event documents, speeches and unusual names land in `OTHER` or have no period. Fiscal years (`2024/25`) resolve to the first year. Check `catalogue.csv`.

@@ -26,7 +26,14 @@ jobs:
           key: bwstats-data-${{ github.run_id }}
           restore-keys: bwstats-data-
       - run: python -m bwstats --data-dir data -v run
-        timeout-minutes: 320
+        timeout-minutes: 280
+        env:
+          BWSTATS_CONTACT: ${{ vars.BWSTATS_CONTACT }}
+      # Rebuild the CPI series and its checks. Release PDFs fetched above are re-checked with
+      # "modified since?", so this mostly reads what is already stored.
+      - run: python -m bwstats --data-dir data -v cpi
+        if: always()
+        timeout-minutes: 40
         env:
           BWSTATS_CONTACT: ${{ vars.BWSTATS_CONTACT }}
       - uses: actions/cache/save@v4

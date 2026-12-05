@@ -26,6 +26,11 @@ def main(argv: list[str] | None = None) -> None:
     r.add_argument("--max-files", type=int, default=None, help="limit downloads (useful for a first test)")
     r.add_argument("--delay", type=float, default=1.5, help="seconds between requests")
 
+    c = sub.add_parser("cpi", help="build the checked monthly CPI series from every CPI release")
+    c.add_argument("--limit", type=int, default=None, help="only the N most recent releases")
+    c.add_argument("--delay", type=float, default=1.5, help="seconds between requests")
+    c.add_argument("--offline", action="store_true", help="re-parse releases already downloaded (no network)")
+
     sub.add_parser("discover", help="only list PDF links found (no downloads)")
 
     i = sub.add_parser("ingest", help="register PDFs from a local folder, then extract and export")
@@ -47,6 +52,13 @@ def main(argv: list[str] | None = None) -> None:
 
 def _run(a, con, data_dir: Path) -> None:
     report: dict = {}
+    if a.cmd == "cpi":
+        from . import cpi
+        pipeline.clean_tmp(data_dir)
+        client = None if a.offline else PoliteClient(a.base_url, delay=a.delay, contact=os.environ.get("BWSTATS_CONTACT"))
+        print(json.dumps(cpi.run(con, client, data_dir, limit=a.limit), indent=2))
+        return
+
     if a.cmd in ("run", "ingest"):
         removed = pipeline.clean_tmp(data_dir)
         if removed:
