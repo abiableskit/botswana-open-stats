@@ -152,3 +152,93 @@ def test_month_words(word, num):
 def test_decimal_comma_typo(text, expected):
     padded = text + " 1.0" * 10
     assert cpi._numbers(padded)[: len(expected)] == expected
+
+
+# ---------------------------------------------------------------- spending groups
+
+WEIGHTS = [13.6, 4.3, 6.0, 17.4, 4.9, 3.4, 23.4, 6.9, 2.8, 4.6, 3.7, 9.0]  # sums to 100
+
+
+def make_group_workbook(path: Path, months=26, transport_jump_at=20, bad_contrib_month=None):
+    """Table 1 (contributions, dated columns) and Table 2 (group indices with weights), laid out like the
+    agency's workbook: year only on January rows, notes below the table."""
+    import datetime as dt
+    wb = openpyxl.Workbook()
+    t2 = wb.active
+    t2.title = "Table 2 Dec 2018=100"
+    t2.append(["", "", "TABLE 2 : CONSUMER PRICE INDEX"])
+    t2.append([])
+    t2.append(["Weights", ""] + WEIGHTS + [100.0])
+    rows = []
+    for i in range(months):
+        y, m = 2019 + i // 12, i % 12 + 1
+        g = [100 * (1 + 0.002 * (k + 1)) ** i for k in range(12)]
+        if i >= transport_jump_at:
+            g[6] *= 1.2
+        allv = sum(w * v for w, v in zip(WEIGHTS, g)) / 100
+        rows.append((f"{y}-{m:02d}", g, allv))
+        t2.append([y if m == 1 else "", ["Jan", "Feb", "Mar", "Apr", "May", "June", "July", "Aug", "Sep", "Oct",
+                                         "Nov", "Dec"][m - 1]] + g + [allv])
+    t2.append(["", "% change", 0.1])
+    t2.append(["", "", "For those using the old base"])
+    t1 = wb.create_sheet("Table 1 Dec 2018 = 100")
+    later = [r for r in rows if r[0] >= "2020-01"]
+    t1.append(["", "", "Group"] + [dt.datetime(int(m[:4]), int(m[5:]), 1) for m, _, _ in later])
+    by = {m: (g, a) for m, g, a in rows}
+    contrib = {}
+    for m, g, a in later:
+        g0, a0 = by[cpi._year_ago(m)]
+        contrib[m] = [w * (g[k] - g0[k]) / a0 for k, w in enumerate(WEIGHTS)]
+        if m == bad_contrib_month:
+            contrib[m][6] += 0.3
+    t1.append(["", 0, "ALL CPI"] + [100 * (by[m][1] / by[cpi._year_ago(m)][1] - 1) for m, _, _ in later])
+    for k, name in enumerate(cpi.GROUPS):
+        t1.append(["", k + 1, name] + [contrib[m][k] for m, _, _ in later])
+    wb.save(path)
+    return rows
+
+
+def obs_from(rows):
+    by = {m: a for m, _, a in rows}
+    return [cpi.Obs("x", "2018-12", m, "all_items", round(a, 1), round(100 * (a / by[cpi._year_ago(m)] - 1), 1))
+            for m, _, a in rows if cpi._year_ago(m) in by]
+
+
+def test_group_table_parses_with_weights_and_stops_at_notes(tmp_path):
+    rows = make_group_workbook(tmp_path / "t.xlsx")
+    weights, groups = cpi.parse_groups_xls(tmp_path / "t.xlsx")
+    assert weights["transport"] == pytest.approx(23.4)
+    assert len(groups) == 26 * 13
+    assert ("2020-06", "all_items") in {(m, g) for m, g, _ in groups}
+    res = cpi.check_groups(weights, groups)
+    assert res["compared"] == 26 and res["mismatches"] == 0
+
+
+def test_group_check_catches_a_headline_that_disagrees_with_its_groups(tmp_path):
+    make_group_workbook(tmp_path / "t.xlsx")
+    weights, groups = cpi.parse_groups_xls(tmp_path / "t.xlsx")
+    groups = [(m, g, v + 0.5 if (m, g) == ("2020-03", "all_items") else v) for m, g, v in groups]
+    res = cpi.check_groups(weights, groups)
+    assert res["mismatches"] == 1 and res["examples"][0]["month"] == "2020-03"
+
+
+def test_contributions_add_up_and_agency_table_errors_are_found(tmp_path):
+    rows = make_group_workbook(tmp_path / "t.xlsx", bad_contrib_month="2020-10")
+    weights, groups = cpi.parse_groups_xls(tmp_path / "t.xlsx")
+    published = cpi.parse_contributions_xls(tmp_path / "t.xlsx")
+    assert {m for m, _, _ in published} == {m for m, _, _ in rows if m >= "2020-01"}
+    computed = cpi.compute_contributions(weights, groups)
+    res = cpi.check_contributions(published, computed, obs_from(rows))
+    assert res["recomputed_mismatches"] == 0
+    assert res["agency_table_months_off"] == 1
+    assert res["examples"][0]["month"] == "2020-10"
+    assert res["examples"][0]["largest_gap_group"] == "transport"
+
+
+def test_a_price_jump_shows_up_in_its_group(tmp_path):
+    rows = make_group_workbook(tmp_path / "t.xlsx", transport_jump_at=20)
+    weights, groups = cpi.parse_groups_xls(tmp_path / "t.xlsx")
+    c = {(m, g): v for m, g, v in cpi.compute_contributions(weights, groups)}
+    month = rows[20][0]
+    top = max(cpi.GROUPS, key=lambda g: c[(month, g)])
+    assert top == "transport" and c[(month, "transport")] > 4  # 23.4% weight x 20% jump

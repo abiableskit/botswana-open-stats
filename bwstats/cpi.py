@@ -37,6 +37,10 @@ log = logging.getLogger(__name__)
 ARCHIVE_PATH = "/publication-by-sector/111"  # "Prices" publications, newest first
 
 MEASURES = ["all_items", "non_tradeables", "domestic_tradeables", "imported_tradeables", "all_tradeables"]
+# The twelve spending groups, in the order of the agency's Table 1 and Table 2.
+GROUPS = ["food", "alcohol_tobacco", "clothing_footwear", "housing_utilities", "furnishing_household",
+          "health", "transport", "communication", "recreation_culture", "education", "restaurants_hotels",
+          "miscellaneous"]
 
 _MONTH = {m: i for i, m in enumerate(
     ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], start=1)}
@@ -200,6 +204,15 @@ def parse_release_xls(path: str | Path) -> list[tuple[str, str, float, float | N
 
 def _sheet_rows(path: Path):
     """Rows of the tradeability sheet (the one whose header mentions imported tradeables)."""
+    for name, rows in _sheets(path):
+        head = " ".join(str(c) for r in rows[:10] for c in r if c not in (None, "")).lower()
+        if "imported" in head and "inflation" in head and "2018" in (name + head):
+            return rows
+    return []
+
+
+def _sheets(path: Path) -> list[tuple[str, list[list]]]:
+    path = Path(path)
     if path.suffix.lower() == ".xlsx":
         import openpyxl
         wb = openpyxl.load_workbook(path, read_only=True, data_only=True)
@@ -208,10 +221,76 @@ def _sheet_rows(path: Path):
         import xlrd
         wb = xlrd.open_workbook(str(path))
         sheets = [(sh.name, [sh.row_values(r) for r in range(sh.nrows)]) for sh in wb.sheets()]
-    for name, rows in sheets:
-        head = " ".join(str(c) for r in rows[:10] for c in r if c not in (None, "")).lower()
-        if "imported" in head and "inflation" in head and "2018" in (name + head):
-            return rows
+    return sheets
+
+
+def _num(v) -> float | None:
+    if isinstance(v, bool) or v in (None, ""):
+        return None
+    if isinstance(v, (int, float)):
+        return float(v)
+    try:
+        return float(str(v).replace(",", "").strip())
+    except ValueError:
+        return None
+
+
+def parse_groups_xls(path: str | Path) -> tuple[dict[str, float], list[tuple[str, str, float]]]:
+    """Table 2 of the agency's workbook: the index for each of the twelve spending groups and all items, every
+    month since 2003, with each group's weight in the basket. Returns (weights, [(month, group, index)])."""
+    for name, rows in _sheets(Path(path)):
+        if not name.lower().replace(" ", "").startswith("table2"):
+            continue
+        weights, out, year, started = {}, [], None, False
+        for r in rows:
+            r = list(r) + [None] * 16
+            if str(r[0]).strip().lower().startswith("weight"):
+                weights = {g: _num(v) for g, v in zip(GROUPS + ["all_items"], r[2:15])}
+                continue
+            y = _num(r[0])
+            if y and 1990 < y < 2100:
+                year = int(y)
+            mon = _month_num(str(r[1] or "").strip().rstrip(".")) if r[1] else None
+            vals = [_num(v) for v in r[2:15]]
+            if year and mon and vals[-1]:
+                started = True
+                month = f"{year}-{mon:02d}"
+                out.extend((month, g, v) for g, v in zip(GROUPS + ["all_items"], vals) if v)  # 0 = not published
+            elif started and r[2] not in (None, "") and _num(r[2]) is None:
+                break  # notes below the table
+        return weights, out
+    return {}, []
+
+
+def _excel_month(v) -> str | None:
+    import datetime as dt
+    if isinstance(v, dt.datetime):
+        return v.strftime("%Y-%m")
+    n = _num(v)
+    if n and 20000 < n < 80000:  # an Excel date serial
+        return (dt.date(1899, 12, 30) + dt.timedelta(days=int(n))).strftime("%Y-%m")
+    return None
+
+
+def parse_contributions_xls(path: str | Path) -> list[tuple[str, str, float]]:
+    """Table 1: how many percentage points of annual inflation each group contributed, by month."""
+    for name, rows in _sheets(Path(path)):
+        if not name.lower().replace(" ", "").startswith("table1"):
+            continue
+        months, out = None, []
+        for r in rows:
+            if any(str(c).strip().lower() == "group" for c in r if c is not None):
+                col = [str(c).strip().lower() for c in r].index("group")
+                months = [(i, _excel_month(v)) for i, v in enumerate(r) if i > col and _excel_month(v)]
+                continue
+            if months is None:
+                continue
+            k = _num(r[col - 1]) if col else None
+            if k is None or not 0 <= k <= 12:
+                continue
+            g = "all_items" if k == 0 else GROUPS[int(k) - 1]
+            out.extend((m, g, _num(r[i])) for i, m in months if _num(r[i]) is not None)
+        return out
     return []
 
 
@@ -280,6 +359,79 @@ def check_against_xls(obs: list[Obs], xls_rows: list[tuple], label: str) -> dict
                 mismatches.append({"workbook": label, "month": o.month, "measure": o.measure,
                                    "field": name, "pdf": pdf_v, "excel": round(xls_v, 3)})
     return {"compared": compared, "mismatches": len(mismatches), "examples": mismatches[:10]}
+
+
+def check_groups(weights: dict, groups: list[tuple], from_month: str = "2019-01", tol: float = 0.01) -> dict:
+    """The all-items index is the weighted average of the twelve group indices (since the December 2018 base;
+    older months were rebased, so the identity doesn't hold for them). Recomputing it is a check that the
+    group table, its weights and the headline agree."""
+    by: dict[str, dict] = {}
+    for m, g, v in groups:
+        by.setdefault(m, {})[g] = v
+    w = {g: weights.get(g) for g in GROUPS}
+    compared, mism, worst = 0, [], 0.0
+    if not all(w.values()):
+        return {"compared": 0, "mismatches": 0, "max_difference": None, "examples": []}
+    total = sum(w.values())
+    for m in sorted(by):
+        row = by[m]
+        if m < from_month or "all_items" not in row or not all(g in row for g in GROUPS):
+            continue
+        implied = sum(w[g] * row[g] for g in GROUPS) / total
+        d = abs(implied - row["all_items"])
+        compared += 1
+        worst = max(worst, d)
+        if d > tol:
+            mism.append({"month": m, "published": row["all_items"], "from_groups": round(implied, 4)})
+    return {"compared": compared, "mismatches": len(mism), "max_difference": round(worst, 5), "examples": mism[:10]}
+
+
+def _year_ago(month: str) -> str:
+    y, m = month.split("-")
+    return f"{int(y) - 1}-{m}"
+
+
+def compute_contributions(weights: dict, groups: list[tuple], from_month: str = "2020-01") -> list[tuple]:
+    """Percentage points of annual inflation from each group: weight x (index now - index a year ago) divided by
+    the all-items index a year ago. These add up to headline inflation exactly whenever the all-items index is the
+    weighted average of the groups (both months on the December 2018 base, so from January 2020)."""
+    idx = {(m, g): v for m, g, v in groups}
+    total = sum(weights.get(g) or 0 for g in GROUPS)
+    out = []
+    for m in sorted({m for m, _, _ in groups}):
+        a = _year_ago(m)
+        if m < from_month or (a, "all_items") not in idx or not all((m, g) in idx and (a, g) in idx for g in GROUPS):
+            continue
+        den = idx[(a, "all_items")] * total / 100
+        out.extend((m, g, weights[g] * (idx[(m, g)] - idx[(a, g)]) / den) for g in GROUPS)
+    return out
+
+
+def check_contributions(published: list[tuple], computed: list[tuple], final: list[Obs], tol: float = 0.06) -> dict:
+    """Recomputed contributions must add up to the PDF inflation rate, and the agency's own contribution table
+    (Table 1) is compared with them group by group."""
+    pdf = {o.month: o.inflation for o in final if o.measure == "all_items" and o.inflation is not None}
+    comp: dict[str, float] = {}
+    for m, g, v in computed:
+        comp[m] = comp.get(m, 0.0) + v
+    pub = {(m, g): v for m, g, v in published}
+    pub_sum: dict[str, float] = {}
+    for (m, g), v in pub.items():
+        if g != "all_items":
+            pub_sum[m] = pub_sum.get(m, 0.0) + v
+    recomputed_bad = [m for m in comp if m in pdf and abs(comp[m] - pdf[m]) > tol]
+    table_bad = []
+    for m in sorted(pub_sum):
+        if m in comp and abs(pub_sum[m] - comp[m]) > tol:
+            worst = max(GROUPS, key=lambda g: abs(pub.get((m, g), 0) - next(v for mm, gg, v in computed if mm == m and gg == g)))
+            table_bad.append({"month": m, "inflation": pdf.get(m), "table_sum": round(pub_sum[m], 3),
+                              "recomputed_sum": round(comp[m], 3), "largest_gap_group": worst})
+    return {"months": len([m for m in comp if m in pdf]), "recomputed_mismatches": len(recomputed_bad),
+            "agency_table_months_off": len(table_bad),
+            "agency_table_largest_gap": max((abs(x["table_sum"] - x["recomputed_sum"]) for x in table_bad), default=0.0),
+            "agency_table_first_off": table_bad[0]["month"] if table_bad else None,
+            "agency_table_last_off": table_bad[-1]["month"] if table_bad else None,
+            "examples": table_bad[:10]}
 
 
 def latest_values(obs: list[Obs]) -> list[Obs]:
@@ -357,9 +509,15 @@ def run(con, client, data_dir: Path, limit: int | None = None) -> dict:
         same_release["mismatches"] += res["mismatches"]
         same_release["examples"] += res["examples"][: 10 - len(same_release["examples"])]
         if newest is None or r.period > newest[0]:
-            newest = (r.period, xrows)
+            newest = (r.period, xrows, dest)
 
     final = latest_values(obs)
+    # Group indices and contributions come from the newest workbook, which carries their full history.
+    weights, groups, contrib, published_contrib = {}, [], [], []
+    if newest is not None:
+        weights, groups = parse_groups_xls(newest[2])
+        published_contrib = parse_contributions_xls(newest[2])
+        contrib = compute_contributions(weights, groups)
     report = {
         "releases_found": len(releases),
         "releases_parsed": len(parsed),
@@ -374,20 +532,29 @@ def run(con, client, data_dir: Path, limit: int | None = None) -> dict:
             "pdf_vs_same_release_excel": same_release,
             "series_vs_newest_excel": (check_against_xls(final, newest[1], newest[0]) | {"workbook": newest[0]})
             if newest else None,
+            "groups_add_up_to_headline": check_groups(weights, groups),
+            "contributions_add_up_to_inflation": check_contributions(published_contrib, contrib, final),
         },
+        "group_weights": weights,
     }
-    _publish(final, obs, report, data_dir / "open" / "series")
+    _publish(final, obs, report, data_dir / "open" / "series", groups, contrib)
     return report
 
 
-def _publish(final: list[Obs], obs: list[Obs], report: dict, out: Path) -> None:
+def _publish(final: list[Obs], obs: list[Obs], report: dict, out: Path, groups: list[tuple] = (),
+             contrib: list[tuple] = ()) -> None:
     import pyarrow as pa
     import pyarrow.csv as pacsv
     import pyarrow.parquet as pq
 
     out.mkdir(parents=True, exist_ok=True)
-    for name, rows in (("cpi_monthly", final), ("cpi_all_vintages", obs)):
-        table = pa.Table.from_pylist([asdict(o) for o in rows])
+    tables = [("cpi_monthly", [asdict(o) for o in final]), ("cpi_all_vintages", [asdict(o) for o in obs])]
+    if groups:
+        tables.append(("cpi_groups", [{"month": m, "group": g, "index": v} for m, g, v in groups]))
+    if contrib:
+        tables.append(("cpi_contributions", [{"month": m, "group": g, "points": v} for m, g, v in contrib]))
+    for name, rows in tables:
+        table = pa.Table.from_pylist(rows)
         pq.write_table(table, out / f"{name}.parquet")
         pacsv.write_csv(table, out / f"{name}.csv")
     (out / "cpi_checks.json").write_text(json.dumps(report, indent=2))

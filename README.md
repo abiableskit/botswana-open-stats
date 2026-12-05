@@ -33,20 +33,32 @@ python -m bwstats cpi --limit 6  # the six most recent, for a quick test
 
 It downloads every monthly release (versioned like any other file), reads the **CPI by tradeability** table that every
 release has carried since 2012 (all items, non-tradeables, domestic and imported tradeables, all tradeables: an index and
-an annual inflation rate for each), and checks the result three independent ways:
+an annual inflation rate for each), adds the twelve spending-group indices, their weights and the agency's contribution
+table from the newest workbook, and checks the result five independent ways:
 
 1. **Arithmetic**: each published inflation rate must match the published index against a year earlier (within rounding).
 2. **Agreement**: each release restates about three years of months, so every restated value must match the other
    releases. Differences are revisions, reported rather than hidden.
 3. **The agency's spreadsheets**: since mid-2024 Statistics Botswana also publishes Excel tables. Each release's PDF values
    must be correct roundings of its own workbook, and the final series must match the newest workbook.
+4. **Groups add up to the headline**: since the December 2018 base, the all-items index must equal the weighted average
+   of the twelve group indices (94 months, largest gap under 0.001 index points).
+5. **Contributions add up to inflation**: each group's contribution (weight × change in its index ÷ all-items index a
+   year earlier) is recomputed and must sum to the PDF inflation rate; the agency's own contribution table is compared
+   group by group.
 
 Outputs in `data/open/series/`: `cpi_monthly` (one value per month and measure, from the latest release),
-`cpi_all_vintages` (every value as each release printed it, for revision analysis) and `cpi_checks.json` (the check report).
+`cpi_all_vintages` (every value as each release printed it, for revision analysis), `cpi_groups` (the twelve group
+indices and all items, monthly since 2003), `cpi_contributions` (percentage points of annual inflation from each group,
+recomputed, since 2020) and `cpi_checks.json` (the check report, including the group weights).
 
 The checks have already earned their keep: they caught a decimal-comma typo in one release (`6,0` read as 60%), an index
-value inconsistent with its own published inflation rate, and an Excel link on the website that opens the wrong month's
-tables. See `cpi_checks.json` for the current results.
+value inconsistent with its own published inflation rate (printed in 20 releases before it was corrected), an Excel
+link on the website that opens the wrong month's tables, and 14 months (October 2021 to July 2023) where the agency's
+contribution table doesn't add up to its own inflation rate, by up to 0.28 points. See `cpi_checks.json`.
+
+What the group data shows: in April 2026 transport prices rose 21% in one month; with transport 23.4% of the basket,
+that accounts for 5.6 of the 6.7% rise in the all-items index.
 
 ## Query it
 
@@ -90,7 +102,7 @@ This pipeline is the foundation. Each project below reads its output instead of 
 
 | # | Project | What it does | Status |
 |---|---|---|---|
-| 1 | **Open-data pipeline** (this repo) | Crawl, version and extract every Statistics Botswana release into Parquet/CSV; CPI parsed into a checked monthly series | Working |
+| 1 | **Open-data pipeline** (this repo) | Crawl, version and extract every Statistics Botswana release into Parquet/CSV; CPI parsed into a checked monthly series, with group indices and contributions | Working |
 | 2 | **Diamond-shock GDP nowcaster** | Estimate quarterly GDP before the official release, from diamond prices, mining output and trade data | Planned |
 | 3 | **Diversification map** | Apply Hausmann & Klinger's product-space method to rank non-diamond products Botswana is closest to exporting | Planned |
 | 4 | **Public debt tracker** | Track government debt against the statutory ceiling as each budget and debt release lands | Planned |
@@ -107,9 +119,14 @@ Projects 2–4 need more series-specific parsers like the CPI one (GDP, trade, m
 - A file that fails to extract is not retried automatically.
 
 **CPI series**
-- Only the tradeability table is read: headline and four tradeability measures, not the twelve group indices or regions.
-- Index levels before December 2018 use the old base (September 2006 = 100). Inflation rates are comparable throughout;
-  index levels across the two bases are not.
+- The twelve group indices and contributions come from the newest workbook, which restates their full history; the
+  PDFs' own group tables aren't parsed. Regional indices aren't published as a series yet.
+- Contributions are recomputed only from January 2020, the first month whose year-earlier index is on the December 2018
+  base; before that the group weights and indices don't add up to the headline.
+- Index levels on the older bases (September 2006 and September 2016 = 100) differ in scale. Inflation rates are
+  comparable throughout; index levels across bases are not.
+- Two releases (April and May 2013) print the table as an image. Every month they cover is restated, and checked, in
+  other releases, so the series has no gap.
 - The Excel cross-check covers the releases since mid-2024 (the agency's spreadsheets start then); older months are covered
   by the arithmetic and agreement checks only.
 
