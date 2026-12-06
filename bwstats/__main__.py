@@ -31,6 +31,11 @@ def main(argv: list[str] | None = None) -> None:
     c.add_argument("--delay", type=float, default=1.5, help="seconds between requests")
     c.add_argument("--offline", action="store_true", help="re-parse releases already downloaded (no network)")
 
+    t = sub.add_parser("trade", help="build the checked monthly merchandise trade series from every trade digest")
+    t.add_argument("--limit", type=int, default=None, help="only the N most recent digests")
+    t.add_argument("--delay", type=float, default=1.5, help="seconds between requests")
+    t.add_argument("--offline", action="store_true", help="re-parse digests already downloaded (no network)")
+
     sub.add_parser("discover", help="only list PDF links found (no downloads)")
 
     i = sub.add_parser("ingest", help="register PDFs from a local folder, then extract and export")
@@ -52,11 +57,12 @@ def main(argv: list[str] | None = None) -> None:
 
 def _run(a, con, data_dir: Path) -> None:
     report: dict = {}
-    if a.cmd == "cpi":
-        from . import cpi
+    if a.cmd in ("cpi", "trade"):
+        from . import cpi, trade
         pipeline.clean_tmp(data_dir)
         client = None if a.offline else PoliteClient(a.base_url, delay=a.delay, contact=os.environ.get("BWSTATS_CONTACT"))
-        print(json.dumps(cpi.run(con, client, data_dir, limit=a.limit), indent=2))
+        series = cpi if a.cmd == "cpi" else trade
+        print(json.dumps(series.run(con, client, data_dir, limit=a.limit), indent=2))
         return
 
     if a.cmd in ("run", "ingest"):

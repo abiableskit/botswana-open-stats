@@ -7,7 +7,7 @@ import re
 # Ordered: first match wins. Codes are stable identifiers used in the warehouse.
 SERIES_RULES: list[tuple[str, str]] = [
     ("CPI", r"consumer\s*price\s*index|\bcpi\b"),
-    ("TRADE", r"merchandise\s*trade|trade\s*statistics|\bimts\b"),
+    ("TRADE", r"merchandise\s*trade|trade\s*statistics|\bb?imts\b"),
     ("GDP", r"gross\s*domestic\s*product|\bgdp\b|national\s*accounts"),
     ("MINING_INDEX", r"mining\s*production|index\s*of\s*the\s*physical\s*volume"),
     ("FORMAL_EMPLOYMENT", r"formal\s*sector\s*employment"),
