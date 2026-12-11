@@ -48,7 +48,9 @@
   "last_quarter": "2026-Q2",
   "observations": 9543,
   "download": {
-    "offline": true
+    "new_versions": 0,
+    "unchanged": 52,
+    "failed": 0
   },
   "checks": {
     "quarters_add_up_to_year": {
