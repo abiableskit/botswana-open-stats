@@ -5,6 +5,10 @@ on:
     - cron: "17 4 * * 1"   # Mondays 06:17 Gaborone time
   workflow_dispatch:
 
+# Lets the job commit the refreshed series (published/series) back to this repository.
+permissions:
+  contents: write
+
 jobs:
   refresh:
     runs-on: ubuntu-latest
@@ -16,7 +20,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
-      - run: pytest -q
+      # "python -m" puts the repository on the import path, so the tests can import bwstats.
+      - run: python -m pytest -q
       # Keep raw PDFs and the warehouse between runs so revisions are detected and unchanged
       # files are skipped. Restore and save are separate so progress is kept even if the run
       # fails or is cut short (actions/cache on its own only saves after a successful job).
@@ -56,6 +61,20 @@ jobs:
         with:
           path: data
           key: bwstats-data-${{ github.run_id }}
+      # Publish the checked series as plain files in the repository, so other projects (such as the
+      # portfolio's Economy Monitor) can read them without an artifact token. Parquet stays in the artifact.
+      - name: Commit refreshed series
+        if: always()
+        run: |
+          if [ -d data/open/series ]; then
+            mkdir -p published/series
+            cp data/open/series/*.csv data/open/series/*.json published/series/ 2>/dev/null || true
+            git config user.name "github-actions[bot]"
+            git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+            git add published/series
+            git diff --cached --quiet || git commit -m "Refresh published series ($(date -u +%Y-%m-%d))"
+            git push
+          fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:

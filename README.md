@@ -321,3 +321,8 @@ Projects 2–4 need more series-specific parsers like the CPI, trade and GDP one
 
 **Data use**
 - Use of the data is subject to Statistics Botswana's terms of use. Credit them as the source.
+
+## Published series
+
+Every weekly run copies the checked CSV and JSON series to [`published/series/`](published/series/) and commits them, so
+they can be read straight from GitHub without running the pipeline.
