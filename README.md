@@ -1,5 +1,9 @@
 # Botswana Open Stats
 
+[![Weekly refresh](https://github.com/abiableskit/botswana-open-stats/actions/workflows/refresh.yml/badge.svg)](https://github.com/abiableskit/botswana-open-stats/actions/workflows/refresh.yml)
+
+Project page with charts, checks and how it's built: https://abiableskit.github.io/botswana-open-stats/
+
 Statistics Botswana publishes its releases (CPI, trade, GDP, mining, labour and more) mainly as PDFs. This pipeline turns them into clean, versioned, machine-readable data: Parquet and CSV files that anyone can load into Python, R, Excel or a BI tool.
 
 ## What it does
@@ -9,6 +13,42 @@ Statistics Botswana publishes its releases (CPI, trade, GDP, mining, labour and 
 3. **Extract**: pulls every table into a tidy long format: `page, table, row, column, row label, column header, raw text, parsed number`. The raw text is always kept, so nothing is lost when a number is parsed wrongly.
 4. **Classify**: tags each file with a series code (CPI, TRADE, GDP, MINING_INDEX, LABOUR, …) and a reference period (`2026-10`, `2025-Q3`, `2025`).
 5. **Publish**: writes `data/open/catalogue.{csv,parquet}`, `file_versions.{csv,parquet}` and `cells/<SERIES>.parquet`.
+
+## Use the data
+
+The weekly workflow commits the checked series to [`published/series/`](published/series). Load any file straight from GitHub:
+
+```python
+import pandas as pd, duckdb
+
+URL = "https://raw.githubusercontent.com/abiableskit/botswana-open-stats/main/published/series/"
+cpi = pd.read_csv(URL + "cpi_monthly.csv")
+
+duckdb.sql("""
+    SELECT month, inflation
+    FROM cpi
+    WHERE measure = 'all_items'
+    ORDER BY month DESC
+    LIMIT 3
+""").show()
+```
+
+| File | One row per | Columns | From | Units |
+|---|---|---|---|---|
+| `cpi_monthly` | month and measure (latest release) | release, base, month, measure, index, inflation | Jan 2009 | index; inflation in % on a year earlier |
+| `cpi_groups` | month and spending group | month, group, index | Jan 2003 | index (Dec 2018 = 100) |
+| `cpi_contributions` | month and group | month, group, points | Jan 2020 | percentage points of annual inflation |
+| `trade_monthly` | month and measure (latest digest) | release, month, measure, value | Jan 2012 | million pula; imports CIF, exports FOB |
+| `trade_exports_by_group` | month and commodity group | release, month, group, value | Jan 2012 | million pula |
+| `trade_exports_by_partner` | month and destination | month, partner, value, region | Aug 2016 | million pula; `region` is true for groupings such as SACU |
+| `gdp_quarterly` | period and measure (latest release) | release, base, period, measure, value | 2004 | million pula at constant prices; price base in `base` |
+| `*_all_vintages` | value as each release printed it | as above | | for revision analysis |
+| `*_checks.json`, `revisions*`, `nowcast.json`, `agency_errata.*` | | | | check results, revision analysis, nowcast, errors found in the agency's tables |
+
+Index levels on different bases aren't comparable, and GDP growth should only be computed within one `base`. Recent months are provisional.
+The workflow commits only when the tests and every series step have succeeded, so a failed run leaves the previous files in place.
+
+For exact package versions, install from `requirements-lock.txt`.
 
 ## Quick start
 
