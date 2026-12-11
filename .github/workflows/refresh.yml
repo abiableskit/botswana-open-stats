@@ -31,12 +31,9 @@ jobs:
           path: data
           key: bwstats-data-${{ github.run_id }}
           restore-keys: bwstats-data-
-      - run: python -m bwstats --data-dir data -v run
-        timeout-minutes: 280
-        env:
-          BWSTATS_CONTACT: ${{ vars.BWSTATS_CONTACT }}
-      # Rebuild the CPI series and its checks. Release PDFs fetched above are re-checked with
-      # "modified since?", so this mostly reads what is already stored.
+      # The series come first: each one fetches its own release pages, so publishing never waits for
+      # the slow crawl of the whole site (on 11 December the crawl alone used up its 280 minutes).
+      # Rebuild the CPI series and its checks.
       - id: cpi
         run: python -m bwstats --data-dir data -v cpi
         if: always()
@@ -61,15 +58,10 @@ jobs:
       - id: analysis
         run: python -m bwstats --data-dir data revisions && python -m bwstats --data-dir data nowcast && python -m bwstats --data-dir data errata
         if: always()
-      - uses: actions/cache/save@v4
-        if: always()
-        with:
-          path: data
-          key: bwstats-data-${{ github.run_id }}
       # Publish the checked series as plain files in the repository, so other projects (such as the
       # portfolio's Economy Monitor) can read them without an artifact token. Parquet stays in the artifact.
       # Publish only when the tests and every series step succeeded, so a failure part-way never
-      # mixes new and old files; the crawl may still time out, since its files are re-read next week.
+      # mixes new and old files.
       - name: Commit refreshed series
         if: always() && steps.tests.outcome == 'success' && steps.cpi.outcome == 'success' && steps.trade.outcome == 'success' && steps.gdp.outcome == 'success' && steps.analysis.outcome == 'success'
         run: |
@@ -82,6 +74,19 @@ jobs:
             git diff --cached --quiet || git commit -m "Refresh published series ($(date -u +%Y-%m-%d))"
             git push
           fi
+      # The full-site crawl runs last and stops itself after two hours with an interrupt, so it closes
+      # the warehouse cleanly. Its progress is cached, so each week continues where the last one stopped.
+      - name: Crawl the rest of the site (time-limited)
+        if: always()
+        run: timeout --signal=INT --kill-after=2m 120m python -m bwstats --data-dir data -v run || echo "::warning::Crawl stopped at its time limit; it continues next week."
+        timeout-minutes: 130
+        env:
+          BWSTATS_CONTACT: ${{ vars.BWSTATS_CONTACT }}
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: data
+          key: bwstats-data-${{ github.run_id }}
       - uses: actions/upload-artifact@v4
         if: always()
         with:
