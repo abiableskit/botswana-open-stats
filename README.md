@@ -122,6 +122,97 @@ What the data shows: diamonds were about 90% of exports from 2017 to 2021. They 
 January–September 2026. Non-diamond exports rose from 5.4 billion pula in 2019 to 20.5 billion in 2025, mostly copper.
 Botswana has run a trade deficit in every year since 2023.
 
+### Exports by commodity group and destination
+
+The same run also reads two more tables from each digest:
+
+- **Table 2.2, principal exports by commodity group** (copper, diamonds, machinery, soda ash, meat, live cattle, …).
+  Its column headings are printed sideways, so the text layer holds them reversed ("reppoC"), and the set of groups
+  changes over the years (copper is absent from 2017 to 2020, after the copper-nickel mines closed). The parser reads
+  each digest's own heading. Every row is checked three ways: the groups must add up to the total, the total must equal
+  Table 1.0's total exports, and diamonds must equal Table 2.3. Failing rows are left out, and a digest with more than
+  a fifth of its rows failing is left out entirely.
+- **Table 3.2A, exports by destination** for the digest's own month. A month is kept only if its total row equals
+  Table 1.0's total exports. Since mid-2024 the table is printed in percent of total exports; those shares are turned
+  into values with Table 1.0's total (listed in `partner_months_from_shares`).
+
+Outputs: `trade_exports_by_group` (`release, month, group, value`) and `trade_exports_by_partner`
+(`month, partner, value, region`; `region` marks SACU, the EU, "Rest of the World" and the total row).
+
+## Quarterly GDP
+
+```bash
+python -m bwstats gdp              # every quarterly GDP release on the national accounts page
+python -m bwstats gdp --offline    # re-parse releases already downloaded
+```
+
+The GDP parser reads Table 3 (value added by kind of economic activity at constant prices, million pula) from every
+quarterly release: 46 of 49 releases, first prints from 2014-Q2 to 2026-Q2, with history back to 2004. It keeps
+agriculture, mining and GDP. Releases up to 2020-Q4 are at 2006 prices and later ones at 2016 prices; the price base is
+read from each table's title and stored with every value, and growth is only ever computed within one base.
+
+The quarter a release covers is read from its table, not its link: one 2015 file is named for 2014, and two files
+linked as 2022-Q1 and 2022-Q2 actually hold the 2021-Q4 release, so those two quarters have no first print.
+
+Checks:
+1. **Quarters add up to the year** in the same table: 1,866 checked, 6 fail by 2–6 million pula (the 2020-Q4
+   release's 2019 GDP, and five years in the 2024-Q1 release). They are listed in `agency_errata`.
+2. **Agreement across releases** on the same base: 444 values are printed more than once and 300 of them are revised;
+   the typical GDP revision is 0.19%.
+
+Outputs: `gdp_quarterly` (latest value per period and measure, with its base), `gdp_all_vintages` (every value as each
+release printed it) and `gdp_checks.json`.
+
+## A GDP nowcast from the trade digests
+
+```bash
+python -m bwstats nowcast          # reads gdp_all_vintages and trade_all_vintages; writes nowcast.json
+```
+
+The trade digest for a quarter's last month comes out weeks before that quarter's GDP release. The nowcast estimates
+real GDP growth on a year earlier from the growth of diamond exports, other exports and imports, using each digest as
+first printed (not as later revised), so it only uses what a reader had at the time. The method was fixed before
+looking at the results: ordinary least squares, refitted every quarter on all earlier quarters (at least 12), so every
+back-test error is out of sample. The baseline is "no change": the previous quarter's growth as first published.
+
+Result over 20 test quarters (2020-Q3 to 2026-Q2): a mean absolute error of 5.3 percentage points against 8.1 for "no
+change", and closer in 11 of 20 quarters. **The 95% bootstrap interval for the gain (−0.8 to 7.1 points) includes
+zero, so the test can't yet tell the nowcast from the baseline.** Leaving out the lockdown quarters gives 4.4 against
+6.0. Its inputs are values, not volumes, so diamond prices move them as well as output.
+
+## How far first prints move
+
+```bash
+python -m bwstats revisions        # writes revisions_by_month, revisions_by_age and revisions.json
+```
+
+Because every version of every value is kept, the pipeline can measure how close a first print is to the value the
+month ends up at, and how that gap shrinks with each later release. Only months with 36 months of later releases
+count, so recent months can't look settled just because they haven't had time to move.
+
+| Series | Months | Median gap at first print | First prints within 1% | Months until 9 in 10 are within 1% |
+|---|---|---|---|---|
+| Total exports | 89 | 2.0% | 34% | 9 |
+| Imports (CIF) | 89 | 2.4% | 23% | 9 |
+| Diamond exports | 88 | 1.6% | 47% | 9 |
+| Non-diamond exports | 88 | 5.2% | 8% | 23 |
+| CPI inflation rate | 144 | 0 points | 100% | 0 |
+
+Inflation rates are never revised after publication; trade figures routinely are.
+
+## Errors in the agency's own tables
+
+```bash
+python -m bwstats errata           # reads the CPI, trade and GDP check reports; writes agency_errata.{csv,json}
+```
+
+A dated list of every place where a published table contradicts itself or another table the agency published:
+inflation rates the index doesn't support, rows that don't satisfy their identities, subtotals that aren't the sum of
+their months or quarters, a revision table that disagrees with the digests it summarises, a PDF that disagrees with its
+own spreadsheet. Each entry has the release, table, period, the printed figure, what it should be and what it was
+checked against. Rounding is below the checks' tolerances and revisions aren't errors, so neither is listed. The
+current list has 142 entries (CPI 12, trade 124, GDP 6).
+
 ## Query it
 
 ```python
@@ -164,18 +255,18 @@ This pipeline is the foundation. Each project below reads its output instead of 
 
 | # | Project | What it does | Status |
 |---|---|---|---|
-| 1 | **Open-data pipeline** (this repo) | Crawl, version and extract every Statistics Botswana release into Parquet/CSV; CPI parsed into a checked monthly series, with group indices and contributions; merchandise trade (imports, exports, diamonds) parsed and checked since 2012 | Working |
-| 2 | **Diamond-shock GDP nowcaster** | Estimate quarterly GDP before the official release, from diamond prices, mining output and trade data | Planned |
+| 1 | **Open-data pipeline** (this repo) | Crawl, version and extract every Statistics Botswana release into Parquet/CSV; CPI parsed into a checked monthly series, with group indices and contributions; merchandise trade (imports, exports, diamonds, commodity groups, destinations) parsed and checked since 2012; quarterly real GDP since 2004; revision analysis and a list of errors in the agency's tables | Working |
+| 2 | **Diamond-shock GDP nowcaster** | Estimate quarterly GDP before the official release, from diamond prices, mining output and trade data | First version: trade-only, back-tested (above); needs volumes and mining output |
 | 3 | **Diversification map** | Apply Hausmann & Klinger's product-space method to rank non-diamond products Botswana is closest to exporting | Planned |
 | 4 | **Public debt tracker** | Track government debt against the statutory ceiling as each budget and debt release lands | Planned |
 | 5 | **Barriers to hiring** | Re-analyse the World Bank Enterprise Survey to show which obstacles hold back hiring, by sector | Planned |
 
-Projects 2–4 need more series-specific parsers like the CPI and trade ones (GDP, mining index); GDP is next.
+Projects 2–4 need more series-specific parsers like the CPI, trade and GDP ones; the mining production index is next.
 
-## Known limits (v0.1)
+## Known limits
 
 **Extraction**
-- Table extraction is generic: the first row of each table is taken as the header and the first column as the row label. Multi-level headers, tables that continue across pages and merged cells come out flattened or misaligned. That is why series get their own parsers: CPI and trade have one (above); GDP is next.
+- Table extraction is generic: the first row of each table is taken as the header and the first column as the row label. Multi-level headers, tables that continue across pages and merged cells come out flattened or misaligned. That is why series get their own parsers: CPI, trade and GDP have one (above).
 - Tables printed as images (scanned pages) produce nothing; that needs OCR.
 - `value_num` is a best guess. Years in headers parse as numbers, footnote markers (`123*`) and ranges do not parse, and units (P million, %, index points) are not recorded. `value_raw` is always kept so values can be re-parsed.
 - A file that fails to extract is not retried automatically.
@@ -195,9 +286,12 @@ Projects 2–4 need more series-specific parsers like the CPI and trade ones (GD
 **Trade series**
 - Recent months are provisional. A first print can be far below the settled value (May 2020 exports by a factor of
   11), and months typically keep changing for about two years. Don't treat the last few months as final.
-- Only the headline table and the diamonds table are parsed. The commodity-group tables (2.1 and 2.2), trading
-  partners, mode of transport and transit trade are not yet published as series; their rotated column headings need
-  their own handling.
+- Exports by commodity group (Table 2.2) and destination (Table 3.2A) are parsed; imports by group (Table 2.1),
+  import origins, mode of transport and transit trade are not. Three digests' Table 2.2 headings aren't understood
+  and five are left out for failing the checks, so some years have fewer than twelve checked months. Five months'
+  destination tables have no usable total row and are left out.
+- Destinations are where goods were shipped, not where they were finally sold: most diamonds go to trading and
+  cutting centres (UAE, Belgium, India).
 - Re-exports were 1–2.5 billion pula a year until 2016 and under 0.1 billion since 2018. This looks like a change in
   how re-exports are recorded rather than a real collapse. Total exports are unaffected.
 - When a Table 1.0 row is printed with one blank cell (29 cases, all re-exports), the cell is rebuilt from the row's
@@ -208,6 +302,13 @@ Projects 2–4 need more series-specific parsers like the CPI and trade ones (GD
   is in pula rather than million pula and is rescaled; the report notes it.
 - Where one month has two uploads that are equally recent, the one listed first on the archive page is kept
   (February 2023: two "Revised" files).
+
+**GDP and the nowcast**
+- Only agriculture, mining and total GDP at constant prices are kept from Table 3; other industries, current prices
+  and the expenditure side are not parsed yet. Three early releases (2013-Q4 and two 2014-Q1 files) aren't read.
+- 2022-Q1 and 2022-Q2 have no first print: the files linked under those quarters hold the 2021-Q4 release.
+- The nowcast's record is 20 quarters, including the lockdown, and its gain over "no change" isn't statistically
+  clear yet. Its inputs are trade values, so diamond price swings move them as well as volumes.
 
 **Classification**
 - Series and period come from file names and link text only. Event documents, speeches and unusual names land in `OTHER` or have no period. Fiscal years (`2024/25`) resolve to the first year. Check `catalogue.csv`.

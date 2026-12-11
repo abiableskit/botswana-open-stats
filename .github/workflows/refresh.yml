@@ -36,6 +36,21 @@ jobs:
         timeout-minutes: 40
         env:
           BWSTATS_CONTACT: ${{ vars.BWSTATS_CONTACT }}
+      # The same for the monthly trade series: digests, their Excel tables, and the trade checks.
+      - run: python -m bwstats --data-dir data -v trade
+        if: always()
+        timeout-minutes: 40
+        env:
+          BWSTATS_CONTACT: ${{ vars.BWSTATS_CONTACT }}
+      # Quarterly GDP: every release on the national accounts page, Table 3 at constant prices.
+      - run: python -m bwstats --data-dir data -v gdp
+        if: always()
+        timeout-minutes: 30
+        env:
+          BWSTATS_CONTACT: ${{ vars.BWSTATS_CONTACT }}
+      # How far first prints move, the GDP nowcast, and the errors found in the agency's tables (no network).
+      - run: python -m bwstats --data-dir data revisions && python -m bwstats --data-dir data nowcast && python -m bwstats --data-dir data errata
+        if: always()
       - uses: actions/cache/save@v4
         if: always()
         with:

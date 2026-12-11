@@ -36,6 +36,15 @@ def main(argv: list[str] | None = None) -> None:
     t.add_argument("--delay", type=float, default=1.5, help="seconds between requests")
     t.add_argument("--offline", action="store_true", help="re-parse digests already downloaded (no network)")
 
+    g = sub.add_parser("gdp", help="build the checked quarterly real GDP series from every GDP release")
+    g.add_argument("--limit", type=int, default=None, help="only the N most recent releases")
+    g.add_argument("--delay", type=float, default=1.5, help="seconds between requests")
+    g.add_argument("--offline", action="store_true", help="re-parse releases already downloaded (no network)")
+
+    sub.add_parser("revisions", help="how far first prints move: revision paths from every published vintage")
+    sub.add_parser("nowcast", help="nowcast real GDP growth from the trade digests, back-tested out of sample")
+    sub.add_parser("errata", help="list the errors the checks found in the agency's own tables")
+
     sub.add_parser("discover", help="only list PDF links found (no downloads)")
 
     i = sub.add_parser("ingest", help="register PDFs from a local folder, then extract and export")
@@ -57,11 +66,23 @@ def main(argv: list[str] | None = None) -> None:
 
 def _run(a, con, data_dir: Path) -> None:
     report: dict = {}
-    if a.cmd in ("cpi", "trade"):
-        from . import cpi, trade
+    if a.cmd == "nowcast":
+        from . import nowcast
+        print(json.dumps(nowcast.run(data_dir / "open" / "series"), indent=2))
+        return
+    if a.cmd == "errata":
+        from . import errata
+        print(json.dumps(errata.run(data_dir / "open" / "series"), indent=2))
+        return
+    if a.cmd == "revisions":
+        from . import revisions
+        print(json.dumps(revisions.run(data_dir / "open" / "series"), indent=2))
+        return
+    if a.cmd in ("cpi", "trade", "gdp"):
+        from . import cpi, gdp, trade
         pipeline.clean_tmp(data_dir)
         client = None if a.offline else PoliteClient(a.base_url, delay=a.delay, contact=os.environ.get("BWSTATS_CONTACT"))
-        series = cpi if a.cmd == "cpi" else trade
+        series = {"cpi": cpi, "trade": trade, "gdp": gdp}[a.cmd]
         print(json.dumps(series.run(con, client, data_dir, limit=a.limit), indent=2))
         return
 

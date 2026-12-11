@@ -46,6 +46,10 @@ ARCHIVE_PATH = "/publication-by-sector/2778"  # "Merchandise Trade Statistics" p
 # Table 1.0 columns, in print order.
 FLOWS = ["imports_cif", "imports_fob", "freight", "insurance", "domestic_exports", "re_exports", "total_exports",
          "trade_balance"]
+# Table 2.3's twelve columns: five HS codes and a total, for imports then exports.
+_HS = ["71021000", "71022100", "71022900", "71023100", "71023900"]
+DIAMOND_COLUMNS = [f"diamond_imports_{h}" for h in _HS] + ["diamond_imports"] + \
+    [f"diamond_exports_{h}" for h in _HS] + ["diamond_exports"]
 DIAMONDS = ["diamond_imports", "diamond_exports"]
 MEASURES = FLOWS + DIAMONDS + ["non_diamond_exports"]  # the last is derived: total exports - diamond exports
 
@@ -497,7 +501,7 @@ def check_subtotals(release: str, rows: list[Row], table: str, tol: float = 0.3)
         sums = [sum(col) for col in zip(*parts)]
         off = [k for k in range(len(sums)) if abs(sums[k] - r.values[k]) > tol * len(parts) / 3]
         if off:
-            names = FLOWS if table == "1.0" else [f"col{k + 1}" for k in range(len(sums))]
+            names = FLOWS if table == "1.0" else DIAMOND_COLUMNS
             bad.append({"release": release, "table": table, "row": r.label,
                         "columns": {names[k]: {"printed": r.values[k], "sum_of_months": round(sums[k], 2)} for k in off}})
     return checked, bad
@@ -732,6 +736,11 @@ def run(con, client, data_dir: Path, limit: int | None = None) -> dict:
         if newest is None or period > newest[0]:
             newest = (period, wb)
 
+    # What is exported and to whom: Tables 2.2 and 3.2A of the same digests.
+    from . import trade_detail
+    paths = {period: pipeline._raw_path(data_dir, sha_of[r.pdf_url]) for period, r in chosen.items()}
+    groups, partners, detail_report = trade_detail.build(paths, digests)
+
     final = latest_values(obs)
     report = {
         "units": "million pula (BWP); imports CIF, exports FOB",
@@ -759,9 +768,11 @@ def run(con, client, data_dir: Path, limit: int | None = None) -> dict:
             "pdf_vs_same_release_excel": same_release,
             "series_vs_newest_excel": (check_against_workbook(final, newest[1], newest[0]) | {"workbook": newest[0]})
             if newest else None,
+            "exports_by_group": detail_report,
         },
     }
     _publish(final, obs, report, data_dir / "open" / "series")
+    _publish_detail(groups, partners, data_dir / "open" / "series")
     return report
 
 
@@ -778,3 +789,16 @@ def _publish(final: list[Obs], obs: list[Obs], report: dict, out: Path) -> None:
         pq.write_table(table, out / f"{name}.parquet")
         pacsv.write_csv(table, out / f"{name}.csv")
     (out / "trade_checks.json").write_text(json.dumps(report, indent=2))
+
+
+def _publish_detail(groups: list, partners: list, out: Path) -> None:
+    import pyarrow as pa
+    import pyarrow.csv as pacsv
+    import pyarrow.parquet as pq
+
+    for name, rows in (("trade_exports_by_group", groups), ("trade_exports_by_partner", partners)):
+        if not rows:
+            continue
+        table = pa.Table.from_pylist([asdict(o) for o in rows])
+        pq.write_table(table, out / f"{name}.parquet")
+        pacsv.write_csv(table, out / f"{name}.csv")
