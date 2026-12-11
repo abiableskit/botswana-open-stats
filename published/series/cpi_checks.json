@@ -9,7 +9,9 @@
   "last_month": "2026-10",
   "observations": 30490,
   "download": {
-    "offline": true
+    "new_versions": 173,
+    "unchanged": 0,
+    "failed": 0
   },
   "checks": {
     "arithmetic": {
