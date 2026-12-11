@@ -1,0 +1,47 @@
+{
+  "trade.total_exports": {
+    "unit": "pct",
+    "months": 89,
+    "first_print_median_abs_gap": 1.986,
+    "first_print_p90_abs_gap": 17.457,
+    "first_print_within_1": 0.337,
+    "after_12_months_median_abs_gap": 0.016,
+    "months_until_9_in_10_within_1": 9
+  },
+  "trade.imports_cif": {
+    "unit": "pct",
+    "months": 89,
+    "first_print_median_abs_gap": 2.432,
+    "first_print_p90_abs_gap": 11.461,
+    "first_print_within_1": 0.225,
+    "after_12_months_median_abs_gap": 0.013,
+    "months_until_9_in_10_within_1": 9
+  },
+  "trade.diamond_exports": {
+    "unit": "pct",
+    "months": 88,
+    "first_print_median_abs_gap": 1.579,
+    "first_print_p90_abs_gap": 19.275,
+    "first_print_within_1": 0.466,
+    "after_12_months_median_abs_gap": 0.0,
+    "months_until_9_in_10_within_1": 9
+  },
+  "trade.non_diamond_exports": {
+    "unit": "pct",
+    "months": 88,
+    "first_print_median_abs_gap": 5.151,
+    "first_print_p90_abs_gap": 16.188,
+    "first_print_within_1": 0.08,
+    "after_12_months_median_abs_gap": 0.133,
+    "months_until_9_in_10_within_1": 23
+  },
+  "cpi.all_items": {
+    "unit": "points",
+    "months": 144,
+    "first_print_median_abs_gap": 0.0,
+    "first_print_p90_abs_gap": 0.0,
+    "first_print_within_1": 1.0,
+    "after_12_months_median_abs_gap": 0.0,
+    "months_until_9_in_10_within_1": 0
+  }
+}

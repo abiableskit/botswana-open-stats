@@ -1,0 +1,143 @@
+series,publication,first_release,last_release,releases,table,period,what,printed,should_be,difference,evidence
+CPI,Consumer Price Index,2013-11,2015-06,20,tradeability table,2013-11,all items inflation rate,4.1,4.38,-0.28,the published index against the same month a year earlier
+CPI,Consumer Price Index,2014-11,2016-05,17,tradeability table,2014-11,all items inflation rate,4.3,4.02,0.28,the published index against the same month a year earlier
+Trade,International Merchandise Trade Statistics monthly digest,2016-06,2017-04,9,Table 2.2,2014-05,groups add up to the total,6011.3,6010.9,0.4,other tables in the same digest
+Trade,International Merchandise Trade Statistics monthly digest,2017-01,2017-01,1,Table 2.3,2014-06,diamond exports,7194.9,7194.0,0.9,the sum of the diamond HS codes in the same row
+Trade,International Merchandise Trade Statistics monthly digest,2017-01,2017-01,1,Table 2.3,2014-Q2,diamond exports HS 71023100 subtotal,16196.0,16195.2,0.8,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2017-03,2017-04,2,Table 1.0,2017-02,trade balance,2488.9,2472.6,16.3,total exports minus imports (CIF) in the same row
+Trade,International Merchandise Trade Statistics monthly digest,2017-03,2017-03,1,Table 2.3,2017-Q1,diamond imports,3512.1,3457.6,54.5,the sum of the diamond HS codes in the same row
+Trade,International Merchandise Trade Statistics monthly digest,2017-03,2017-03,1,Table 2.3,2017-Q1,diamond exports,16084.1,16087.4,-3.3,the sum of the diamond HS codes in the same row
+Trade,International Merchandise Trade Statistics monthly digest,2017-03,2017-03,1,Table 1.0,2017-Q1,trade balance subtotal,5428.9,5445.3,-16.4,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2017-03,2017-03,1,Table 2.3,2017-Q1,diamond imports HS 71023100 subtotal,2442.3,2505.3,-63.0,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2017-03,2017-03,1,Table 2.3,2017-Q1,diamond imports HS 71023900 subtotal,146.4,137.9,8.5,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2017-03,2017-03,1,Table 2.3,2017-Q1,diamond exports HS 71021000 subtotal,12.7,10.5,2.2,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2017-03,2017-03,1,Table 2.3,2017-Q1,diamond exports HS 71022100 subtotal,55.4,57.5,-2.1,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2017-03,2017-03,1,Table 2.3,2017-Q1,diamond exports HS 71023100 subtotal,15012.1,15002.9,9.2,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2017-03,2017-03,1,Table 2.3,2017-Q1,diamond exports HS 71023900 subtotal,1007.2,1013.1,-5.9,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2017-04,2017-04,1,Table 1.0,2017-Q1,trade balance,5445.3,5428.9,16.4,total exports minus imports (CIF) in the same row
+Trade,International Merchandise Trade Statistics monthly digest,2019-02,2019-02,1,Table 2.3,2016,diamond exports,70927.3,70923.9,3.4,the sum of the diamond HS codes in the same row
+Trade,International Merchandise Trade Statistics monthly digest,2019-02,2019-02,1,Table 2.3,2016-02,diamond exports,5454.4,5453.9,0.5,the sum of the diamond HS codes in the same row
+Trade,International Merchandise Trade Statistics monthly digest,2019-02,2019-02,1,Table 2.3,2016-03,diamond exports,5457.3,5456.9,0.4,the sum of the diamond HS codes in the same row
+Trade,International Merchandise Trade Statistics monthly digest,2019-02,2019-02,1,Table 2.3,2016-06,diamond exports,7539.6,7539.0,0.6,the sum of the diamond HS codes in the same row
+Trade,International Merchandise Trade Statistics monthly digest,2019-02,2019-02,1,Table 2.3,2016-08,diamond exports,4548.0,4547.5,0.5,the sum of the diamond HS codes in the same row
+Trade,International Merchandise Trade Statistics monthly digest,2019-02,2019-02,1,Table 2.3,2016-11,diamond exports,6728.8,6727.6,1.2,the sum of the diamond HS codes in the same row
+Trade,International Merchandise Trade Statistics monthly digest,2019-02,2019-02,1,Table 2.3,2016-Q1,diamond exports,17003.9,17003.1,0.8,the sum of the diamond HS codes in the same row
+Trade,International Merchandise Trade Statistics monthly digest,2019-02,2019-02,1,Table 2.3,2016-Q2,diamond exports,22741.4,22740.5,0.9,the sum of the diamond HS codes in the same row
+Trade,International Merchandise Trade Statistics monthly digest,2019-02,2019-02,1,Table 2.3,2016-Q3,diamond exports,16724.2,16723.7,0.5,the sum of the diamond HS codes in the same row
+Trade,International Merchandise Trade Statistics monthly digest,2019-02,2019-02,1,Table 2.3,2016-Q4,diamond exports,14457.9,14456.6,1.3,the sum of the diamond HS codes in the same row
+Trade,International Merchandise Trade Statistics monthly digest,2019-02,2019-02,1,Table 1.0,2017,imports cif subtotal,54827.8,55120.5,-292.7,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2019-02,2019-02,1,Table 1.0,2017,imports fob subtotal,52595.2,52887.4,-292.2,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2019-02,2019-02,1,Table 1.0,2017,domestic exports subtotal,59593.4,60876.5,-1283.1,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2019-02,2019-02,1,Table 1.0,2017,re exports subtotal,231.2,349.2,-118.0,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2019-02,2019-02,1,Table 1.0,2017,total exports subtotal,59824.6,61225.5,-1400.9,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2019-02,2019-02,1,Table 1.0,2017,trade balance subtotal,4996.8,6105.2,-1108.4,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2019-03,2019-03,1,Table 2.3,2019-Q1,diamond imports HS 71023100 subtotal,2551.7,2558.3,-6.6,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2019-03,2019-03,1,Table 2.3,2019-Q1,diamond imports HS 71023900 subtotal,1095.3,1100.3,-5.0,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2019-03,2019-03,1,Table 2.3,2019-Q1,diamond imports subtotal,5268.4,5280.0,-11.6,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2019-03,2019-03,1,Table 2.3,2019-Q1,diamond exports HS 71023100 subtotal,10876.3,11299.1,-422.8,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2019-03,2019-03,1,Table 2.3,2019-Q1,diamond exports HS 71023900 subtotal,2186.5,2190.6,-4.1,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2019-03,2019-03,1,Table 2.3,2019-Q1,diamond exports subtotal,13087.3,13514.3,-427.0,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2019-05,2019-05,1,Table 1.0,2019-Q1,trade balance,-1983.5,-1983.9,0.4,total exports minus imports (CIF) in the same row
+Trade,International Merchandise Trade Statistics monthly digest,2019-05,2019-05,1,Table 1.0,2019-Q1,domestic exports subtotal,14668.3,14668.6,-0.3,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2019-05,2019-05,1,Table 1.0,2019-Q1,total exports subtotal,14672.4,14672.9,-0.5,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2019-09,2019-09,1,Table 1.0,2019-09,trade balance,-740.7,-996.5,255.8,total exports minus imports (CIF) in the same row
+Trade,International Merchandise Trade Statistics monthly digest,2019-09,2019-09,1,Table 1.0,2019-Q3,trade balance,-5247.8,-5503.6,255.8,total exports minus imports (CIF) in the same row
+Trade,International Merchandise Trade Statistics monthly digest,2019-12,2019-12,1,Table 1.0,2018,imports cif subtotal,64524.0,64525.5,-1.5,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2019-12,2019-12,1,Table 1.0,2018,trade balance subtotal,2647.0,2645.6,1.4,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2019-12,2020-01,2,Table 1.0,2018-09,imports CIF,5393.5,5392.2,1.3,imports FOB plus freight and insurance in the same row
+Trade,International Merchandise Trade Statistics monthly digest,2019-12,2020-01,2,Table 1.0,2018-Q3,imports CIF,14944.5,14943.0,1.5,imports FOB plus freight and insurance in the same row
+Trade,International Merchandise Trade Statistics monthly digest,2020-01,2020-01,1,Table 1.0,2018,imports CIF,64525.5,64524.1,1.4,imports FOB plus freight and insurance in the same row
+Trade,International Merchandise Trade Statistics monthly digest,2020-04,2020-04,1,Table 1.0,2019-Q1,domestic exports subtotal,14665.9,14665.2,0.7,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2020-04,2020-04,1,Table 1.0,2019-Q1,total exports subtotal,14670.0,14669.4,0.6,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2020-04,2020-04,1,Table 1.0,2019-Q1,trade balance subtotal,-2066.4,-2066.9,0.5,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2020-04,2020-04,1,Table 1.0,2020-Q1,trade balance,-3738.7,-3578.8,-159.9,total exports minus imports (CIF) in the same row
+Trade,International Merchandise Trade Statistics monthly digest,2020-04,2020-04,1,Table 1.0,2020-Q1,domestic exports subtotal,13337.4,13177.5,159.9,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2020-04,2020-04,1,Table 1.0,2020-Q1,total exports subtotal,13347.5,13187.6,159.9,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2020-09,2020-09,1,Table 1.0,2019-Q1,domestic exports subtotal,14665.9,14666.2,-0.3,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2020-09,2020-09,1,Table 1.0,2019-Q1,trade balance subtotal,-2066.5,-2066.1,-0.4,"the sum of the months it covers, in the same table"
+GDP,Gross Domestic Product,2020-Q4,2020-Q4,1,Table 3 (constant prices),2019,"GDP, whole year",99455.9,99454.1,1.8,the sum of the year's four quarters in the same table
+Trade,International Merchandise Trade Statistics monthly digest,2021-09,2021-09,1,Table 2.2,2019-02,diamonds equal Table 2.3 diamond exports,3052.5,3051.4,1.1,other tables in the same digest
+Trade,International Merchandise Trade Statistics monthly digest,2021-09,2021-09,1,Table 2.2,2019-05,diamonds equal Table 2.3 diamond exports,5554.2,5553.9,0.3,other tables in the same digest
+Trade,International Merchandise Trade Statistics monthly digest,2021-09,2021-09,1,Table 2.2,2019-07,diamonds equal Table 2.3 diamond exports,2253.2,2252.9,0.3,other tables in the same digest
+Trade,International Merchandise Trade Statistics monthly digest,2021-09,2021-09,1,Table 2.2,2019-11,diamonds equal Table 2.3 diamond exports,4330.3,4330.0,0.3,other tables in the same digest
+Trade,International Merchandise Trade Statistics monthly digest,2021-09,2021-09,1,Table 2.2,2020-02,diamonds equal Table 2.3 diamond exports,2914.7,2912.9,1.8,other tables in the same digest
+CPI,Consumer Price Index,2021-10,2021-10,1,contributions to inflation,2021-10,sum of group contributions,8.921,8.8,0.121,the published all-items inflation rate; recomputing from group indices and weights gives 8.821 (largest gap: transport)
+CPI,Consumer Price Index,2021-11,2021-11,1,contributions to inflation,2021-11,sum of group contributions,8.744,8.6,0.144,the published all-items inflation rate; recomputing from group indices and weights gives 8.649 (largest gap: transport)
+CPI,Consumer Price Index,2021-12,2021-12,1,contributions to inflation,2021-12,sum of group contributions,8.803,8.7,0.103,the published all-items inflation rate; recomputing from group indices and weights gives 8.716 (largest gap: transport)
+Trade,International Merchandise Trade Statistics monthly digest,2021-12,2021-12,1,Table 1.0,2021,imports cif subtotal,91913.5,91685.7,227.8,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2021-12,2021-12,1,Table 1.0,2021,imports fob subtotal,88250.9,88032.3,218.6,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2021-12,2021-12,1,Table 1.0,2021,freight subtotal,3643.1,3634.3,8.8,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2021-12,2021-12,1,Table 1.0,2021,domestic exports subtotal,81368.2,80598.0,770.2,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2021-12,2021-12,1,Table 1.0,2021,re exports subtotal,8.3,6.3,2.0,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2021-12,2021-12,1,Table 1.0,2021,total exports subtotal,81376.5,80604.1,772.4,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2021-12,2021-12,1,Table 1.0,2021,trade balance subtotal,-10537.1,-11081.7,544.6,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2021-12,2021-12,1,Table 2.2,2021-07,total equals Table 1.0 total exports,7822.7,7822.0,0.7,other tables in the same digest
+Trade,International Merchandise Trade Statistics monthly digest,2021-12,2021-12,1,Table 2.2,2021-09,total equals Table 1.0 total exports,6389.8,6389.6,0.2,other tables in the same digest
+Trade,International Merchandise Trade Statistics monthly digest,2021-12,2021-12,1,Table 2.2,2021-10,total equals Table 1.0 total exports,5015.5,5013.8,1.7,other tables in the same digest
+Trade,International Merchandise Trade Statistics monthly digest,2021-12,2021-12,1,Table 2.2,2021-11,total equals Table 1.0 total exports,6684.6,5915.0,769.6,other tables in the same digest
+Trade,International Merchandise Trade Statistics monthly digest,2021-12,2021-12,1,Table 1.0,2021-Q4,imports cif subtotal,23931.9,23711.0,220.9,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2021-12,2021-12,1,Table 1.0,2021-Q4,imports fob subtotal,22909.7,22697.6,212.1,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2021-12,2021-12,1,Table 1.0,2021-Q4,freight subtotal,1015.9,1007.4,8.5,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2021-12,2021-12,1,Table 1.0,2021-Q4,domestic exports subtotal,18825.3,18056.1,769.2,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2021-12,2021-12,1,Table 1.0,2021-Q4,re exports subtotal,4.9,3.0,1.9,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2021-12,2021-12,1,Table 1.0,2021-Q4,total exports subtotal,18830.2,18058.9,771.3,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2021-12,2021-12,1,Table 1.0,2021-Q4,trade balance subtotal,-5101.7,-5652.1,550.4,"the sum of the months it covers, in the same table"
+CPI,Consumer Price Index,2022-01,2022-01,1,contributions to inflation,2022-01,sum of group contributions,10.793,10.6,0.193,the published all-items inflation rate; recomputing from group indices and weights gives 10.587 (largest gap: transport)
+CPI,Consumer Price Index,2022-02,2022-02,1,contributions to inflation,2022-02,sum of group contributions,10.33,10.6,-0.27,the published all-items inflation rate; recomputing from group indices and weights gives 10.606 (largest gap: housing utilities)
+CPI,Consumer Price Index,2022-03,2022-03,1,contributions to inflation,2022-03,sum of group contributions,9.724,10.0,-0.276,the published all-items inflation rate; recomputing from group indices and weights gives 10.003 (largest gap: housing utilities)
+Trade,International Merchandise Trade Statistics monthly digest,2022-04,2022-05,2,Table 2.2,2021-01,diamonds equal Table 2.3 diamond exports,8205.5,7648.2,557.3,other tables in the same digest
+Trade,International Merchandise Trade Statistics monthly digest,2022-04,2022-05,2,Table 2.2,2021-02,diamonds equal Table 2.3 diamond exports,5991.9,8024.3,-2032.4,other tables in the same digest
+Trade,International Merchandise Trade Statistics monthly digest,2022-04,2022-05,2,Table 2.2,2021-03,diamonds equal Table 2.3 diamond exports,8455.6,7525.8,929.8,other tables in the same digest
+Trade,International Merchandise Trade Statistics monthly digest,2022-04,2022-05,2,Table 2.2,2021-04,diamonds equal Table 2.3 diamond exports,4471.4,5523.4,-1052.0,other tables in the same digest
+CPI,Consumer Price Index,2022-05,2022-05,1,contributions to inflation,2022-05,sum of group contributions,11.719,11.9,-0.181,the published all-items inflation rate; recomputing from group indices and weights gives 11.858 (largest gap: transport)
+Trade,International Merchandise Trade Statistics monthly digest,2022-05,2022-05,1,Table 2.2,2021-05,diamonds equal Table 2.3 diamond exports,4280.0,7765.4,-3485.4,other tables in the same digest
+CPI,Consumer Price Index,2022-10,2022-10,1,contributions to inflation,2022-10,sum of group contributions,12.992,13.1,-0.108,the published all-items inflation rate; recomputing from group indices and weights gives 13.054 (largest gap: transport)
+CPI,Consumer Price Index,2023-01,2023-01,1,contributions to inflation,2023-01,sum of group contributions,9.115,9.3,-0.185,the published all-items inflation rate; recomputing from group indices and weights gives 9.324 (largest gap: transport)
+Trade,International Merchandise Trade Statistics monthly digest,2023-10,2023-10,1,Table 2.2,2021-01,total equals Table 1.0 total exports,8689.4,8689.6,-0.2,other tables in the same digest
+Trade,International Merchandise Trade Statistics monthly digest,2023-10,2023-10,1,Table 2.2,2021-02,total equals Table 1.0 total exports,6449.1,6449.4,-0.3,other tables in the same digest
+Trade,International Merchandise Trade Statistics monthly digest,2023-10,2023-10,1,Table 2.3,2022,diamond imports HS 71021000 subtotal,904.6,2901.9,-1997.3,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2023-10,2023-10,1,Table 2.3,2022,diamond imports HS 71022100 subtotal,11.9,354.8,-342.9,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2023-10,2023-10,1,Table 2.3,2022,diamond imports HS 71023100 subtotal,2005.3,17347.9,-15342.6,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2023-10,2023-10,1,Table 2.3,2022,diamond imports HS 71023900 subtotal,1380.5,6684.4,-5303.9,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2023-10,2023-10,1,Table 2.3,2022,diamond imports subtotal,4302.3,27289.0,-22986.7,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2023-10,2023-10,1,Table 2.3,2022,diamond exports HS 71022100 subtotal,92.1,416.7,-324.6,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2023-10,2023-10,1,Table 2.3,2022,diamond exports HS 71023100 subtotal,12705.9,70787.9,-58082.0,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2023-10,2023-10,1,Table 2.3,2022,diamond exports HS 71023900 subtotal,4253.0,18091.0,-13838.0,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2023-10,2023-10,1,Table 2.3,2022,diamond exports subtotal,17059.3,89303.9,-72244.6,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2023-10,2023-10,1,Table 2.2,2023-04,total equals Table 1.0 total exports,6633.0,6633.4,-0.4,other tables in the same digest
+Trade,International Merchandise Trade Statistics monthly digest,2023-10,2023-10,1,Table 2.2,2023-06,total equals Table 1.0 total exports,7590.5,7592.7,-2.2,other tables in the same digest
+Trade,International Merchandise Trade Statistics monthly digest,2023-10,2023-10,1,Table 2.2,2023-07,total equals Table 1.0 total exports,7686.5,7965.1,-278.6,other tables in the same digest
+Trade,International Merchandise Trade Statistics monthly digest,2023-10,2023-10,1,Table 2.2,2023-07,diamonds equal Table 2.3 diamond exports,6294.3,6572.8,-278.5,other tables in the same digest
+Trade,International Merchandise Trade Statistics monthly digest,2023-10,2023-10,1,Table 2.2,2023-08,total equals Table 1.0 total exports,6634.7,7680.1,-1045.4,other tables in the same digest
+Trade,International Merchandise Trade Statistics monthly digest,2023-10,2023-10,1,Table 2.2,2023-08,diamonds equal Table 2.3 diamond exports,5203.7,6192.6,-988.9,other tables in the same digest
+GDP,Gross Domestic Product,2024-Q1,2024-Q1,1,Table 3 (constant prices),2014,"GDP, whole year",161188.6,161191.9,-3.3,the sum of the year's four quarters in the same table
+GDP,Gross Domestic Product,2024-Q1,2024-Q1,1,Table 3 (constant prices),2015,"GDP, whole year",153368.8,153372.6,-3.8,the sum of the year's four quarters in the same table
+GDP,Gross Domestic Product,2024-Q1,2024-Q1,1,Table 3 (constant prices),2017,"GDP, whole year",171182.9,171180.7,2.2,the sum of the year's four quarters in the same table
+GDP,Gross Domestic Product,2024-Q1,2024-Q1,1,Table 3 (constant prices),2019,"GDP, whole year",183760.5,183761.7,-1.2,the sum of the year's four quarters in the same table
+GDP,Gross Domestic Product,2024-Q1,2024-Q1,1,Table 3 (constant prices),2020,"GDP, whole year",167720.3,167725.9,-5.6,the sum of the year's four quarters in the same table
+CPI,Consumer Price Index,2025-06,2025-06,1,website link,2025-06,Excel tables linked beside the release,2025-07,2025-06,,the linked workbook's own last month
+Trade,International Merchandise Trade Statistics monthly digest,2026-01,2026-01,1,Table 2.3 (PDF against Excel),2025-09,diamond exports,3582.4,3583.4,-1.0,the Excel tables published with the same digest
+Trade,International Merchandise Trade Statistics monthly digest,2026-01,2026-01,1,Table 2.2,2025-09,diamonds equal Table 2.3 diamond exports,3583.4,3582.4,1.0,other tables in the same digest
+Trade,International Merchandise Trade Statistics monthly digest,2026-01,2026-01,1,Table 2.3 (PDF against Excel),2025-10,diamond imports,669.1,681.0,-11.9,the Excel tables published with the same digest
+Trade,International Merchandise Trade Statistics monthly digest,2026-01,2026-01,1,Table 2.3 (PDF against Excel),2025-11,diamond imports,699.5,719.2,-19.7,the Excel tables published with the same digest
+Trade,International Merchandise Trade Statistics monthly digest,2026-01,2026-01,1,Table 2.3 (PDF against Excel),2025-12,diamond imports,601.2,656.8,-55.6,the Excel tables published with the same digest
+Trade,International Merchandise Trade Statistics monthly digest,2026-01,2026-01,1,Table 2.3 (PDF against Excel),2025-12,diamond exports,3013.9,3054.8,-40.9,the Excel tables published with the same digest
+Trade,International Merchandise Trade Statistics monthly digest,2026-01,2026-01,1,Table 2.2,2025-12,diamonds equal Table 2.3 diamond exports,3054.8,3013.9,40.9,other tables in the same digest
+Trade,International Merchandise Trade Statistics monthly digest,2026-02,2026-02,1,Table 2.3,2025,diamond exports,53923.2,53965.1,-41.9,the sum of the diamond HS codes in the same row
+Trade,International Merchandise Trade Statistics monthly digest,2026-02,2026-02,1,Table 2.3,2025-09,diamond exports,3582.4,3583.4,-1.0,the sum of the diamond HS codes in the same row
+Trade,International Merchandise Trade Statistics monthly digest,2026-02,2026-02,1,Table 2.3 (PDF against Excel),2025-09,diamond exports,3582.4,3583.4,-1.0,the Excel tables published with the same digest
+Trade,International Merchandise Trade Statistics monthly digest,2026-02,2026-02,1,Table 2.3,2025-12,diamond exports,3013.9,3054.8,-40.9,the sum of the diamond HS codes in the same row
+Trade,International Merchandise Trade Statistics monthly digest,2026-02,2026-02,1,Table 2.3 (PDF against Excel),2025-12,diamond exports,3013.9,3054.8,-40.9,the Excel tables published with the same digest
+Trade,International Merchandise Trade Statistics monthly digest,2026-02,2026-02,1,Table 2.3,2025-Q3,diamond exports,13258.8,13259.8,-1.0,the sum of the diamond HS codes in the same row
+Trade,International Merchandise Trade Statistics monthly digest,2026-02,2026-02,1,Table 2.3,2025-Q4,diamond exports,12539.6,12580.4,-40.8,the sum of the diamond HS codes in the same row
+Trade,International Merchandise Trade Statistics monthly digest,2026-02,2026-02,1,Table 2.3,2026-01,diamond exports,2624.6,2924.8,-300.2,the sum of the diamond HS codes in the same row
+Trade,International Merchandise Trade Statistics monthly digest,2026-02,2026-02,1,Table 2.3 (PDF against Excel),2026-01,diamond exports,2624.6,2924.9,-300.3,the Excel tables published with the same digest
+Trade,International Merchandise Trade Statistics monthly digest,2026-06,2026-06,1,Table A (data revision),2026-04,"trade balance, previous digest",-2307.9,-2198.7,-109.2,Table 1.0 of the 2026-05 digest
+Trade,International Merchandise Trade Statistics monthly digest,2026-06,2026-06,1,Table A (data revision),2026-05,"trade balance, previous digest",-2307.9,-3248.0,940.1,Table 1.0 of the 2026-05 digest
+Trade,International Merchandise Trade Statistics monthly digest,2026-09,2026-09,1,Table 1.0,2026-Q1,imports fob subtotal,22171.8,21329.3,842.5,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2026-09,2026-09,1,Table 1.0,2026-Q1,freight subtotal,0.0,838.2,-838.2,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2026-09,2026-09,1,Table 1.0,2026-Q1,insurance subtotal,0.0,4.5,-4.5,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2026-09,2026-09,1,Table 1.0,2026-Q1,domestic exports subtotal,0.0,14535.7,-14535.7,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2026-09,2026-09,1,Table 1.0,2026-Q1,re exports subtotal,0.0,1.4,-1.4,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2026-09,2026-09,1,Table 1.0,2026-Q1,total exports subtotal,0.0,14537.2,-14537.2,"the sum of the months it covers, in the same table"
+Trade,International Merchandise Trade Statistics monthly digest,2026-09,2026-09,1,Table 1.0,2026-Q1,trade balance subtotal,-22171.8,-7634.7,-14537.1,"the sum of the months it covers, in the same table"

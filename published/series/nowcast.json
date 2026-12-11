@@ -1,0 +1,232 @@
+{
+  "method": "OLS on year-on-year growth of diamond exports, other exports and imports (first prints from the digest for the quarter's last month), refitted each quarter on all earlier quarters",
+  "target": "real GDP growth on the same quarter a year earlier, as first published",
+  "baseline": "no change: the previous quarter's growth as first published",
+  "min_train": 12,
+  "all_quarters": {
+    "quarters": 20,
+    "from": "2020-Q3",
+    "to": "2026-Q2",
+    "mae_nowcast": 5.28,
+    "mae_no_change": 8.09,
+    "gain": 2.81,
+    "gain_ci": [
+      -0.77,
+      7.1
+    ],
+    "nowcast_closer": 11
+  },
+  "excluding_covid": {
+    "quarters": 18,
+    "from": "2020-Q4",
+    "to": "2026-Q2",
+    "mae_nowcast": 4.4,
+    "mae_no_change": 6.03,
+    "gain": 1.62,
+    "gain_ci": [
+      -1.72,
+      5.74
+    ],
+    "nowcast_closer": 9,
+    "excluded": [
+      "2020-Q3",
+      "2021-Q2"
+    ]
+  },
+  "against_latest_estimates": {
+    "quarters": 20,
+    "from": "2020-Q3",
+    "to": "2026-Q2",
+    "mae_nowcast": 5.33,
+    "mae_no_change": 8.21,
+    "gain": 2.89,
+    "gain_ci": [
+      -0.65,
+      7.05
+    ],
+    "nowcast_closer": 11
+  },
+  "live": {
+    "quarter": "2026-Q3",
+    "nowcast": 3.04,
+    "likely_low": -6.9,
+    "likely_high": 13.0,
+    "band_from": "80% of back-test errors were smaller",
+    "indicators": {
+      "diamond_exports": -6.4,
+      "non_diamond_exports": 30.8,
+      "imports_cif": 10.5
+    },
+    "coefficients": {
+      "intercept": 1.158,
+      "diamond_exports": 0.067,
+      "non_diamond_exports": 0.063,
+      "imports_cif": 0.035
+    },
+    "last_published_quarter": "2026-Q2",
+    "last_published_growth": 8.74,
+    "train_quarters": 34
+  },
+  "backtest": [
+    {
+      "quarter": "2020-Q3",
+      "actual_first": -5.96,
+      "nowcast": 8.39,
+      "no_change": -24.02,
+      "train_quarters": 12,
+      "actual_latest": -4.48
+    },
+    {
+      "quarter": "2020-Q4",
+      "actual_first": -4.13,
+      "nowcast": 7.04,
+      "no_change": -5.96,
+      "train_quarters": 13,
+      "actual_latest": -4.45
+    },
+    {
+      "quarter": "2021-Q1",
+      "actual_first": 0.72,
+      "nowcast": 10.27,
+      "no_change": -4.13,
+      "train_quarters": 14,
+      "actual_latest": 1.42
+    },
+    {
+      "quarter": "2021-Q2",
+      "actual_first": 36.01,
+      "nowcast": 24.04,
+      "no_change": 0.72,
+      "train_quarters": 15,
+      "actual_latest": 37.84
+    },
+    {
+      "quarter": "2021-Q3",
+      "actual_first": 8.4,
+      "nowcast": 8.05,
+      "no_change": 36.01,
+      "train_quarters": 16,
+      "actual_latest": 8.97
+    },
+    {
+      "quarter": "2021-Q4",
+      "actual_first": 5.61,
+      "nowcast": 0.7,
+      "no_change": 8.4,
+      "train_quarters": 17,
+      "actual_latest": 5.98
+    },
+    {
+      "quarter": "2022-Q4",
+      "actual_first": 5.87,
+      "nowcast": 3.84,
+      "no_change": 6.31,
+      "train_quarters": 18,
+      "actual_latest": 5.7
+    },
+    {
+      "quarter": "2023-Q1",
+      "actual_first": 5.36,
+      "nowcast": 1.44,
+      "no_change": 5.87,
+      "train_quarters": 19,
+      "actual_latest": 5.62
+    },
+    {
+      "quarter": "2023-Q3",
+      "actual_first": 0.52,
+      "nowcast": -0.27,
+      "no_change": 3.42,
+      "train_quarters": 20,
+      "actual_latest": 1.08
+    },
+    {
+      "quarter": "2023-Q4",
+      "actual_first": 1.92,
+      "nowcast": -2.92,
+      "no_change": 0.52,
+      "train_quarters": 21,
+      "actual_latest": 2.42
+    },
+    {
+      "quarter": "2024-Q1",
+      "actual_first": -5.34,
+      "nowcast": -1.14,
+      "no_change": 1.92,
+      "train_quarters": 22,
+      "actual_latest": -5.03
+    },
+    {
+      "quarter": "2024-Q2",
+      "actual_first": -0.46,
+      "nowcast": 0.08,
+      "no_change": -5.34,
+      "train_quarters": 23,
+      "actual_latest": -0.16
+    },
+    {
+      "quarter": "2024-Q3",
+      "actual_first": -4.28,
+      "nowcast": -3.81,
+      "no_change": -0.46,
+      "train_quarters": 24,
+      "actual_latest": -3.99
+    },
+    {
+      "quarter": "2024-Q4",
+      "actual_first": -2.03,
+      "nowcast": 0.76,
+      "no_change": -4.28,
+      "train_quarters": 25,
+      "actual_latest": -1.85
+    },
+    {
+      "quarter": "2025-Q1",
+      "actual_first": -0.3,
+      "nowcast": -0.4,
+      "no_change": -2.03,
+      "train_quarters": 26,
+      "actual_latest": -0.25
+    },
+    {
+      "quarter": "2025-Q2",
+      "actual_first": -5.3,
+      "nowcast": 4.63,
+      "no_change": -0.3,
+      "train_quarters": 27,
+      "actual_latest": -5.25
+    },
+    {
+      "quarter": "2025-Q3",
+      "actual_first": 8.16,
+      "nowcast": 7.79,
+      "no_change": -5.3,
+      "train_quarters": 28,
+      "actual_latest": 8.16
+    },
+    {
+      "quarter": "2025-Q4",
+      "actual_first": -5.41,
+      "nowcast": 4.87,
+      "no_change": 8.16,
+      "train_quarters": 29,
+      "actual_latest": -5.41
+    },
+    {
+      "quarter": "2026-Q1",
+      "actual_first": 3.51,
+      "nowcast": 0.32,
+      "no_change": -5.41,
+      "train_quarters": 30,
+      "actual_latest": 3.51
+    },
+    {
+      "quarter": "2026-Q2",
+      "actual_first": 8.74,
+      "nowcast": -1.1,
+      "no_change": 3.51,
+      "train_quarters": 31,
+      "actual_latest": 8.74
+    }
+  ]
+}

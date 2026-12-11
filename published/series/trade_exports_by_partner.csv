@@ -1,0 +1,2392 @@
+"month","partner","value","region"
+"2016-08","South Africa",889.1,false
+"2016-08","Namibia",678.7,false
+"2016-08","Lesotho",0.6,false
+"2016-08","Swaziland",0.5,false
+"2016-08","SACU",1568.9,true
+"2016-08","Zimbabwe",44.1,false
+"2016-08","Zambia",31.2,false
+"2016-08","Tanzania",5.2,false
+"2016-08","Mozambique",3.7,false
+"2016-08","Malawi",2,false
+"2016-08","Angola",1.6,false
+"2016-08","DRC",1,false
+"2016-08","Other SADC",0.2,true
+"2016-08","SADC",1658,true
+"2016-08","Uganda",0.1,false
+"2016-08","Other Africa",0.2,true
+"2016-08","Africa",1658.4,true
+"2016-08","Belgium",772,false
+"2016-08","UK",146.6,false
+"2016-08","Greece",5.9,false
+"2016-08","Italy",2,false
+"2016-08","Germany",1.5,false
+"2016-08","Other EU",1.5,true
+"2016-08","EU",929.5,true
+"2016-08","India",857.6,false
+"2016-08","UAE",553.1,false
+"2016-08","Israel",234,false
+"2016-08","Singapore",218.2,false
+"2016-08","Hong Kong",216.8,false
+"2016-08","Viet-Nam",38.6,false
+"2016-08","Thailand",20.5,false
+"2016-08","China",13.1,false
+"2016-08","Cambodia",1.9,false
+"2016-08","Other Asia",0.6,true
+"2016-08","Asia",2154.2,true
+"2016-08","Canada",250.9,false
+"2016-08","USA",144.2,false
+"2016-08","Norway",116.9,false
+"2016-08","Switzerland",47.8,false
+"2016-08","Others",0.9,false
+"2016-08","Total",5302.8,true
+"2016-09","South Africa",958.9,false
+"2016-09","Namibia",834.3,false
+"2016-09","Swaziland",1.2,false
+"2016-09","Lesotho",0.2,false
+"2016-09","SACU",1794.7,true
+"2016-09","Zimbabwe",89.1,false
+"2016-09","Zambia",29.2,false
+"2016-09","Mozambique",1.7,false
+"2016-09","Malawi",1.4,false
+"2016-09","Tanzania",1,false
+"2016-09","DRC",0.9,false
+"2016-09","Other SADC",0.1,true
+"2016-09","SADC",1918.1,true
+"2016-09","Kenya",0.8,false
+"2016-09","Other Africa",6.6,true
+"2016-09","Africa",1925.5,true
+"2016-09","Belgium",1994.7,false
+"2016-09","UK",45,false
+"2016-09","Netherlands",5,false
+"2016-09","Italy",4.4,false
+"2016-09","Greece",2.5,false
+"2016-09","Other EU",0.5,true
+"2016-09","EU",2052.2,true
+"2016-09","India",1712,false
+"2016-09","UAE",973.7,false
+"2016-09","Israel",468.4,false
+"2016-09","Hong Kong",301.4,false
+"2016-09","Singapore",292.3,false
+"2016-09","Viet-Nam",46.5,false
+"2016-09","Thailand",25.6,false
+"2016-09","Japan",19.5,false
+"2016-09","China",16.6,false
+"2016-09","Other Asia",0,true
+"2016-09","Asia",3856.1,true
+"2016-09","Switzerland",202.9,false
+"2016-09","USA",179.3,false
+"2016-09","Canada",165.3,false
+"2016-09","Norway",70.7,false
+"2016-09","Others",0.1,false
+"2016-09","Total",8452,true
+"2017-01","South Africa",1136.8,false
+"2017-01","Namibia",511.5,false
+"2017-01","Lesotho",0.1,false
+"2017-01","Swaziland",0,false
+"2017-01","SACU",1648.4,true
+"2017-01","Zimbabwe",22.3,false
+"2017-01","Zambia",16.2,false
+"2017-01","Angola",2.1,false
+"2017-01","DRC",1.2,false
+"2017-01","Other SADC",1.2,true
+"2017-01","SADC",1691.4,true
+"2017-01","Other Africa",2.5,true
+"2017-01","Africa",1693.9,true
+"2017-01","Belgium",1067.8,false
+"2017-01","Germany",36.4,false
+"2017-01","UK",6.6,false
+"2017-01","Netherlands",6.5,false
+"2017-01","Italy",6.3,false
+"2017-01","Cyprus",1.3,false
+"2017-01","Other EU",1.2,true
+"2017-01","EU",1126.1,true
+"2017-01","India",1258.4,false
+"2017-01","UAE",778,false
+"2017-01","Israel",365.2,false
+"2017-01","Singapore",169.7,false
+"2017-01","Hong Kong",166.5,false
+"2017-01","Thailand",20.9,false
+"2017-01","Japan",15.3,false
+"2017-01","Other Asia",0.1,true
+"2017-01","Asia",2774.3,true
+"2017-01","Canada",491.5,false
+"2017-01","Switzerland",141.2,false
+"2017-01","USA",140.9,false
+"2017-01","Others",5.7,false
+"2017-01","Total",6373.6,true
+"2017-02","South Africa",421.1,false
+"2017-02","Namibia",271.7,false
+"2017-02","Swaziland",0.2,false
+"2017-02","Lesotho",0.2,false
+"2017-02","SACU",693.1,true
+"2017-02","Zimbabwe",20.6,false
+"2017-02","Zambia",19.6,false
+"2017-02","DRC",2.1,false
+"2017-02","Angola",1.2,false
+"2017-02","Malawi",1.1,false
+"2017-02","Other SADC",1.7,true
+"2017-02","SADC",739.4,true
+"2017-02","Other Africa",0.7,true
+"2017-02","Africa",740,true
+"2017-02","Belgium",1474.3,false
+"2017-02","UK",1,false
+"2017-02","Netherlands",8.1,false
+"2017-02","Other EU",0.1,true
+"2017-02","EU",1483.5,true
+"2017-02","UAE",2146.1,false
+"2017-02","India",856.1,false
+"2017-02","Israel",628,false
+"2017-02","Singapore",455.6,false
+"2017-02","Hong Kong",123.3,false
+"2017-02","China",28.3,false
+"2017-02","Viet-Nam",25.3,false
+"2017-02","Japan",21.5,false
+"2017-02","Thailand",3.4,false
+"2017-02","Other Asia",0,true
+"2017-02","Asia",4287.6,true
+"2017-02","Canada",127,false
+"2017-02","USA",74.3,false
+"2017-02","Switzerland",47.3,false
+"2017-02","Others",3.4,false
+"2017-02","Total",6763,true
+"2017-03","South Africa",417.1,false
+"2017-03","Namibia",95.3,false
+"2017-03","Swaziland",0.1,false
+"2017-03","Lesotho",0,false
+"2017-03","SACU",512.6,true
+"2017-03","Zambia",18.6,false
+"2017-03","Zimbabwe",16.9,false
+"2017-03","Malawi",1.3,false
+"2017-03","Other SADC",1.1,true
+"2017-03","SADC",550.5,true
+"2017-03","Other Africa",1.3,true
+"2017-03","Africa",551.8,true
+"2017-03","Belgium",1060.1,false
+"2017-03","Germany",0,false
+"2017-03","Netherlands",11.1,false
+"2017-03","UK",8.1,false
+"2017-03","France",0,false
+"2017-03","Other EU",4.3,true
+"2017-03","EU",1083.6,true
+"2017-03","Singapore",399.2,false
+"2017-03","Israel",457.9,false
+"2017-03","UAE",431.4,false
+"2017-03","India",592.3,false
+"2017-03","China",29.5,false
+"2017-03","Hong Kong",215.9,false
+"2017-03","Viet-Nam",32.8,false
+"2017-03","Other Asia",18.2,true
+"2017-03","Asia",2177.1,true
+"2017-03","USA",82.1,false
+"2017-03","Canada",68.6,false
+"2017-03","Switzerland",110.7,false
+"2017-03","Others",2.8,false
+"2017-03","Total Exports",4076.8,true
+"2017-04","South Africa",226.3,false
+"2017-04","Namibia",16.7,false
+"2017-04","Swaziland",0.3,false
+"2017-04","Lesotho",0.4,false
+"2017-04","SACU",243.7,true
+"2017-04","Zambia",20.5,false
+"2017-04","Zimbabwe",18.4,false
+"2017-04","Other SADC",6.6,true
+"2017-04","SADC",289.2,true
+"2017-04","Other Africa",0.7,true
+"2017-04","Africa",289.9,true
+"2017-04","Belgium",907.6,false
+"2017-04","UK",33.7,false
+"2017-04","Netherlands",10.1,false
+"2017-04","Greece",3.4,false
+"2017-04","Other EU",2.5,true
+"2017-04","EU",957.2,true
+"2017-04","India",1345.3,false
+"2017-04","UAE",552.7,false
+"2017-04","Israel",208,false
+"2017-04","Hong Kong",50.6,false
+"2017-04","China",29.4,false
+"2017-04","Thailand",11.6,false
+"2017-04","Other Asia",12.2,true
+"2017-04","Asia",2209.9,true
+"2017-04","Canada",1.1,false
+"2017-04","Switzerland",260.2,false
+"2017-04","USA",86.1,false
+"2017-04","Others",0.2,false
+"2017-04","Total",3804.6,true
+"2017-05","South Africa",271.2,false
+"2017-05","Namibia",287,false
+"2017-05","Swaziland",0.1,false
+"2017-05","Lesotho",0.6,false
+"2017-05","SACU",558.9,true
+"2017-05","Zambia",23.9,false
+"2017-05","Zimbabwe",43.7,false
+"2017-05","Angola",3.3,false
+"2017-05","Seychelles",6.4,false
+"2017-05","Malawi",1.8,false
+"2017-05","Other SADC",3.7,true
+"2017-05","SADC",641.7,true
+"2017-05","Other Africa",0.9,true
+"2017-05","Africa",642.6,true
+"2017-05","Belgium",1133.6,false
+"2017-05","Netherlands",15.3,false
+"2017-05","UK",35.9,false
+"2017-05","Greece",4,false
+"2017-05","Other EU",1.7,true
+"2017-05","EU",1190.5,true
+"2017-05","Hong Kong",257.6,false
+"2017-05","Israel",512.6,false
+"2017-05","UAE",911.8,false
+"2017-05","China",33.5,false
+"2017-05","Singapore",539.3,false
+"2017-05","Japan",20.2,false
+"2017-05","India",950.9,false
+"2017-05","Viet-Nam",21.8,false
+"2017-05","Thailand",7.7,false
+"2017-05","Other Asia",7.4,true
+"2017-05","Asia",3262.9,true
+"2017-05","USA",152,false
+"2017-05","Switzerland",100.5,false
+"2017-05","Canada",26,false
+"2017-05","Others",7.2,false
+"2017-05","Total",5381.7,true
+"2017-06","South Africa",487.9,false
+"2017-06","Namibia",226.3,false
+"2017-06","Swaziland",0.2,false
+"2017-06","Lesotho",0.2,false
+"2017-06","SACU",714.7,true
+"2017-06","Zambia",27.6,false
+"2017-06","Zimbabwe",18.4,false
+"2017-06","Seychelles",5.1,false
+"2017-06","Other SADC",5.7,true
+"2017-06","SADC",771.4,true
+"2017-06","Other Africa",2.5,true
+"2017-06","Africa",774,true
+"2017-06","India",1117.2,false
+"2017-06","UAE",745.7,false
+"2017-06","Singapore",547.9,false
+"2017-06","Israel",352.5,false
+"2017-06","Hong Kong",243.8,false
+"2017-06","Japan",30.5,false
+"2017-06","Viet-Nam",18.8,false
+"2017-06","China",11.5,false
+"2017-06","Other Asia",0,true
+"2017-06","Asia",3067.8,true
+"2017-06","Belgium",1476.2,false
+"2017-06","Netherlands",14.9,false
+"2017-06","UK",13.5,false
+"2017-06","Greece",5.3,false
+"2017-06","Other EU",0.9,true
+"2017-06","EU",1510.8,true
+"2017-06","Switzerland",168.8,false
+"2017-06","USA",80.1,false
+"2017-06","Canada",25,false
+"2017-06","Others",8.5,false
+"2017-06","Total",5635,true
+"2017-07","South Africa",740.5,false
+"2017-07","Namibia",218.1,false
+"2017-07","Swaziland",1.7,false
+"2017-07","Lesotho",0.2,false
+"2017-07","SACU",960.5,true
+"2017-07","Zambia",29.9,false
+"2017-07","Zimbabwe",23.1,false
+"2017-07","Other SADC",14.2,true
+"2017-07","SADC",1027.7,true
+"2017-07","Other AFRICA",4.1,true
+"2017-07","AFRICA",1031.8,true
+"2017-07","Belgium",1051.3,false
+"2017-07","France",66.5,false
+"2017-07","Netherlands",23.3,false
+"2017-07","UK",18.5,false
+"2017-07","Germany",0.8,false
+"2017-07","Malta",0.8,false
+"2017-07","Other EU",11.4,true
+"2017-07","EU",1172.7,true
+"2017-07","Singapore",542.7,false
+"2017-07","UAE",513.9,false
+"2017-07","India",473.8,false
+"2017-07","Israel",350.8,false
+"2017-07","Hong Kong",255.5,false
+"2017-07","Viet-Nam",113.3,false
+"2017-07","Japan",48.5,false
+"2017-07","China",6.2,false
+"2017-07","Other ASIA",542.7,true
+"2017-07","ASIA",2304.8,true
+"2017-07","USA",155,false
+"2017-07","Switzerland",91,false
+"2017-07","Canada",36.4,false
+"2017-07","Others",155,false
+"2017-07","Total",4791.7,true
+"2017-11","South Africa",565.7,false
+"2017-11","Namibia",153.1,false
+"2017-11","Swaziland",0.1,false
+"2017-11","Lesotho",0.3,false
+"2017-11","SACU",719.1,true
+"2017-11","Zambia",40.1,false
+"2017-11","Zimbabwe",36.7,false
+"2017-11","Mozambique",1.9,false
+"2017-11","Other SADC",4.8,true
+"2017-11","SADC",802.6,true
+"2017-11","Other Africa",0.6,true
+"2017-11","Africa",803.1,true
+"2017-11","India",1175.6,false
+"2017-11","UAE",1013.7,false
+"2017-11","Singapore",974.8,false
+"2017-11","Israel",304.5,false
+"2017-11","Hong Kong",282.1,false
+"2017-11","Japan",40.1,false
+"2017-11","Viet Nam",31.6,false
+"2017-11","China",22.1,false
+"2017-11","Sri Lanka",3.7,false
+"2017-11","Other Asia",0,true
+"2017-11","Asia",3848.2,true
+"2017-11","Belgium",1105.8,false
+"2017-11","UK",74.4,false
+"2017-11","Netherlands",17.6,false
+"2017-11","Greece",3.9,false
+"2017-11","Other EU",2.1,true
+"2017-11","EU",1203.7,true
+"2017-11","Switzerland",147,false
+"2017-11","USA",118.3,false
+"2017-11","Canada",42.7,false
+"2017-11","Others",0.2,false
+"2017-11","Total",6163.2,true
+"2018-03","South Africa",273.6,false
+"2018-03","Namibia",28.3,false
+"2018-03","SACU",301.9,true
+"2018-03","Zimbabwe",37,false
+"2018-03","Zambia",26.5,false
+"2018-03","DRC",7.9,false
+"2018-03","Angola",5.2,false
+"2018-03","Malawi",1.1,false
+"2018-03","Mozambique",1.1,false
+"2018-03","Other SADC",1.4,true
+"2018-03","SADC",382,true
+"2018-03","Other Africa",2.7,true
+"2018-03","Africa",384.7,true
+"2018-03","India",1193.2,false
+"2018-03","UAE",645.7,false
+"2018-03","Israel",585.6,false
+"2018-03","Hong Kong",245.3,false
+"2018-03","Viet Nam",31.2,false
+"2018-03","Japan",16.7,false
+"2018-03","Sri Lanka",8,false
+"2018-03","Other Asia",0.1,true
+"2018-03","Asia",2725.7,true
+"2018-03","Belgium",1290.5,false
+"2018-03","UK",23.9,false
+"2018-03","Netherlands",7.7,false
+"2018-03","Malta",1.1,false
+"2018-03","Other EU",1.2,true
+"2018-03","EU",1324.5,true
+"2018-03","Switzerland",207.3,false
+"2018-03","USA",172.2,false
+"2018-03","Others",0.4,false
+"2018-03","Total",4814.8,true
+"2018-04","South Africa",430.9,false
+"2018-04","Namibia",185.1,false
+"2018-04","Other SACU",0,false
+"2018-04","SACU",616,true
+"2018-04","Zambia",44.5,false
+"2018-04","Zimbabwe",25.4,false
+"2018-04","DRC",4.5,false
+"2018-04","Angola",2.6,false
+"2018-04","Malawi",1.6,false
+"2018-04","Other SADC",0.7,true
+"2018-04","SADC",695.3,true
+"2018-04","Other Africa",0.4,true
+"2018-04","Africa",695.7,true
+"2018-04","Singapore",647.5,false
+"2018-04","Israel",448.1,false
+"2018-04","India",309.7,false
+"2018-04","UAE",179.1,false
+"2018-04","Hong Kong",66.8,false
+"2018-04","Japan",17.9,false
+"2018-04","Sri Lanka",6.3,false
+"2018-04","Other Asia",0.4,true
+"2018-04","Asia",1675.6,true
+"2018-04","Belgium",450.4,false
+"2018-04","Netherlands",12.6,false
+"2018-04","UK",5.3,false
+"2018-04","Italy",4.1,false
+"2018-04","Germany",3.6,false
+"2018-04","Malta",1.1,false
+"2018-04","Other EU",0,true
+"2018-04","EU",477.1,true
+"2018-04","Switzerland",49.6,false
+"2018-04","USA",49.3,false
+"2018-04","Canada",34.2,false
+"2018-04","Others",0.3,false
+"2018-04","Total",2981.8,true
+"2018-05","South Africa",513.9,false
+"2018-05","Namibia",217.1,false
+"2018-05","Swaziland",5.6,false
+"2018-05","Lesotho",1.2,false
+"2018-05","SACU",737.8,true
+"2018-05","Zimbabwe",43.6,false
+"2018-05","Zambia",39.7,false
+"2018-05","Congo",7.6,false
+"2018-05","Seychelles",3.4,false
+"2018-05","Angola",1.4,false
+"2018-05","Malawi",1.4,false
+"2018-05","Other SADC",1.6,true
+"2018-05","SADC",836.4,true
+"2018-05","Other Africa",1.2,true
+"2018-05","Africa",837.6,true
+"2018-05","India",1564.9,false
+"2018-05","UAE",1032,false
+"2018-05","Israel",523.7,false
+"2018-05","Singapore",516.9,false
+"2018-05","Hong Kong",259.5,false
+"2018-05","Viet Nam",54.3,false
+"2018-05","Japan",38.2,false
+"2018-05","Sri Lanka",8.5,false
+"2018-05","Other Asia",0.1,true
+"2018-05","Asia",3998.2,true
+"2018-05","Belgium",1143.2,false
+"2018-05","Netherlands",26.3,false
+"2018-05","UK",21.2,false
+"2018-05","Italy",4.2,false
+"2018-05","Other EU",0.5,true
+"2018-05","EU",1195.4,true
+"2018-05","Switzerland",280,false
+"2018-05","USA",191.4,false
+"2018-05","Canada",50.5,false
+"2018-05","Others",0,false
+"2018-05","Total",6553.1,true
+"2018-10","South Africa",598.6,false
+"2018-10","Namibia",166.1,false
+"2018-10","Swaziland",1,false
+"2018-10","Lesotho",0.8,false
+"2018-10","SACU",766.5,true
+"2018-10","Zambia",38.5,false
+"2018-10","Zimbabwe",30.3,false
+"2018-10","DRC",8.4,false
+"2018-10","Seychelles",7.7,false
+"2018-10","Malawi",1.7,false
+"2018-10","Tanzania",1.4,false
+"2018-10","Angola",1.1,false
+"2018-10","Other SADC",0.2,true
+"2018-10","SADC",855.7,true
+"2018-10","Rwanda",1.4,false
+"2018-10","Other Africa",0.6,true
+"2018-10","Africa",857.7,true
+"2018-10","Singapore",460.5,false
+"2018-10","India",363.8,false
+"2018-10","UAE",243.9,false
+"2018-10","Hong Kong",160.6,false
+"2018-10","Israel",157.1,false
+"2018-10","Viet Nam",46.8,false
+"2018-10","Thailand",10,false
+"2018-10","Korea (South)",4.3,false
+"2018-10","Other Asia",0.2,true
+"2018-10","Asia",1447.2,true
+"2018-10","Belgium",720,false
+"2018-10","France",95.4,false
+"2018-10","UK",18,false
+"2018-10","Netherlands",9.3,false
+"2018-10","Greece",7.1,false
+"2018-10","Italy",1.4,false
+"2018-10","Other EU",0.6,true
+"2018-10","EU",851.8,true
+"2018-10","Switzerland",114.6,false
+"2018-10","USA",45,false
+"2018-10","Others",0.3,false
+"2018-10","Total",3316.7,true
+"2018-11","South Africa",627.2,false
+"2018-11","Namibia",41.5,false
+"2018-11","Swaziland",0.1,false
+"2018-11","Lesotho",0,false
+"2018-11","SACU",668.8,true
+"2018-11","Zimbabwe",45.4,false
+"2018-11","Zambia",29.4,false
+"2018-11","DRC",4.2,false
+"2018-11","Angola",2.3,false
+"2018-11","Malawi",1.4,false
+"2018-11","Other SADC",2,true
+"2018-11","SADC",753.4,true
+"2018-11","Other Africa",0.2,true
+"2018-11","Africa",753.7,true
+"2018-11","Singapore",554.9,false
+"2018-11","UAE",359.9,false
+"2018-11","Israel",345.8,false
+"2018-11","Hong Kong",315.2,false
+"2018-11","India",233.1,false
+"2018-11","Japan",50.8,false
+"2018-11","Viet Nam",22.5,false
+"2018-11","Other Asia",0.4,true
+"2018-11","Asia",1882.6,true
+"2018-11","Belgium",514.7,false
+"2018-11","France",53.4,false
+"2018-11","Netherlands",27.7,false
+"2018-11","UK",8,false
+"2018-11","Greece",1.6,false
+"2018-11","Malta",1.2,false
+"2018-11","Other EU",0.3,true
+"2018-11","EU",606.7,true
+"2018-11","Switzerland",142,false
+"2018-11","USA",48.1,false
+"2018-11","Others",0.2,false
+"2018-11","Total",3433.4,true
+"2019-01","South Africa",460.5,false
+"2019-01","Namibia",232.8,false
+"2019-01","Other SACU",0.4,false
+"2019-01","SACU",693.8,true
+"2019-01","Zimbabwe",22.7,false
+"2019-01","Zambia",19.2,false
+"2019-01","Mozambique",9.9,false
+"2019-01","Congo, (Kinshasa)",2.5,false
+"2019-01","Other SADC",1.2,true
+"2019-01","SADC",749.4,true
+"2019-01","Other Africa",0.1,true
+"2019-01","Africa",749.4,true
+"2019-01","India",832.1,false
+"2019-01","UAE",643.5,false
+"2019-01","Singapore",452.8,false
+"2019-01","Israel",356.9,false
+"2019-01","Hong Kong",202.1,false
+"2019-01","Japan",49.1,false
+"2019-01","Viet Nam",21.1,false
+"2019-01","Other Asia",0,true
+"2019-01","Asia",2557.6,true
+"2019-01","Belgium",682.7,false
+"2019-01","UK",23.9,false
+"2019-01","Netherlands",17.7,false
+"2019-01","Germany",1.2,false
+"2019-01","Other EU",0.1,true
+"2019-01","EU",725.6,true
+"2019-01","Switzerland",104.2,false
+"2019-01","USA",36.3,false
+"2019-01","Canada",4.8,false
+"2019-01","Others",0,false
+"2019-01","Total",4178.1,true
+"2019-04","South Africa",264.6,false
+"2019-04","Namibia",29.5,false
+"2019-04","Lesotho",0.5,false
+"2019-04","Swaziland",0.1,false
+"2019-04","SACU",294.7,true
+"2019-04","Zimbabwe",31.6,false
+"2019-04","Zambia",19.5,false
+"2019-04","Malawi",6.7,false
+"2019-04","Other SADC",39.3,true
+"2019-04","SADC",360.2,true
+"2019-04","Other Africa",0.5,true
+"2019-04","Africa",360.7,true
+"2019-04","India",1312.1,false
+"2019-04","UAE",1168.4,false
+"2019-04","Israel",578.1,false
+"2019-04","Hong Kong",356.4,false
+"2019-04","Viet Nam",51.7,false
+"2019-04","Other Asia",48.3,true
+"2019-04","Asia",3514.9,true
+"2019-04","Belgium",1493.9,false
+"2019-04","Netherlands",16.3,false
+"2019-04","UK",7,false
+"2019-04","Other EU",2.5,true
+"2019-04","EU",1519.6,true
+"2019-04","Switzerland",200,false
+"2019-04","USA",84.4,false
+"2019-04","Canada",57.1,false
+"2019-04","Australia",1.2,false
+"2019-04","Rest of the World",284.4,true
+"2019-04","Total",5737.9,true
+"2019-05","South Africa",508.7,false
+"2019-05","Namibia",151.1,false
+"2019-05","Lesotho",1.5,false
+"2019-05","Swaziland",0.4,false
+"2019-05","SACU",661.8,true
+"2019-05","Zimbabwe",39.8,false
+"2019-05","Zambia",37.3,false
+"2019-05","Other SADC",10.6,true
+"2019-05","SADC",749.5,true
+"2019-05","Other Africa",9,true
+"2019-05","Africa",758.4,true
+"2019-05","India",1183.3,false
+"2019-05","UAE",1048.5,false
+"2019-05","Singapore",485.3,false
+"2019-05","Hong Kong",374.6,false
+"2019-05","Israel",374.8,false
+"2019-05","Other Asia",55.7,true
+"2019-05","Asia",3522.2,true
+"2019-05","Belgium",1425.3,false
+"2019-05","UK",39.2,false
+"2019-05","Netherlands",35.8,false
+"2019-05","Other EU",11.2,true
+"2019-05","EU",1511.4,true
+"2019-05","Switzerland",148,false
+"2019-05","USA",82.4,false
+"2019-05","Rest of World",6.4,true
+"2019-05","Total",6028.9,true
+"2019-06","South Africa",423.4,false
+"2019-06","Namibia",77.5,false
+"2019-06","Lesotho",1.9,false
+"2019-06","Swaziland",0.1,false
+"2019-06","SACU",502.9,true
+"2019-06","Other SADC",55.4,true
+"2019-06","SADC",558.3,true
+"2019-06","Other Africa",2.2,true
+"2019-06","Africa",560.5,true
+"2019-06","UAE",1078.8,false
+"2019-06","India",1018.3,false
+"2019-06","Singapore",489,false
+"2019-06","Hong Kong",309.6,false
+"2019-06","Israel",306.7,false
+"2019-06","Other Asia",121.4,true
+"2019-06","Asia",3323.9,true
+"2019-06","Belgium",1225.8,false
+"2019-06","Netherlands",69.3,false
+"2019-06","Other EU",14.5,true
+"2019-06","EU",1309.6,true
+"2019-06","Switzerland",323.1,false
+"2019-06","USA",78.5,false
+"2019-06","Rest of the World",41.1,true
+"2019-06","Total",5636.8,true
+"2019-07","South Africa",310.3,false
+"2019-07","Namibia",56.1,false
+"2019-07","Lesotho",1.2,false
+"2019-07","Swaziland",0.1,false
+"2019-07","SACU",367.6,true
+"2019-07","Zimbabwe",20.9,false
+"2019-07","Zambia",18,false
+"2019-07","Congo, (Kinshasa)",6.7,false
+"2019-07","Angola",2.1,false
+"2019-07","Other SADC",1.1,true
+"2019-07","SADC",416.3,true
+"2019-07","Other AfRICA",0.3,true
+"2019-07","AFRICA",416.6,true
+"2019-07","India",610.3,false
+"2019-07","UAE",350,false
+"2019-07","Hong Kong, SAR",308.9,false
+"2019-07","Israel",169.4,false
+"2019-07","Singapore",112.8,false
+"2019-07","Viet Nam",66.2,false
+"2019-07","Sri Lanka",9.1,false
+"2019-07","Russian federation",2,false
+"2019-07","Other ASIA",0.1,true
+"2019-07","ASIA",1628.8,true
+"2019-07","Belgium",517.9,false
+"2019-07","Netherlands",17.5,false
+"2019-07","France",3,false
+"2019-07","Other EU",4.8,true
+"2019-07","EU",543.3,true
+"2019-07","Switzerland",32.1,false
+"2019-07","Canada",14.6,false
+"2019-07","USA",10.6,false
+"2019-07","Rest of World",0,true
+"2019-07","Total",2645.9,true
+"2019-08","South Africa",460.6,false
+"2019-08","Namibia",105.5,false
+"2019-08","Lesotho",2,false
+"2019-08","Eswatini",0,false
+"2019-08","SACU",568.2,true
+"2019-08","Zimbabwe",29.2,false
+"2019-08","Zambia",20.1,false
+"2019-08","DRC",4.4,false
+"2019-08","Angola",4.1,false
+"2019-08","Mauritius",1.8,false
+"2019-08","Other SADC",1.4,true
+"2019-08","SADC",629.3,true
+"2019-08","Other AFRICA",0.6,true
+"2019-08","AFRICA",629.9,true
+"2019-08","UAE",934.9,false
+"2019-08","India",727.9,false
+"2019-08","Israel",246.6,false
+"2019-08","Singapore",224.3,false
+"2019-08","Hong Kong",143.7,false
+"2019-08","Japan",41.6,false
+"2019-08","Viet Nam",37.7,false
+"2019-08","Other ASIA",0.2,true
+"2019-08","ASIA",2357,true
+"2019-08","Belgium",466.8,false
+"2019-08","UK",128.1,false
+"2019-08","Netherlands",21.5,false
+"2019-08","Other EU",1,true
+"2019-08","EU",617.4,true
+"2019-08","Switzerland",60.4,false
+"2019-08","USA",28.8,false
+"2019-08","Canada",6.2,false
+"2019-08","Rest of WORLD",0.7,true
+"2019-08","Total",3700.4,true
+"2019-09","South Africa",645.3,false
+"2019-09","Namibia",120.2,false
+"2019-09","Lesotho",1.7,false
+"2019-09","SACU",767.2,true
+"2019-09","Zimbabwe",28.4,false
+"2019-09","Zambia",23.9,false
+"2019-09","Congo, (Kinshasa)",14,false
+"2019-09","Mozambique",1.8,false
+"2019-09","Other SADC",2.1,true
+"2019-09","SADC",837.4,true
+"2019-09","Other Africa",4.1,true
+"2019-09","Africa New",841.4,false
+"2019-09","India",616.8,false
+"2019-09","UAE",506.7,false
+"2019-09","Israel",300.8,false
+"2019-09","Hong Kong, SAR",283.2,false
+"2019-09","Singapore",151.8,false
+"2019-09","Viet Nam",90.1,false
+"2019-09","Other Asia",0.4,true
+"2019-09","Asia New",1949.9,false
+"2019-09","Belgium",724.3,false
+"2019-09","Netherlands",40.1,false
+"2019-09","Greece",2.8,false
+"2019-09","Malta",1.8,false
+"2019-09","Other EU",0.8,true
+"2019-09","EU New",769.8,false
+"2019-09","Switzerland",601.8,false
+"2019-09","USA",59.1,false
+"2019-09","Canada",27.5,false
+"2019-09","Rest of WORLD",1.1,true
+"2019-09","Total",4250.6,true
+"2019-10","South Africa",264.2,false
+"2019-10","Namibia",25.1,false
+"2019-10","Lesotho",1,false
+"2019-10","Swaziland",0.1,false
+"2019-10","SACU",290.4,true
+"2019-10","Zimbabwe",34.1,false
+"2019-10","Zambia",32,false
+"2019-10","Mozambique",1.5,false
+"2019-10","Other SADC",3.1,true
+"2019-10","SADC",361.1,true
+"2019-10","OTHER Africa",0.2,true
+"2019-10","Africa New",362.8,false
+"2019-10","India",623.4,false
+"2019-10","UAE",405.1,false
+"2019-10","Israel",178.2,false
+"2019-10","Hong Kong",83.2,false
+"2019-10","Japan",27.4,false
+"2019-10","Other Asia",1.3,true
+"2019-10","Asia New",1318.6,false
+"2019-10","Belgium",317.5,false
+"2019-10","Netherlands",54.4,false
+"2019-10","Greece",2.7,false
+"2019-10","UK",1.7,false
+"2019-10","Other EU",0.2,true
+"2019-10","EU New",376.5,false
+"2019-10","Switzerland",54.1,false
+"2019-10","USA",47.4,false
+"2019-10","Canada",2.3,false
+"2019-10","Rest of World",0.1,true
+"2019-10","Total",2161.9,true
+"2019-11","South Africa",342.4,false
+"2019-11","Namibia",29.8,false
+"2019-11","Swaziland",0.9,false
+"2019-11","Lesotho",0.2,false
+"2019-11","SACU",373.3,true
+"2019-11","Zambia",27,false
+"2019-11","Zimbabwe",26.3,false
+"2019-11","DRC",2.9,false
+"2019-11","Other SADC",4.3,true
+"2019-11","SADC",433.9,true
+"2019-11","Other Africa",0.9,true
+"2019-11","Africa",434.7,true
+"2019-11","India",1285,false
+"2019-11","UAE",1064.7,false
+"2019-11","Israel",301.2,false
+"2019-11","Hong Kong",132,false
+"2019-11","Viet Nam",57.6,false
+"2019-11","Japan",23.4,false
+"2019-11","Singapore",8.3,false
+"2019-11","Other Asia",1285,true
+"2019-11","ASIA",2872.3,true
+"2019-11","Belgium",1087.2,false
+"2019-11","Germany",2.9,false
+"2019-11","UK",2.5,false
+"2019-11","Netherlands",2.3,false
+"2019-11","Other EU",2.5,true
+"2019-11","EU",1097.5,true
+"2019-11","Switzerland",76.4,false
+"2019-11","USA",66.1,false
+"2019-11","Canada",2.4,false
+"2019-11","Rest of World",0.3,true
+"2019-11","Total",4549.6,true
+"2019-12","South Africa",382.3,false
+"2019-12","Namibia",250.2,false
+"2019-12","Swaziland",2.1,false
+"2019-12","SACU",634.7,true
+"2019-12","Zimbabwe",32.7,false
+"2019-12","Zambia",32.2,false
+"2019-12","DRC",6.7,false
+"2019-12","Other SADC",19.3,true
+"2019-12","SADC",725.6,true
+"2019-12","Other Africa",13.1,true
+"2019-12","Africa",738.7,true
+"2019-12","India",1780.9,false
+"2019-12","UAE",977.1,false
+"2019-12","Israel",347,false
+"2019-12","Hong Kong",282.9,false
+"2019-12","Singapore",163.9,false
+"2019-12","Japan",21.9,false
+"2019-12","Other Asia",61.5,true
+"2019-12","ASIA",3635.2,true
+"2019-12","Belgium",1154,false
+"2019-12","Netherlands",8.8,false
+"2019-12","Other EU",1.9,true
+"2019-12","EU",1164.8,true
+"2019-12","USA",139.5,false
+"2019-12","Switzerland",76.3,false
+"2019-12","Canada",18.2,false
+"2019-12","Rest of World",0.2,true
+"2019-12","Total",5772.9,true
+"2020-01","South Africa",832.1,false
+"2020-01","Namibia",143.4,false
+"2020-01","Eswatini",2.5,false
+"2020-01","Lesotho",0.9,false
+"2020-01","SACU",978.9,true
+"2020-01","Zimbabwe",36.4,false
+"2020-01","Zambia",23.3,false
+"2020-01","Other SADC",3.8,true
+"2020-01","SADC",1042.4,true
+"2020-01","Other Africa",1.2,true
+"2020-01","Africa",1043.5,true
+"2020-01","India",1439,false
+"2020-01","UAE",729.6,false
+"2020-01","Israel",342,false
+"2020-01","Singapore",282.1,false
+"2020-01","Hong Kong",133.7,false
+"2020-01","Japan",23.2,false
+"2020-01","Viet Nam",14.2,false
+"2020-01","Other Asia",4.1,true
+"2020-01","ASIA",2967.8,true
+"2020-01","Belgium",957.4,false
+"2020-01","UK",3.1,false
+"2020-01","Netherlands",3.1,false
+"2020-01","Other EU",1.4,true
+"2020-01","EU",965.1,true
+"2020-01","USA",104.2,false
+"2020-01","Switzerland",79.9,false
+"2020-01","Canada",16.2,false
+"2020-01","Rest of World",106.3,true
+"2020-01","Total",5178.8,true
+"2020-04","South Africa",105.3,false
+"2020-04","Namibia",5.3,false
+"2020-04","Eswatini",0,false
+"2020-04","SACU",110.6,true
+"2020-04","Zambia",10.4,false
+"2020-04","Zimbabwe",9.6,false
+"2020-04","Other SADC",3.5,true
+"2020-04","SADC",134.2,true
+"2020-04","Uganda",5.6,false
+"2020-04","Other Africa",0,true
+"2020-04","Africa",139.8,true
+"2020-04","EU",1,true
+"2020-04","Asia",0.1,true
+"2020-04","Norway",2,false
+"2020-04","Rest of the World",0,true
+"2020-04","Total",142.8,true
+"2020-05","South Africa",184,false
+"2020-05","Namibia",10.1,false
+"2020-05","SACU",194.1,true
+"2020-05","Zimbabwe",15.3,false
+"2020-05","Zambia",14.5,false
+"2020-05","Malawi",1,false
+"2020-05","Other SADC",184,true
+"2020-05","SADC",231.1,true
+"2020-05","Other Africa",0.1,true
+"2020-05","Africa",231.2,true
+"2020-05","Hong Kong",18.5,false
+"2020-05","India",12.3,false
+"2020-05","Other Asia",0,true
+"2020-05","Asia",30.8,true
+"2020-05","Belgium",8,false
+"2020-05","Other EU",1.2,true
+"2020-05","EU",9.2,true
+"2020-05","Norway",3.4,false
+"2020-05","Rest of the World",0,true
+"2020-05","Total",274.6,true
+"2020-06","South Africa",366.1,false
+"2020-06","Namibia",23.7,false
+"2020-06","SACU",389.9,true
+"2020-06","Zimbabwe",28,false
+"2020-06","Zambia",23.7,false
+"2020-06","Congo",7.4,false
+"2020-06","Malawi",5.8,false
+"2020-06","Other SADC",0.6,true
+"2020-06","SADC",455.3,true
+"2020-06","Other Africa",0.8,true
+"2020-06","Africa",456.1,true
+"2020-06","Hong Kong",104.8,false
+"2020-06","Israel",46.1,false
+"2020-06","India",44.9,false
+"2020-06","UAE",33,false
+"2020-06","Viet Nam",20.3,false
+"2020-06","Other ASIA",0,true
+"2020-06","ASIA",249.1,true
+"2020-06","Belgium",8,false
+"2020-06","Other EU",1.2,true
+"2020-06","EU",9.2,true
+"2020-06","USA",16.2,false
+"2020-06","Switzerland",1,false
+"2020-06","Rest Of the World",0.5,true
+"2020-06","WORLD",943.5,true
+"2020-07","South Africa",325.9,false
+"2020-07","Namibia",57.1,false
+"2020-07","SACU",383.4,true
+"2020-07","Zambia",44.4,false
+"2020-07","Zimbabwe",31.7,false
+"2020-07","Other SADC",8.9,true
+"2020-07","SADC",468.4,true
+"2020-07","Other AFRICA",0.9,true
+"2020-07","AFRICA",469.3,true
+"2020-07","UAE",111.4,false
+"2020-07","India",106.4,false
+"2020-07","Hong Kong, SAR",101.1,false
+"2020-07","Israel",59.9,false
+"2020-07","Other ASIA",59.4,true
+"2020-07","ASIA",438.2,true
+"2020-07","Belgium",1217.5,false
+"2020-07","Other EU",16.1,true
+"2020-07","EU",1233.6,true
+"2020-07","Rest of the World",2.5,true
+"2020-07","WORLD",2164.8,true
+"2020-08","South Africa",428.5,false
+"2020-08","Namibia",28.7,false
+"2020-08","Lesotho",0,false
+"2020-08","Swaziland",0,false
+"2020-08","SACU",457.3,true
+"2020-08","Zambia",119.3,false
+"2020-08","Other SADC",35.1,true
+"2020-08","SADC",611.7,true
+"2020-08","Other AFRICA",4.2,true
+"2020-08","AFRICA",615.9,true
+"2020-08","India",578.4,false
+"2020-08","UAE",511.9,false
+"2020-08","Hong Kong",141.4,false
+"2020-08","Israel",117.8,false
+"2020-08","Russia",68.5,false
+"2020-08","Singapore",51,false
+"2020-08","Other ASIA",1.7,true
+"2020-08","ASIA",1470.7,true
+"2020-08","Belgium",489.3,false
+"2020-08","Other EU",14.2,true
+"2020-08","EU",503.5,true
+"2020-08","USA",66.1,false
+"2020-08","Rest of the World",3.8,true
+"2020-08","WORLD",2660,true
+"2020-09","South Africa",846.2,false
+"2020-09","Namibia",146.2,false
+"2020-09","SACU",992.4,true
+"2020-09","Other AFRICA",82.8,true
+"2020-09","AFRICA",1075.6,true
+"2020-09","UAE",1800.7,false
+"2020-09","India",1513.6,false
+"2020-09","Israel",228.8,false
+"2020-09","Hong Kong",147.1,false
+"2020-09","Other ASIA",46.5,true
+"2020-09","ASIA",3736.8,true
+"2020-09","Belgium",1881.7,false
+"2020-09","Other EU",5.9,true
+"2020-09","EU",1887.6,true
+"2020-09","Switzerland",0,false
+"2020-09","USA",78.5,false
+"2020-09","Rest of the World",53.3,true
+"2020-09","WORLD",6831.8,true
+"2020-10","South Africa",396.7,false
+"2020-10","Namibia",77.1,false
+"2020-10","Eswatini",0.1,false
+"2020-10","Lesotho",0,false
+"2020-10","SACU",474,true
+"2020-10","Zimbabwe",42.1,false
+"2020-10","Zambia",22.8,false
+"2020-10","Mozambique",3.7,false
+"2020-10","Other SADC",5.9,true
+"2020-10","SADC",548.5,true
+"2020-10","Other Africa",1.2,true
+"2020-10","Africa",549.7,true
+"2020-10","UAE",1455,false
+"2020-10","India",1238.7,false
+"2020-10","Israel",154,false
+"2020-10","Other Asia",203,true
+"2020-10","Asia",3050.6,true
+"2020-10","Belgium",1096.6,false
+"2020-10","Italy",6.1,false
+"2020-10","Netherlands",4.8,false
+"2020-10","Other EU",0.2,true
+"2020-10","EU",1107.8,true
+"2020-10","Switzerland",42.9,false
+"2020-10","USA",17.9,false
+"2020-10","Canada",10.9,false
+"2020-10","Rest of World",69.5,true
+"2020-10","World",4788.5,true
+"2020-11","South Africa",414.4,false
+"2020-11","SACU",433.9,true
+"2020-11","SADC",506.6,true
+"2020-11","Africa",508.3,true
+"2020-11","World",4949.2,true
+"2020-12","South Africa",490.7,false
+"2020-12","Namibia",108.6,false
+"2020-12","Eswatini",0.4,false
+"2020-12","Lesotho",0.1,false
+"2020-12","SACU",599.8,true
+"2020-12","Zimbabwe",54.7,false
+"2020-12","Zambia",27.2,false
+"2020-12","Other SADC",12.2,true
+"2020-12","SADC",693.9,true
+"2020-12","Other Africa",2,true
+"2020-12","Africa",695.9,true
+"2020-12","UAE",1701.7,false
+"2020-12","India",1264.5,false
+"2020-12","Israel",440.3,false
+"2020-12","Singapore",267.9,false
+"2020-12","Hong Kong",247.5,false
+"2020-12","Other Asia",65.1,true
+"2020-12","Asia",3987,true
+"2020-12","Belgium",1069.4,false
+"2020-12","Other EU",1.5,true
+"2020-12","EU",1070.9,true
+"2020-12","USA",89.9,false
+"2020-12","Canada",10.3,false
+"2020-12","UK",12.4,false
+"2020-12","Rest of World",6,true
+"2020-12","World",5872.4,true
+"2021-01","South Africa",619.5,false
+"2021-01","Namibia",127.1,false
+"2021-01","Eswatini",0,false
+"2021-01","Lesotho",0,false
+"2021-01","SACU",746.7,true
+"2021-01","Zambia",22,false
+"2021-01","Zimbabwe",23.1,false
+"2021-01","Other SADC",3.5,true
+"2021-01","SADC",795.2,true
+"2021-01","Other Africa",1.1,true
+"2021-01","Africa",796.3,true
+"2021-01","UAE",2675,false
+"2021-01","India",1574.7,false
+"2021-01","Singapore",464.8,false
+"2021-01","Israel",409.8,false
+"2021-01","Hong Kong",229.6,false
+"2021-01","Other Asia",41.9,true
+"2021-01","Asia",5395.8,true
+"2021-01","Belgium",2237.2,false
+"2021-01","Other EU",3.2,true
+"2021-01","EU",2240.4,true
+"2021-01","USA",74.9,false
+"2021-01","Rest of World",9.6,true
+"2021-01","World",8517,true
+"2021-02","South Africa",576.2,false
+"2021-02","Namibia",22.1,false
+"2021-02","Swaziland",0,false
+"2021-02","Lesotho",0,false
+"2021-02","SACU",598.3,true
+"2021-02","Other SADC",60,true
+"2021-02","SADC",658.3,true
+"2021-02","Other Africa",2.5,true
+"2021-02","Africa",660.8,true
+"2021-02","UAE",1981.8,false
+"2021-02","India",1082.5,false
+"2021-02","Singapore",520.6,false
+"2021-02","Israel",434.3,false
+"2021-02","Hong Kong",107.9,false
+"2021-02","Viet Nam",70.4,false
+"2021-02","Other Asia",27.2,true
+"2021-02","Asia",4224.7,true
+"2021-02","Belgium",1367.7,false
+"2021-02","Other EU",0.1,true
+"2021-02","EU",1367.8,true
+"2021-02","USA",71.4,false
+"2021-02","Rest of World",5.4,true
+"2021-02","World",6330.1,true
+"2021-03","South Africa",597.5,false
+"2021-03","Namibia",19.4,false
+"2021-03","SACU",617,true
+"2021-03","Zimbabwe",38.1,false
+"2021-03","Zambia",20.2,false
+"2021-03","DRC",5,false
+"2021-03","Other SADC",3,true
+"2021-03","SADC",683.4,true
+"2021-03","Other AFRICA",2,true
+"2021-03","AFRICA",685.4,true
+"2021-03","UAE",2665.5,false
+"2021-03","India",2030.3,false
+"2021-03","Singapore",415.1,false
+"2021-03","Israel",383.4,false
+"2021-03","Hong Kong",237.9,false
+"2021-03","Other ASIA",1,true
+"2021-03","ASIA",5733.2,true
+"2021-03","Belgium",1499.6,false
+"2021-03","Germany",4.6,false
+"2021-03","Other EU",0.2,true
+"2021-03","EU",1504.4,true
+"2021-03","USA",93.8,false
+"2021-03","Rest Of the World",2.6,true
+"2021-03","WORLD",8019.4,true
+"2021-04","South Africa",561.7,false
+"2021-04","Namibia",45.1,false
+"2021-04","Lesotho",0.1,false
+"2021-04","Swaziland",0,false
+"2021-04","SACU",606.9,true
+"2021-04","Zimbabwe",50.1,false
+"2021-04","Other SADC",45.7,true
+"2021-04","SADC",702.7,true
+"2021-04","Other Africa",0.8,true
+"2021-04","Africa",703.5,true
+"2021-04","UAE",989.8,false
+"2021-04","India",756.9,false
+"2021-04","Singapore",417.7,false
+"2021-04","Israel",271.3,false
+"2021-04","Hong Kong",99.2,false
+"2021-04","Other Asia",36.3,true
+"2021-04","Asia",2571.2,true
+"2021-04","Belgium",1332.2,false
+"2021-04","Other EU",11.4,true
+"2021-04","EU",1343.7,true
+"2021-04","Switzerland",191.5,false
+"2021-04","Rest of World",29.3,true
+"2021-04","World",4839.2,true
+"2021-05","South Africa",459.1,false
+"2021-05","Namibia",49.5,false
+"2021-05","Lesotho",0,false
+"2021-05","Eswatini",0,false
+"2021-05","SACU",508.6,true
+"2021-05","Other SADC",56.9,true
+"2021-05","SADC",565.5,true
+"2021-05","Other Africa",0.8,true
+"2021-05","Africa",566.3,true
+"2021-05","UAE",1254.5,false
+"2021-05","India",968,false
+"2021-05","Hong Kong",298.9,false
+"2021-05","Israel",283.5,false
+"2021-05","Japan",63.3,false
+"2021-05","Other ASIA",29.5,true
+"2021-05","ASIA",2897.6,true
+"2021-05","Belgium",1205.7,false
+"2021-05","Other EU",17.1,true
+"2021-05","EU",1222.8,true
+"2021-05","USA",105.5,false
+"2021-05","Rest of the World",17.6,true
+"2021-05","TOTAL WORLD",4809.8,true
+"2021-06","South Africa",615.4,false
+"2021-06","Namibia",28.9,false
+"2021-06","Lesotho",0.1,false
+"2021-06","Eswatini",0,false
+"2021-06","SACU",644.4,true
+"2021-06","Zimbabwe",55.9,false
+"2021-06","Zambia",18.3,false
+"2021-06","Other SADC",8.9,true
+"2021-06","SADC",727.5,true
+"2021-06","Other Africa",0.1,true
+"2021-06","Africa",727.6,true
+"2021-06","UAE",1941.4,false
+"2021-06","India",1193.8,false
+"2021-06","Israel",474.9,false
+"2021-06","Singapore",341.3,false
+"2021-06","Hong Kong",242.6,false
+"2021-06","Other Asia",101.4,true
+"2021-06","Asia",4295.3,true
+"2021-06","Belgium",1874.8,false
+"2021-06","Other EU",6.7,true
+"2021-06","EU",1881.6,true
+"2021-06","USA",99.3,false
+"2021-06","Rest of World",20.4,true
+"2021-06","World",7024.2,true
+"2021-07","South Africa",745,false
+"2021-07","Namibia",45.3,false
+"2021-07","Lesotho",0,false
+"2021-07","Swaziland",0.4,false
+"2021-07","SACU",790.7,true
+"2021-07","Other SADC",90.1,true
+"2021-07","SADC",880.8,true
+"2021-07","Other Africa",2.6,true
+"2021-07","Africa",883.4,true
+"2021-07","UAE",1998.7,false
+"2021-07","India",1422.5,false
+"2021-07","Israel",482.4,false
+"2021-07","Hong Kong",481.1,false
+"2021-07","Singapore",432.6,false
+"2021-07","Other Asia",144.1,true
+"2021-07","Asia",4961.3,true
+"2021-07","Belgium",1633.7,false
+"2021-07","Other EU",6.5,true
+"2021-07","EU",1640.1,true
+"2021-07","Rest of the World",120.4,true
+"2021-07","World",7605.2,true
+"2021-08","South Africa",832.6,false
+"2021-08","Namibia",30,false
+"2021-08","SACU",863.3,true
+"2021-08","Other SADC",51.1,true
+"2021-08","SADC",914.4,true
+"2021-08","Other Africa",5.5,true
+"2021-08","Africa",919.9,true
+"2021-08","India",1238.3,false
+"2021-08","UAE",1175.3,false
+"2021-08","Israel",438.8,false
+"2021-08","Singapore",441.4,false
+"2021-08","China",355.8,false
+"2021-08","Hong Kong",307.8,false
+"2021-08","Other Asia",1342.5,true
+"2021-08","Asia",4061.6,true
+"2021-08","Belgium",1890.8,false
+"2021-08","Other EU",4.5,true
+"2021-08","EU",1895.3,true
+"2021-08","USA",97.3,false
+"2021-08","Rest of World",10.5,true
+"2021-08","World",6984.5,true
+"2021-09","South Africa",578.4,false
+"2021-09","Namibia",58.2,false
+"2021-09","Eswatini",0.3,false
+"2021-09","Lesotho",0.4,false
+"2021-09","SACU",637.3,true
+"2021-09","Other SADC",82.6,true
+"2021-09","SADC",719.9,true
+"2021-09","Other Africa",1.5,true
+"2021-09","Africa",721.4,true
+"2021-09","UAE",1206.6,false
+"2021-09","Singapore",824.2,false
+"2021-09","India",535.3,false
+"2021-09","Hong Kong",400.6,false
+"2021-09","Israel",250.8,false
+"2021-09","China",220.8,false
+"2021-09","Other Asia",33.9,true
+"2021-09","Asia",3472.3,true
+"2021-09","Belgium",1677.9,false
+"2021-09","Other EU",4.2,true
+"2021-09","EU",1682.1,true
+"2021-09","USA",104.2,false
+"2021-09","Canada",68.2,false
+"2021-09","Rest of World",29.2,true
+"2021-09","World",6077.4,true
+"2021-10","South Africa",386.7,false
+"2021-10","Namibia",36.6,false
+"2021-10","Eswatini",0.2,false
+"2021-10","Lesotho",0.2,false
+"2021-10","SACU",423.6,true
+"2021-10","Zimbabwe",31.5,false
+"2021-10","Zambia",21.4,false
+"2021-10","Other SADC",10.4,true
+"2021-10","SADC",486.9,true
+"2021-10","Other Africa",3.9,true
+"2021-10","Africa",490.8,true
+"2021-10","UAE",1395.1,false
+"2021-10","India",1011.8,false
+"2021-10","Hong Kong",376.1,false
+"2021-10","Israel",319.4,false
+"2021-10","China",125.4,false
+"2021-10","Other Asia",21.2,true
+"2021-10","Asia",3249,true
+"2021-10","Belgium",1062,false
+"2021-10","Other EU",4.7,true
+"2021-10","EU",1066.6,true
+"2021-10","USA",126.6,false
+"2021-10","Rest of World",27.6,true
+"2021-10","TOTAL",4960.7,true
+"2021-11","South Africa",666.9,false
+"2021-11","Namibia",212.4,false
+"2021-11","Swaziland",0.3,false
+"2021-11","Lesotho",0,false
+"2021-11","SACU",879.6,true
+"2021-11","Zambia",124,false
+"2021-11","Zimbabwe",50.6,false
+"2021-11","Other SADC",6.1,true
+"2021-11","SADC",1060.3,true
+"2021-11","Other Africa",1.7,true
+"2021-11","Africa",1062,true
+"2021-11","UAE",1197.1,false
+"2021-11","India",781.5,false
+"2021-11","Hong Kong",439.4,false
+"2021-11","Israel",360.4,false
+"2021-11","Singapore",335.3,false
+"2021-11","Other Asia",172.2,true
+"2021-11","Asia",3285.9,true
+"2021-11","Belgium",1305.1,false
+"2021-11","Other EU",1.9,true
+"2021-11","EU",1307.1,true
+"2021-11","USA",172.6,false
+"2021-11","Rest of the World",87.4,true
+"2021-11","World",5915,true
+"2021-12","South Africa",478.6,false
+"2021-12","Namibia",143.9,false
+"2021-12","Eswatini",0,false
+"2021-12","Lesotho",0,false
+"2021-12","SACU",622.6,true
+"2021-12","Zimbabwe",55.5,false
+"2021-12","Zambia",46.9,false
+"2021-12","Other SADC",12.4,true
+"2021-12","SADC",737.5,true
+"2021-12","Other Africa",3,true
+"2021-12","Africa",740.5,true
+"2021-12","UAE",1677.9,false
+"2021-12","India",1036,false
+"2021-12","Hong Kong",537.6,false
+"2021-12","Singapore",534.2,false
+"2021-12","Israel",501.6,false
+"2021-12","Other Asia",198.4,true
+"2021-12","Asia",4485.5,true
+"2021-12","Belgium",1540.8,false
+"2021-12","Other EU",1.6,true
+"2021-12","EU",1542.4,true
+"2021-12","Switzerland",170.8,false
+"2021-12","USA",146,false
+"2021-12","Rest of the World",44.9,true
+"2021-12","World",7130.1,true
+"2022-01","South Africa",727.4,false
+"2022-01","Namibia",172.8,false
+"2022-01","Swaziland",0.3,false
+"2022-01","Lesotho",0.1,false
+"2022-01","SACU",900.6,true
+"2022-01","Zambia",36.4,false
+"2022-01","Zimbabwe",30.5,false
+"2022-01","Other SADC",4.6,true
+"2022-01","SADC",972,true
+"2022-01","Other Africa",0.3,true
+"2022-01","Africa",972.4,true
+"2022-01","India",1944,false
+"2022-01","UAE",1753.1,false
+"2022-01","Singapore",641.3,false
+"2022-01","Israel",433.1,false
+"2022-01","Hong Kong",187.6,false
+"2022-01","Other Asia",182.8,true
+"2022-01","Asia",5141.9,true
+"2022-01","Belgium",1280.5,false
+"2022-01","Other EU",16.9,true
+"2022-01","EU",1297.4,true
+"2022-01","USA",127.1,false
+"2022-01","Rest of the World",55.8,true
+"2022-01","World",7594.6,true
+"2022-04","South Africa",1011.5,false
+"2022-04","Namibia",200.4,false
+"2022-04","Eswatini",0.8,false
+"2022-04","Lesotho",0.3,false
+"2022-04","SACU",1213,true
+"2022-04","Other SADC",64.5,true
+"2022-04","SADC",1277.5,true
+"2022-04","Other Africa",1.2,true
+"2022-04","Africa",1278.7,true
+"2022-04","UAE",1101.9,false
+"2022-04","India",1044.5,false
+"2022-04","Hong Kong",558.6,false
+"2022-04","Singapore",528.1,false
+"2022-04","Israel",307.8,false
+"2022-04","China",230,false
+"2022-04","Cambodia",80,false
+"2022-04","Other Asia",2.5,true
+"2022-04","Asia",3853.5,true
+"2022-04","Belgium",1080.6,false
+"2022-04","Other EU",6.5,true
+"2022-04","EU",1087,true
+"2022-04","USA",148.9,false
+"2022-04","Rest of the World",61.6,true
+"2022-04","Total World",6429.7,true
+"2022-05","South Africa",557.3,false
+"2022-05","Namibia",100.8,false
+"2022-05","Lesotho",0.4,false
+"2022-05","Eswatini",0.3,false
+"2022-05","SACU",658.9,true
+"2022-05","Other SADC",140.7,true
+"2022-05","SADC",799.7,true
+"2022-05","Other Africa",2.8,true
+"2022-05","Africa",802.5,true
+"2022-05","UAE",2197.2,false
+"2022-05","India",1690.4,false
+"2022-05","Hong Kong",653.6,false
+"2022-05","Israel",522.5,false
+"2022-05","China",212.5,false
+"2022-05","Other Asia",177.1,true
+"2022-05","Asia",5453.3,true
+"2022-05","Belgium",2002,false
+"2022-05","Other EU",1.7,true
+"2022-05","EU",2003.7,true
+"2022-05","USA",283.1,false
+"2022-05","Switzerland",229.2,false
+"2022-05","Rest of the World",92.4,true
+"2022-05","Total World",8864.2,true
+"2022-06","South Africa",1091.7,false
+"2022-06","Namibia",176.6,false
+"2022-06","Eswatini",0.3,false
+"2022-06","Lesotho",0.6,false
+"2022-06","SACU",1269.1,true
+"2022-06","Zimbabwe",58.4,false
+"2022-06","Zambia",25.4,false
+"2022-06","Other SADC",22.2,true
+"2022-06","SADC",1375.2,true
+"2022-06","Other Africa",1.4,true
+"2022-06","Africa",1376.6,true
+"2022-06","UAE",2926.8,false
+"2022-06","India",1642.4,false
+"2022-06","Israel",765.3,false
+"2022-06","Hong Kong",746.3,false
+"2022-06","Singapore",577.8,false
+"2022-06","Other Asia",283.4,true
+"2022-06","Asia",6942,true
+"2022-06","Belgium",1787.6,false
+"2022-06","Other EU",14.5,true
+"2022-06","EU",1802,true
+"2022-06","USA",173.2,false
+"2022-06","Anguilla",50.9,false
+"2022-06","Rest of the World",10.1,true
+"2022-06","Total World",10354.9,true
+"2022-07","South Africa",946.3,false
+"2022-07","Namibia",263.7,false
+"2022-07","Eswatini",0.6,false
+"2022-07","Lesotho",0.1,false
+"2022-07","SACU",1210.7,true
+"2022-07","Zimbabwe",70.3,false
+"2022-07","Zambia",29.9,false
+"2022-07","Other SADC",20.7,true
+"2022-07","SADC",1331.6,true
+"2022-07","Other Africa",2.4,true
+"2022-07","Africa",1334,true
+"2022-07","UAE",3102.4,false
+"2022-07","India",1683.3,false
+"2022-07","Israel",786.8,false
+"2022-07","Singapore",543.6,false
+"2022-07","Hong Kong",548.8,false
+"2022-07","China",296.6,false
+"2022-07","Other Asia",85.9,true
+"2022-07","Asia",7047.4,true
+"2022-07","Belgium",1436.4,false
+"2022-07","Other EU",1.3,true
+"2022-07","EU",1437.7,true
+"2022-07","USA",76.6,false
+"2022-07","Anguilla",66.7,false
+"2022-07","Rest of the World",52.9,true
+"2022-07","Total World",10015.3,true
+"2022-08","South Africa",878.6,false
+"2022-08","Namibia",209.8,false
+"2022-08","Eswatini",0.1,false
+"2022-08","Lesotho",0.1,false
+"2022-08","SACU",1088.6,true
+"2022-08","Zimbabwe",74.4,false
+"2022-08","Zambia",21.8,false
+"2022-08","Other SADC",37.6,true
+"2022-08","SADC",1222.4,true
+"2022-08","Other Africa",0.8,true
+"2022-08","Africa",1223.2,true
+"2022-08","UAE",3322.7,false
+"2022-08","India",1745.1,false
+"2022-08","Israel",758.1,false
+"2022-08","Hong Kong",612.8,false
+"2022-08","Singapore",484.2,false
+"2022-08","China",366.9,false
+"2022-08","Other Asia",162.6,true
+"2022-08","Asia",7452.4,true
+"2022-08","Belgium",1858.4,false
+"2022-08","Other EU",1.3,true
+"2022-08","EU",1859.7,true
+"2022-08","USA",142.3,false
+"2022-08","Anguilla",72.6,false
+"2022-08","Rest of World",8.2,true
+"2022-08","Total World",10758.4,true
+"2022-09","South Africa",1057.8,false
+"2022-09","Namibia",323.9,false
+"2022-09","Eswatini",0.5,false
+"2022-09","Lesotho",0.1,false
+"2022-09","SACU",1382.4,true
+"2022-09","Zimbabwe",72.7,false
+"2022-09","Zambia",27.3,false
+"2022-09","Other SADC",22.9,true
+"2022-09","SADC",1505.2,true
+"2022-09","Other Africa",0.7,true
+"2022-09","Africa",1505.9,true
+"2022-09","UAE",2784.7,false
+"2022-09","India",1160.7,false
+"2022-09","Hong Kong",618.6,false
+"2022-09","Israel",579.8,false
+"2022-09","Singapore",378.4,false
+"2022-09","China",238.3,false
+"2022-09","Other Asia",163.4,true
+"2022-09","Asia",5924,true
+"2022-09","Belgium",1083.5,false
+"2022-09","Other EU",0.6,true
+"2022-09","EU",1084.1,true
+"2022-09","USA",218.8,false
+"2022-09","Anguilla",54.7,false
+"2022-09","Rest of World",31.5,true
+"2022-09","Total World",8819,true
+"2022-10","South Africa",802.2,false
+"2022-10","Namibia",79.7,false
+"2022-10","Lesotho",0,false
+"2022-10","Eswatini",0,false
+"2022-10","SACU",882,true
+"2022-10","Zambia",51.5,false
+"2022-10","Zimbabwe",74.9,false
+"2022-10","Other SADC",904.2,true
+"2022-10","SADC",1030.5,true
+"2022-10","Other Africa",0.7,true
+"2022-10","Africa",1031.2,true
+"2022-10","UAE",498.6,false
+"2022-10","China",383.8,false
+"2022-10","India",315,false
+"2022-10","Israel",265.7,false
+"2022-10","Hong Kong",213.6,false
+"2022-10","Singapore",194,false
+"2022-10","Other Asia",1.1,true
+"2022-10","Asia",1871.8,true
+"2022-10","Belgium",916.1,false
+"2022-10","Other EU",2.3,true
+"2022-10","EU",918.4,true
+"2022-10","USA",92.1,false
+"2022-10","Anguilla",50.1,false
+"2022-10","Rest of World",5.3,true
+"2022-10","Total World",3968.9,true
+"2022-11","South Africa",858.4,false
+"2022-11","Namibia",249.7,false
+"2022-11","Lesotho",1.9,false
+"2022-11","Swaziland",0.7,false
+"2022-11","SACU",1110.7,true
+"2022-11","Zimbabwe",79.9,false
+"2022-11","Other SADC",1170,true
+"2022-11","SADC",1249.9,true
+"2022-11","Other Africa",1.8,true
+"2022-11","Africa",1251.7,true
+"2022-11","UAE",2456.7,false
+"2022-11","India",1102.3,false
+"2022-11","Hong Kong",552.3,false
+"2022-11","Israel",417.2,false
+"2022-11","China",256,false
+"2022-11","Singapore",164.9,false
+"2022-11","Cambodia",144.4,false
+"2022-11","Other Asia",94.6,true
+"2022-11","Asia",5188.5,true
+"2022-11","Belgium",1714.3,false
+"2022-11","Other EU",1.1,true
+"2022-11","EU",1715.4,true
+"2022-11","USA",167,false
+"2022-11","Rest of World",59.6,true
+"2022-11","Total World",8382.1,true
+"2022-12","South Africa",390.4,false
+"2022-12","Namibia",64.7,false
+"2022-12","Lesotho",1.7,false
+"2022-12","Eswatini",0.1,false
+"2022-12","SACU",456.9,true
+"2022-12","Zimbabwe",142.8,false
+"2022-12","Other SADC",60.3,true
+"2022-12","SADC",660.1,true
+"2022-12","Other Africa",2.8,true
+"2022-12","Africa",662.9,true
+"2022-12","UAE",2851.1,false
+"2022-12","India",998.1,false
+"2022-12","Hong Kong",556.7,false
+"2022-12","Israel",485.2,false
+"2022-12","China",414.9,false
+"2022-12","Cambodia",93.5,false
+"2022-12","Other Asia",58.3,true
+"2022-12","Asia",5457.8,true
+"2022-12","Belgium",1312.3,false
+"2022-12","Other EU",1.9,true
+"2022-12","EU",1314.2,true
+"2022-12","USA",324,false
+"2022-12","Rest of World",84.4,true
+"2022-12","Total World",7843.4,true
+"2023-02","South Africa",774.5,false
+"2023-02","Namibia",131.7,false
+"2023-02","Lesotho",0.7,false
+"2023-02","Eswatini",0.2,false
+"2023-02","SACU",907.2,true
+"2023-02","Zimbabwe",72.8,false
+"2023-02","Other SADC",58.4,true
+"2023-02","SADC",1036.5,true
+"2023-02","Other Africa",1.7,true
+"2023-02","Africa",1040.1,true
+"2023-02","UAE",1437.8,false
+"2023-02","India",627.5,false
+"2023-02","China",405.6,false
+"2023-02","Hong Kong",373.1,false
+"2023-02","Israel",259.7,false
+"2023-02","Singapore",253.3,false
+"2023-02","Other Asia",96.6,true
+"2023-02","Asia",3453.6,true
+"2023-02","Belgium",484.6,false
+"2023-02","Other EU",0.3,true
+"2023-02","EU",484.9,true
+"2023-02","USA",71.4,false
+"2023-02","Rest of World",44.7,true
+"2023-02","Total World",5094.6,true
+"2023-03","South Africa",804,false
+"2023-03","Namibia",26.6,false
+"2023-03","Eswatini",0.6,false
+"2023-03","Lesotho",0.4,false
+"2023-03","SACU",831.6,true
+"2023-03","Zimbabwe",59.3,false
+"2023-03","Other SADC",44.7,true
+"2023-03","SADC",935.6,true
+"2023-03","Other Africa",1.3,true
+"2023-03","Africa",936.9,true
+"2023-03","UAE",2117.4,false
+"2023-03","India",887.3,false
+"2023-03","Hong Kong",511.8,false
+"2023-03","Israel",410.8,false
+"2023-03","China",405.6,false
+"2023-03","Singapore",305.8,false
+"2023-03","Other Asia",72.9,true
+"2023-03","Asia",4711.5,true
+"2023-03","Belgium",1755.2,false
+"2023-03","Other EU",2.3,true
+"2023-03","EU",1757.5,true
+"2023-03","USA",204.5,false
+"2023-03","Rest of the World",39.3,true
+"2023-03","World",7649.7,true
+"2023-04","South Africa",782.9,false
+"2023-04","Namibia",95.2,false
+"2023-04","Eswatini",0.2,false
+"2023-04","Lesotho",0.1,false
+"2023-04","SACU",878.4,true
+"2023-04","Zimbabwe",75.3,false
+"2023-04","Other SADC",37.4,true
+"2023-04","SADC",991.1,true
+"2023-04","Other Africa",1.6,true
+"2023-04","Africa",992.7,true
+"2023-04","UAE",1707.1,false
+"2023-04","India",1097.1,false
+"2023-04","Hong Kong",513,false
+"2023-04","China",314.9,false
+"2023-04","Singapore",306.3,false
+"2023-04","Israel",230.2,false
+"2023-04","Other Asia",79.5,true
+"2023-04","Asia",4248.1,true
+"2023-04","Belgium",811.3,false
+"2023-04","Other EU",5.7,true
+"2023-04","EU",817,true
+"2023-04","USA",89.2,false
+"2023-04","Rest of the World",49.6,true
+"2023-04","World",6196.6,true
+"2023-05","South Africa",585.4,false
+"2023-05","Namibia",33.3,false
+"2023-05","Eswatini",0.9,false
+"2023-05","Lesotho",0.5,false
+"2023-05","SACU",620.1,true
+"2023-05","Zimbabwe",110.7,false
+"2023-05","Other SADC",63,true
+"2023-05","SADC",793.7,true
+"2023-05","Other Africa",18.1,true
+"2023-05","Africa",811.7,true
+"2023-05","UAE",3181.6,false
+"2023-05","India",1406.2,false
+"2023-05","China",495.2,false
+"2023-05","Hong Kong",442.3,false
+"2023-05","Israel",347.4,false
+"2023-05","Other Asia",163.7,true
+"2023-05","Asia",6036.3,true
+"2023-05","Belgium",1476.1,false
+"2023-05","Other EU",0.3,true
+"2023-05","EU",1476.5,true
+"2023-05","USA",162.4,false
+"2023-05","Rest of the World",50.5,true
+"2023-05","World",8537.5,true
+"2023-08","South Africa",825.8,false
+"2023-08","Namibia",139.7,false
+"2023-08","Eswatini",0.3,false
+"2023-08","Lesotho",3.2,false
+"2023-08","SACU",969.1,true
+"2023-08","Zimbabwe",106.1,false
+"2023-08","Zambia",35.2,false
+"2023-08","Other SADC",16.7,true
+"2023-08","SADC",1127,true
+"2023-08","Other Africa",2,true
+"2023-08","Africa",1129.1,true
+"2023-08","UAE",2171.3,false
+"2023-08","India",943.4,false
+"2023-08","China",343,false
+"2023-08","Israel",293.3,false
+"2023-08","Hong Kong",212.3,false
+"2023-08","Other Asia",262.4,true
+"2023-08","Asia",4225.7,true
+"2023-08","Belgium",837.8,false
+"2023-08","Other EU",1.8,true
+"2023-08","EU",839.6,true
+"2023-08","Australia",272.3,false
+"2023-08","USA",142.3,false
+"2023-08","Rest of the World",25.9,true
+"2023-08","World",6634.7,true
+"2023-09","South Africa",766.7,false
+"2023-09","Namibia",29.9,false
+"2023-09","Eswatini",1.2,false
+"2023-09","Lesotho",0.5,false
+"2023-09","SACU",798.3,true
+"2023-09","Zimbabwe",93.3,false
+"2023-09","Zambia",25.9,false
+"2023-09","Other SADC",25.1,true
+"2023-09","SADC",942.5,true
+"2023-09","Other Africa",1.1,true
+"2023-09","Africa",943.7,true
+"2023-09","UAE",901.4,false
+"2023-09","China",432.2,false
+"2023-09","India",364,false
+"2023-09","Hong Kong",217.2,false
+"2023-09","Israel",94.3,false
+"2023-09","Other Asia",61.1,true
+"2023-09","Asia",2070.3,true
+"2023-09","Belgium",461.3,false
+"2023-09","Other EU",0.6,true
+"2023-09","EU",461.9,true
+"2023-09","Australia",258.1,false
+"2023-09","USA",57.3,false
+"2023-09","Rest of World",32.8,true
+"2023-09","Total World",3823.9,true
+"2023-10","South Africa",511.5,false
+"2023-10","Namibia",46.2,false
+"2023-10","Lesotho",0.1,false
+"2023-10","Eswatini",0.5,false
+"2023-10","SACU",558.3,true
+"2023-10","Zimbabwe",103.3,false
+"2023-10","DRC",71.7,false
+"2023-10","Zambia",31,false
+"2023-10","Other SADC",9.4,true
+"2023-10","SADC",773.7,true
+"2023-10","Other Africa",7,true
+"2023-10","Africa",780.7,true
+"2023-10","UAE",593.8,false
+"2023-10","China",347.4,false
+"2023-10","Hong Kong",145.3,false
+"2023-10","India",66,false
+"2023-10","Israel",50.6,false
+"2023-10","Cambodia",37.9,false
+"2023-10","Other Asia",22.8,true
+"2023-10","Asia",1263.8,true
+"2023-10","Belgium",102,false
+"2023-10","Other EU",0.5,true
+"2023-10","EU",102.5,true
+"2023-10","Australia",294.3,false
+"2023-10","USA",223.6,false
+"2023-10","Anguilia",40.5,false
+"2023-10","Rest of the World",4.4,true
+"2023-10","World",2709.9,true
+"2024-01","South Africa",745.3,false
+"2024-01","Namibia",89.6,false
+"2024-01","Lesotho",0,false
+"2024-01","Eswatini",0.3,false
+"2024-01","SACU",835.2,true
+"2024-01","Zimbabwe",91.4,false
+"2024-01","Zambia",22.1,false
+"2024-01","Other SADC",13.7,true
+"2024-01","SADC",962.3,true
+"2024-01","Other Africa",0.2,true
+"2024-01","Africa",962.6,true
+"2024-01","UAE",1273.1,false
+"2024-01","India",912.2,false
+"2024-01","China",441.2,false
+"2024-01","Israel",128.5,false
+"2024-01","Sri Lanka",48.8,false
+"2024-01","Singapore",47.5,false
+"2024-01","Other Asia",2223.5,true
+"2024-01","Asia",2889.4,true
+"2024-01","Belgium",515.7,false
+"2024-01","Other EU",6.5,true
+"2024-01","EU",522.2,true
+"2024-01","Australia",396.2,false
+"2024-01","USA",53.3,false
+"2024-01","Rest of the World",26.2,true
+"2024-01","World",4849.9,true
+"2024-03","South Africa",572,false
+"2024-03","Namibia",32.9,false
+"2024-03","Lesotho",0.5,false
+"2024-03","Eswatini",0,false
+"2024-03","SACU",605.4,true
+"2024-03","Zimbabwe",105.6,false
+"2024-03","Other SADC",44.4,true
+"2024-03","SADC",755.4,true
+"2024-03","Other Africa",0.1,true
+"2024-03","Africa",755.4,true
+"2024-03","UAE",1291.5,false
+"2024-03","India",819.7,false
+"2024-03","China",386.6,false
+"2024-03","Israel",84.2,false
+"2024-03","Singapore",82.7,false
+"2024-03","Hong Kong",62,false
+"2024-03","Viet Nam",47.2,false
+"2024-03","Sri Lanka",46.5,false
+"2024-03","Other Asia",25,true
+"2024-03","Asia",2845.5,true
+"2024-03","Belgium",511.8,false
+"2024-03","Other EU",2,true
+"2024-03","EU",513.8,true
+"2024-03","Australia",335,false
+"2024-03","Rest of the World",68.8,true
+"2024-03","World",4518.5,true
+"2024-04","South Africa",539.4,false
+"2024-04","Namibia",208.4,false
+"2024-04","Lesotho",0.5,false
+"2024-04","Eswatini",0.4,false
+"2024-04","SACU",748.7,true
+"2024-04","Zimbabwe",87.1,false
+"2024-04","Other SADC",55.5,true
+"2024-04","SADC",891.2,true
+"2024-04","Other Africa",1.6,true
+"2024-04","Africa",892.9,true
+"2024-04","UAE",1377.6,false
+"2024-04","India",1233.3,false
+"2024-04","China",344.9,false
+"2024-04","Israel",255.7,false
+"2024-04","Hong Kong",95,false
+"2024-04","Singapore",88.5,false
+"2024-04","Other Asia",59.3,true
+"2024-04","Asia",3454.2,true
+"2024-04","Belgium",717.4,false
+"2024-04","Other EU",7.9,true
+"2024-04","EU",725.4,true
+"2024-04","Australia",261.1,false
+"2024-04","UK",96.1,false
+"2024-04","Rest of the World",97.8,true
+"2024-04","World",5527.5,true
+"2024-05","South Africa",526,false
+"2024-05","Namibia",41.4,false
+"2024-05","Eswatini",0,false
+"2024-05","Lesotho",0,false
+"2024-05","SACU",573.2,true
+"2024-05","Zimbabwe",94.6,false
+"2024-05","Other SADC",53.2,true
+"2024-05","SADC",721,true
+"2024-05","Other Africa",0,true
+"2024-05","Africa",721,true
+"2024-05","UAE",2038.8,false
+"2024-05","India",874.6,false
+"2024-05","China",372.3,false
+"2024-05","Israel",336.8,false
+"2024-05","Other Asia",94.6,true
+"2024-05","Asia",3717.1,true
+"2024-05","Belgium",697.3,false
+"2024-05","Other EU",29.5,true
+"2024-05","EU",732.8,true
+"2024-05","Australia",549.6,false
+"2024-05","USA",70.9,false
+"2024-05","UK",59.1,false
+"2024-05","Rest of the World",59.1,true
+"2024-05","World",5909.6,true
+"2024-06","South Africa",770.3,false
+"2024-06","Namibia",116.6,false
+"2024-06","Lesotho",0,false
+"2024-06","Eswatini",0,false
+"2024-06","SACU",886.8,true
+"2024-06","Zimbabwe",106.4,false
+"2024-06","Other SADC",76,true
+"2024-06","SADC",1074.4,true
+"2024-06","Other Africa",0,true
+"2024-06","Africa",1074.4,true
+"2024-06","UAE",1368.3,false
+"2024-06","India",719.6,false
+"2024-06","China",364.9,false
+"2024-06","Israel",192.6,false
+"2024-06","Other Asia",111.5,true
+"2024-06","Asia",2751.8,true
+"2024-06","Belgium",618.3,false
+"2024-06","Other EU",5.1,true
+"2024-06","EU",623.3,true
+"2024-06","Australia",532.1,false
+"2024-06","Rest of the World",86.2,true
+"2024-06","TOTAL",5067.7,true
+"2024-07","South Africa",697.9,false
+"2024-07","Namibia",110,false
+"2024-07","Lesotho",4.1,false
+"2024-07","SACU",812.1,true
+"2024-07","Zimbabwe",78.6,false
+"2024-07","Other SADC",51,true
+"2024-07","SADC",941.6,true
+"2024-07","Other Africa",0.3,true
+"2024-07","Africa",942,true
+"2024-07","UAE",552,false
+"2024-07","China",389.1,false
+"2024-07","India",82.5,false
+"2024-07","Israel",59,false
+"2024-07","Other Asia",34.9,true
+"2024-07","Asia",1117.4,true
+"2024-07","Belgium",167.3,false
+"2024-07","Other EU",8.1,true
+"2024-07","EU",6.4,true
+"2024-07","Australia",414.8,false
+"2024-07","Anguilla",38.4,false
+"2024-07","Rest of the World",38,true
+"2024-07","TOTAL",2726,true
+"2024-08","South Africa",452,false
+"2024-08","Namibia",52.1,false
+"2024-08","Lesotho",14.5,false
+"2024-08","Eswatini",0,false
+"2024-08","SACU",518.6,true
+"2024-08","Zimbabwe",95.6,false
+"2024-08","Zambia",63.7,false
+"2024-08","Other SADC",17.4,true
+"2024-08","SADC",692.4,true
+"2024-08","Other Africa",0,true
+"2024-08","Africa",692.4,true
+"2024-08","UAE",672.2,false
+"2024-08","China",440.4,false
+"2024-08","India",341.9,false
+"2024-08","Israel",60.8,false
+"2024-08","Other Asia",23.2,true
+"2024-08","Asia",1538.4,true
+"2024-08","Belgium",202.8,false
+"2024-08","Other EU",5.8,true
+"2024-08","EU",208.6,true
+"2024-08","Australia",382.4,false
+"2024-08","Anguilla",37.7,false
+"2024-08","USA",31.9,false
+"2024-08","Rest of the World",2.9,true
+"2024-08","TOTAL",2897.2,true
+"2024-09","South Africa",789.9,false
+"2024-09","Namibia",219.8,false
+"2024-09","Lesotho",0,false
+"2024-09","Eswatini",0,false
+"2024-09","SACU",1009.7,true
+"2024-09","Zimbabwe",85.9,false
+"2024-09","Zambia",27.5,false
+"2024-09","Other SADC",20.6,true
+"2024-09","SADC",1140.3,true
+"2024-09","Other Africa",0,true
+"2024-09","Africa",1143.7,true
+"2024-09","UAE",724.7,false
+"2024-09","China",381.2,false
+"2024-09","Israel",116.8,false
+"2024-09","India",109.9,false
+"2024-09","Other Asia",20.6,true
+"2024-09","Asia",1349.8,true
+"2024-09","Belgium",425.9,false
+"2024-09","Other EU",0,true
+"2024-09","EU",429.3,true
+"2024-09","Australia",401.8,false
+"2024-09","Anguilla",58.4,false
+"2024-09","USA",48.1,false
+"2024-09","Rest of the World",3.4,true
+"2024-09","TOTAL",3434.5,true
+"2024-10","South Africa",552.9,false
+"2024-10","Namibia",38.8,false
+"2024-10","Lesotho",16.2,false
+"2024-10","Eswatini",0,false
+"2024-10","SACU",611.2,true
+"2024-10","Zimbabwe",100.2,false
+"2024-10","Zambia",45.3,false
+"2024-10","Other SADC",16.2,true
+"2024-10","SADC",769.6,true
+"2024-10","Other Africa",0,true
+"2024-10","Africa",772.8,true
+"2024-10","UAE",911.9,false
+"2024-10","China",375.1,false
+"2024-10","India",258.7,false
+"2024-10","Israel",51.7,false
+"2024-10","Other Asia",35.6,true
+"2024-10","Asia",1633,true
+"2024-10","Belgium",365.4,false
+"2024-10","Other EU",0,true
+"2024-10","EU",368.6,true
+"2024-10","Australia",368.6,false
+"2024-10","Anguilla",58.2,false
+"2024-10","Rest of the World",35.6,true
+"2024-10","TOTAL",3233.6,true
+"2024-11","South Africa",590.6,false
+"2024-11","Lesotho",73.3,false
+"2024-11","Namibia",52.7,false
+"2024-11","Eswatini",2.3,false
+"2024-11","SACU",718.8,true
+"2024-11","Zimbabwe",100.7,false
+"2024-11","Zambia",20.6,false
+"2024-11","Other SADC",18.3,true
+"2024-11","SADC",860.7,true
+"2024-11","Other Africa",4.6,true
+"2024-11","Africa",865.3,true
+"2024-11","China",402.9,false
+"2024-11","UAE",290.7,false
+"2024-11","India",135.1,false
+"2024-11","Israel",57.2,false
+"2024-11","Other Asia",16,true
+"2024-11","Asia",904.2,true
+"2024-11","Belgium",116.7,false
+"2024-11","Other EU",9.2,true
+"2024-11","EU",125.9,true
+"2024-11","Australia",329.6,false
+"2024-11","Anguilla",48.1,false
+"2024-11","USA",16,false
+"2024-11","Rest of the World",2.3,true
+"2024-11","TOTAL",2289.2,true
+"2024-12","South Africa",408.4,false
+"2024-12","Namibia",93.5,false
+"2024-12","Lesotho",0,false
+"2024-12","Eswatini",0,false
+"2024-12","SACU",501.9,true
+"2024-12","Zimbabwe",115.4,false
+"2024-12","Zambia",37.4,false
+"2024-12","Other SADC",12.5,true
+"2024-12","SADC",664.1,true
+"2024-12","Other Africa",6.2,true
+"2024-12","Africa",670.3,true
+"2024-12","UAE",1094.3,false
+"2024-12","India",361.7,false
+"2024-12","China",352.3,false
+"2024-12","Other Asia",46.8,true
+"2024-12","Asia",1858.1,true
+"2024-12","Belgium",124.7,false
+"2024-12","Other EU",3.1,true
+"2024-12","EU",130.9,true
+"2024-12","Australia",377.2,false
+"2024-12","Anguilla",40.5,false
+"2024-12","Rest of the World",43.6,true
+"2024-12","TOTAL",3117.7,true
+"2025-01","South Africa",532.4,false
+"2025-01","Namibia",30.4,false
+"2025-01","Eswatini",0,false
+"2025-01","Lesotho",0,false
+"2025-01","SACU",565.9,true
+"2025-01","Zimbabwe",57.8,false
+"2025-01","Other SADC",42.6,true
+"2025-01","SADC",666.3,true
+"2025-01","Other Africa",6.1,true
+"2025-01","Africa",672.4,true
+"2025-01","UAE",635.9,false
+"2025-01","China",474.6,false
+"2025-01","India",352.9,false
+"2025-01","Israel",88.2,false
+"2025-01","Other Asia",45.6,true
+"2025-01","Asia",1597.3,true
+"2025-01","Belgium",182.6,false
+"2025-01","Other EU",0,true
+"2025-01","EU",182.6,true
+"2025-01","Australia",465.5,false
+"2025-01","USA",66.9,false
+"2025-01","Anguilla",39.6,false
+"2025-01","Rest of the World",18.3,true
+"2025-01","TOTAL",3042.5,true
+"2025-02","South Africa",402.9,false
+"2025-02","Namibia",102.5,false
+"2025-02","Lesotho",3.5,false
+"2025-02","Eswatini",0,false
+"2025-02","SACU",505.4,true
+"2025-02","Zimbabwe",60.1,false
+"2025-02","Other SADC",31.8,true
+"2025-02","SADC",600.9,true
+"2025-02","Other Africa",3.5,true
+"2025-02","Africa",607.9,true
+"2025-02","UAE",714,false
+"2025-02","China",367.6,false
+"2025-02","India",254.5,false
+"2025-02","Israel",88.4,false
+"2025-02","Other Asia",14.1,true
+"2025-02","Asia",1438.5,true
+"2025-02","Belgium",972,false
+"2025-02","Other EU",0,true
+"2025-02","EU",972,true
+"2025-02","Australia",484.2,false
+"2025-02","Rest of the World",35.3,true
+"2025-02","TOTAL",3534.5,true
+"2025-03","South Africa",536.4,false
+"2025-03","Namibia",105.1,false
+"2025-03","Lesotho",0,false
+"2025-03","Eswatini",0,false
+"2025-03","SACU",641.5,true
+"2025-03","Zimbabwe",60.8,false
+"2025-03","Zambia",33.2,false
+"2025-03","Other SADC",16.6,true
+"2025-03","SADC",752.1,true
+"2025-03","Other Africa",0,true
+"2025-03","Africa",752.1,true
+"2025-03","UAE",1305,false
+"2025-03","India",956.7,false
+"2025-03","China",436.9,false
+"2025-03","Israel",88.5,false
+"2025-03","Other Asia",82.9,true
+"2025-03","Asia",2870,true
+"2025-03","Belgium",1299.5,false
+"2025-03","Other EU",5.5,true
+"2025-03","EU",1305,true
+"2025-03","Australia",497.7,false
+"2025-03","USA",71.9,false
+"2025-03","Rest of the World",33.2,true
+"2025-03","TOTAL",5529.8,true
+"2025-05","South Africa",410.8,false
+"2025-05","Namibia",70.8,false
+"2025-05","Lesotho",0,false
+"2025-05","Eswatini",0,false
+"2025-05","SACU",481.6,true
+"2025-05","Zimbabwe",127.5,false
+"2025-05","Zambia",56.7,false
+"2025-05","Other SADC",35.4,true
+"2025-05","SADC",701.1,true
+"2025-05","Other Africa",0,true
+"2025-05","Africa",701.1,true
+"2025-05","UAE",2117.5,false
+"2025-05","India",1338.5,false
+"2025-05","China",453.3,false
+"2025-05","Israel",141.6,false
+"2025-05","Other Asia",106.2,true
+"2025-05","Asia",4157.2,true
+"2025-05","Belgium",1522.7,false
+"2025-05","Other EU",14.2,true
+"2025-05","EU",1529.7,true
+"2025-05","Australia",545.3,false
+"2025-05","Rest of the World",148.7,true
+"2025-05","TOTAL",7082.1,true
+"2025-07","South Africa",579.6,false
+"2025-07","Namibia",69.3,false
+"2025-07","Swaziland",0,false
+"2025-07","Lesotho",0,false
+"2025-07","SACU",642.6,true
+"2025-07","Zimbabwe",100.8,false
+"2025-07","Other SADC",37.8,true
+"2025-07","SADC",787.5,true
+"2025-07","Other Africa",0,true
+"2025-07","Africa",787.5,true
+"2025-07","UAE",1808,false
+"2025-07","India",863.1,false
+"2025-07","China",365.4,false
+"2025-07","Israel",201.6,false
+"2025-07","Hong Kong",88.2,false
+"2025-07","Other Asia",63,true
+"2025-07","Asia",3389.2,true
+"2025-07","Belgium",1644.2,false
+"2025-07","Other EU",6.3,true
+"2025-07","EU",1650.5,true
+"2025-07","Australia",352.8,false
+"2025-07","USA",56.7,false
+"2025-07","Anguilla",44.1,false
+"2025-07","Rest of the World",25.2,true
+"2025-07","TOTAL",6299.7,true
+"2025-08","South Africa",584.2,false
+"2025-08","Namibia",145,false
+"2025-08","Eswatini",0.9,false
+"2025-08","Lesotho",0.8,false
+"2025-08","SACU",731,true
+"2025-08","Zimbabwe",133.1,false
+"2025-08","Zambia",34,false
+"2025-08","DRC",10.1,false
+"2025-08","Other SADC",12.5,true
+"2025-08","SADC",920.7,true
+"2025-08","Other Africa",6.1,true
+"2025-08","Africa",926.8,true
+"2025-08","UAE",1187.8,false
+"2025-08","India",598.1,false
+"2025-08","China",403.5,false
+"2025-08","Israel",159.6,false
+"2025-08","Hong Kong",154,false
+"2025-08","Viet Nam",30.5,false
+"2025-08","Other Asia",1.8,true
+"2025-08","Asia",2535.4,true
+"2025-08","Belgium",1120.3,false
+"2025-08","Other EU",28.5,true
+"2025-08","EU",1148.7,true
+"2025-08","Australia",409.7,false
+"2025-08","USA",37.8,false
+"2025-08","Anguilla",35.4,false
+"2025-08","Canada",11.2,false
+"2025-08","Rest of the World",6,true
+"2025-08","Total",5111,true
+"2025-09","South Africa",722,false
+"2025-09","Namibia",211.4,false
+"2025-09","Eswatini",5.2,false
+"2025-09","Lesotho",0,false
+"2025-09","SACU",938.6,true
+"2025-09","Zimbabwe",113.5,false
+"2025-09","Zambia",46.4,false
+"2025-09","Other SADC",20.6,true
+"2025-09","SADC",1114,true
+"2025-09","Other Africa",0,true
+"2025-09","Africa",1114,true
+"2025-09","UAE",1413.1,false
+"2025-09","India",1031.5,false
+"2025-09","China",366.2,false
+"2025-09","Israel",87.7,false
+"2025-09","Sri Lanka",56.7,false
+"2025-09","Hong Kong",56.7,false
+"2025-09","Viet Nam",15.5,false
+"2025-09","Other Asia",15.5,true
+"2025-09","Asia",3037.6,true
+"2025-09","Belgium",557,false
+"2025-09","Other EU",5.2,true
+"2025-09","EU",557,true
+"2025-09","Australia",376.5,false
+"2025-09","Anguilla",36.1,false
+"2025-09","UK",20.6,false
+"2025-09","Rest of the World",10.3,true
+"2025-09","TOTAL",5157.3,true
+"2025-12","South Africa",472.8,false
+"2025-12","Namibia",111.2,false
+"2025-12","Eswatini",4.6,false
+"2025-12","Lesotho",0,false
+"2025-12","SACU",584,true
+"2025-12","Zimbabwe",129.8,false
+"2025-12","Zambia",37.1,false
+"2025-12","Other SADC",13.9,true
+"2025-12","SADC",764.8,true
+"2025-12","Other Africa",0,true
+"2025-12","Africa",764.8,true
+"2025-12","UAE",1436.9,false
+"2025-12","India",829.7,false
+"2025-12","China",560.8,false
+"2025-12","Israel",143.7,false
+"2025-12","Hong Kong",69.5,false
+"2025-12","Other Asia",27.8,true
+"2025-12","Asia",3068.4,true
+"2025-12","Belgium",352.3,false
+"2025-12","Other EU",13.9,true
+"2025-12","EU",366.2,true
+"2025-12","Australia",361.5,false
+"2025-12","USA",18.5,false
+"2025-12","Rest of the World",46.4,true
+"2025-12","Total",4635.1,true
+"2026-01","South Africa",589.2,false
+"2026-01","Namibia",136,false
+"2026-01","Eswatini",0,false
+"2026-01","Lesotho",0,false
+"2026-01","SACU",725.2,true
+"2026-01","Zimbabwe",95.2,false
+"2026-01","Other SADC",40.8,true
+"2026-01","SADC",865.7,true
+"2026-01","Other Africa",0,true
+"2026-01","Africa",865.7,true
+"2026-01","China",652.7,false
+"2026-01","India",489.5,false
+"2026-01","Israel",63.5,false
+"2026-01","Other Asia",27.2,true
+"2026-01","Asia",2873.5,true
+"2026-01","Belgium",217.6,false
+"2026-01","Other EU",4.5,true
+"2026-01","EU",222.1,true
+"2026-01","Australia",389.8,false
+"2026-01","Switzerland",86.1,false
+"2026-01","Anguilla",77.1,false
+"2026-01","Rest of the World",22.7,true
+"2026-01","Total",4532.4,true
+"2026-03","South Africa",576.5,false
+"2026-03","Namibia",155.7,false
+"2026-03","Eswatini",0,false
+"2026-03","Lesotho",0,false
+"2026-03","SACU",735.6,true
+"2026-03","Zimbabwe",96.1,false
+"2026-03","Zambia",19.9,false
+"2026-03","Other SADC",6.6,true
+"2026-03","SADC",858.2,true
+"2026-03","Other Africa",0,true
+"2026-03","Africa",858.2,true
+"2026-03","UAE",371.1,false
+"2026-03","China",344.6,false
+"2026-03","India",338,false
+"2026-03","Israel",112.7,false
+"2026-03","Hong Kong",56.3,false
+"2026-03","Other Asia",3.3,true
+"2026-03","Asia",1229.3,true
+"2026-03","Belgium",639.5,false
+"2026-03","Other EU",3.3,true
+"2026-03","EU",646.1,true
+"2026-03","Australia",321.4,false
+"2026-03","Switzerland",185.6,false
+"2026-03","Anguilla",53,false
+"2026-03","UK",19.9,false
+"2026-03","Rest of the World",0,true
+"2026-03","Total",3313.5,true
+"2026-04","South Africa",644.3,false
+"2026-04","Namibia",147.8,false
+"2026-04","Eswatini",5.9,false
+"2026-04","Lesotho",0,false
+"2026-04","SACU",798,true
+"2026-04","Zimbabwe",147.8,false
+"2026-04","Zambia",29.6,false
+"2026-04","Other SADC",17.7,true
+"2026-04","SADC",987.2,true
+"2026-04","Other Africa",0,true
+"2026-04","Africa",993.1,true
+"2026-04","UAE",1123.2,false
+"2026-04","China",928.1,false
+"2026-04","India",691.6,false
+"2026-04","Hong Kong",65,false
+"2026-04","Israel",53.2,false
+"2026-04","Viet Nam",11.8,false
+"2026-04","Other Asia",11.8,true
+"2026-04","Asia",2884.8,true
+"2026-04","Belgium",1247.3,false
+"2026-04","Other EU",0,true
+"2026-04","EU",1247.3,true
+"2026-04","Australia",620.7,false
+"2026-04","Anguilla",100.5,false
+"2026-04","Switzerland",41.4,false
+"2026-04","UK",17.7,false
+"2026-04","Rest of the World",11.8,true
+"2026-04","Total",5911.4,true
+"2026-05","South Africa",529.9,false
+"2026-05","Namibia",192.7,false
+"2026-05","Eswatini",4.8,false
+"2026-05","Lesotho",0,false
+"2026-05","SACU",722.6,true
+"2026-05","Zimbabwe",168.6,false
+"2026-05","Zambia",53,false
+"2026-05","Other SADC",9.6,true
+"2026-05","SADC",953.9,true
+"2026-05","Other Africa",0,true
+"2026-05","Africa",953.9,true
+"2026-05","UAE",1339.3,false
+"2026-05","China",674.5,false
+"2026-05","India",621.5,false
+"2026-05","Israel",86.7,false
+"2026-05","Hong Kong",57.8,false
+"2026-05","Cambodia",14.5,false
+"2026-05","Sri Lanka",9.6,false
+"2026-05","Other Asia",9.6,true
+"2026-05","Asia",2818.2,true
+"2026-05","Belgium",419.1,false
+"2026-05","Other EU",4.8,true
+"2026-05","EU",423.9,true
+"2026-05","Australia",491.4,false
+"2026-05","Anguilla",62.6,false
+"2026-05","Canada",33.7,false
+"2026-05","USA",28.9,false
+"2026-05","Rest of the World",0,true
+"2026-05","Total",4817.5,true
+"2026-07","South Africa",650.2,false
+"2026-07","Namibia",67.1,false
+"2026-07","Eswatini",5.2,false
+"2026-07","Lesotho",0,false
+"2026-07","SACU",722.5,true
+"2026-07","Zimbabwe",139.3,false
+"2026-07","Zambia",41.3,false
+"2026-07","Other SADC",25.8,true
+"2026-07","SADC",934.1,true
+"2026-07","Other Africa",0,true
+"2026-07","Africa",934.1,true
+"2026-07","UAE",1579.1,false
+"2026-07","China",624.4,false
+"2026-07","India",598.6,false
+"2026-07","Hong Kong",216.7,false
+"2026-07","Israel",72.2,false
+"2026-07","Other Asia",31,true
+"2026-07","Asia",3117,true
+"2026-07","Belgium",361.2,false
+"2026-07","Other EU",31,true
+"2026-07","EU",392.2,true
+"2026-07","Australia",500.6,false
+"2026-07","USA",108.4,false
+"2026-07","Anguilla",67.1,false
+"2026-07","Rest of the World",41.3,true
+"2026-07","Total",5160.6,true
+"2026-08","South Africa",657.1,false
+"2026-08","Namibia",51.9,false
+"2026-08","Eswatini",5.8,false
+"2026-08","Lesotho",5.8,false
+"2026-08","SACU",720.5,true
+"2026-08","Zimbabwe",161.4,false
+"2026-08","Zambia",69.2,false
+"2026-08","Other SADC",28.8,true
+"2026-08","SADC",979.9,true
+"2026-08","Other Africa",0,true
+"2026-08","Africa",985.6,true
+"2026-08","UAE",1095.2,false
+"2026-08","China",778.1,false
+"2026-08","India",530.3,false
+"2026-08","Israel",80.7,false
+"2026-08","Other Asia",28.8,true
+"2026-08","Asia",2518.9,true
+"2026-08","Belgium",1625.4,false
+"2026-08","Other EU",11.5,true
+"2026-08","EU",1637,true
+"2026-08","Anguilla",109.5,false
+"2026-08","Australia",363.1,false
+"2026-08","USA",121,false
+"2026-08","Rest of the World",28.8,true
+"2026-08","Total",5764,true
+"2026-09","South Africa",566.1,false
+"2026-09","Namibia",63,false
+"2026-09","Eswatini",1.3,false
+"2026-09","Lesotho",1.7,false
+"2026-09","SACU",632.1,true
+"2026-09","Zimbabwe",145.6,false
+"2026-09","Zambia",33,false
+"2026-09","Other SADC",29.6,true
+"2026-09","SADC",840.3,true
+"2026-09","Other Africa",3.3,true
+"2026-09","Africa",843.7,true
+"2026-09","UAE",1376.8,false
+"2026-09","China",778.5,false
+"2026-09","India",502.2,false
+"2026-09","Israel",94,false
+"2026-09","Hong Kong",49.5,false
+"2026-09","Other Asia",17.9,true
+"2026-09","Asia",2818.9,true
+"2026-09","Belgium",474,false
+"2026-09","Other EU",2.1,true
+"2026-09","EU",476.1,true
+"2026-09","Anguilla",437.5,false
+"2026-09","Australia",89.5,false
+"2026-09","USA",56.9,false
+"2026-09","Rest of the World",23.4,true
+"2026-09","Total",4745.9,true

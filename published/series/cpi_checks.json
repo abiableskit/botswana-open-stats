@@ -1,0 +1,268 @@
+{
+  "releases_found": 173,
+  "releases_parsed": 171,
+  "not_parsed": [
+    "2013-04",
+    "2013-05"
+  ],
+  "first_month": "2009-01",
+  "last_month": "2026-10",
+  "observations": 30490,
+  "download": {
+    "offline": true
+  },
+  "checks": {
+    "arithmetic": {
+      "checked": 20230,
+      "failures": 37,
+      "distinct_problems": 2,
+      "problems": [
+        {
+          "month": "2013-11",
+          "measure": "all_items",
+          "published": 4.1,
+          "implied": 4.38,
+          "releases": 20,
+          "first_release": "2013-11",
+          "last_release": "2015-06"
+        },
+        {
+          "month": "2014-11",
+          "measure": "all_items",
+          "published": 4.3,
+          "implied": 4.02,
+          "releases": 17,
+          "first_release": "2014-11",
+          "last_release": "2016-05"
+        }
+      ],
+      "examples": [
+        {
+          "release": "2013-11",
+          "month": "2013-11",
+          "measure": "all_items",
+          "published": 4.1,
+          "implied": 4.38
+        },
+        {
+          "release": "2013-12",
+          "month": "2013-11",
+          "measure": "all_items",
+          "published": 4.1,
+          "implied": 4.38
+        },
+        {
+          "release": "2014-01",
+          "month": "2013-11",
+          "measure": "all_items",
+          "published": 4.1,
+          "implied": 4.38
+        },
+        {
+          "release": "2014-02",
+          "month": "2013-11",
+          "measure": "all_items",
+          "published": 4.1,
+          "implied": 4.38
+        },
+        {
+          "release": "2014-03",
+          "month": "2013-11",
+          "measure": "all_items",
+          "published": 4.1,
+          "implied": 4.38
+        },
+        {
+          "release": "2014-04",
+          "month": "2013-11",
+          "measure": "all_items",
+          "published": 4.1,
+          "implied": 4.38
+        },
+        {
+          "release": "2014-05",
+          "month": "2013-11",
+          "measure": "all_items",
+          "published": 4.1,
+          "implied": 4.38
+        },
+        {
+          "release": "2014-06",
+          "month": "2013-11",
+          "measure": "all_items",
+          "published": 4.1,
+          "implied": 4.38
+        },
+        {
+          "release": "2014-07",
+          "month": "2013-11",
+          "measure": "all_items",
+          "published": 4.1,
+          "implied": 4.38
+        },
+        {
+          "release": "2014-08",
+          "month": "2013-11",
+          "measure": "all_items",
+          "published": 4.1,
+          "implied": 4.38
+        }
+      ]
+    },
+    "agreement_between_releases": {
+      "values_published_more_than_once": 1400,
+      "revised": 2,
+      "examples": [
+        {
+          "base": "2006-09",
+          "month": "2013-11",
+          "measure": "all_items",
+          "versions": [
+            [
+              171.2,
+              4.1
+            ],
+            [
+              171.6,
+              4.1
+            ]
+          ]
+        },
+        {
+          "base": "2016-09",
+          "month": "2016-12",
+          "measure": "non_tradeables",
+          "versions": [
+            [
+              100.1,
+              4.3
+            ],
+            [
+              100.2,
+              4.3
+            ]
+          ]
+        }
+      ]
+    },
+    "pdf_vs_same_release_excel": {
+      "compared": 9870,
+      "mismatches": 0,
+      "examples": [],
+      "workbooks": 29,
+      "mislinked": [
+        {
+          "release": "2025-06",
+          "workbook_ends": "2025-07"
+        }
+      ]
+    },
+    "series_vs_newest_excel": {
+      "compared": 1300,
+      "mismatches": 0,
+      "examples": [],
+      "workbook": "2026-10"
+    },
+    "groups_add_up_to_headline": {
+      "compared": 94,
+      "mismatches": 0,
+      "max_difference": 8e-05,
+      "examples": []
+    },
+    "contributions_add_up_to_inflation": {
+      "months": 82,
+      "recomputed_mismatches": 0,
+      "agency_table_months_off": 14,
+      "agency_table_largest_gap": 0.2789999999999999,
+      "agency_table_first_off": "2021-10",
+      "agency_table_last_off": "2023-07",
+      "examples": [
+        {
+          "month": "2021-10",
+          "inflation": 8.8,
+          "table_sum": 8.921,
+          "recomputed_sum": 8.821,
+          "largest_gap_group": "transport"
+        },
+        {
+          "month": "2021-11",
+          "inflation": 8.6,
+          "table_sum": 8.744,
+          "recomputed_sum": 8.649,
+          "largest_gap_group": "transport"
+        },
+        {
+          "month": "2021-12",
+          "inflation": 8.7,
+          "table_sum": 8.803,
+          "recomputed_sum": 8.716,
+          "largest_gap_group": "transport"
+        },
+        {
+          "month": "2022-01",
+          "inflation": 10.6,
+          "table_sum": 10.793,
+          "recomputed_sum": 10.587,
+          "largest_gap_group": "transport"
+        },
+        {
+          "month": "2022-02",
+          "inflation": 10.6,
+          "table_sum": 10.33,
+          "recomputed_sum": 10.606,
+          "largest_gap_group": "housing_utilities"
+        },
+        {
+          "month": "2022-03",
+          "inflation": 10.0,
+          "table_sum": 9.724,
+          "recomputed_sum": 10.003,
+          "largest_gap_group": "housing_utilities"
+        },
+        {
+          "month": "2022-05",
+          "inflation": 11.9,
+          "table_sum": 11.719,
+          "recomputed_sum": 11.858,
+          "largest_gap_group": "transport"
+        },
+        {
+          "month": "2022-09",
+          "inflation": 13.8,
+          "table_sum": 13.713,
+          "recomputed_sum": 13.788,
+          "largest_gap_group": "transport"
+        },
+        {
+          "month": "2022-10",
+          "inflation": 13.1,
+          "table_sum": 12.992,
+          "recomputed_sum": 13.054,
+          "largest_gap_group": "transport"
+        },
+        {
+          "month": "2023-01",
+          "inflation": 9.3,
+          "table_sum": 9.115,
+          "recomputed_sum": 9.324,
+          "largest_gap_group": "transport"
+        }
+      ]
+    }
+  },
+  "group_weights": {
+    "food": 13.554510200160106,
+    "alcohol_tobacco": 4.33753783362689,
+    "clothing_footwear": 5.9545061761486595,
+    "housing_utilities": 17.45155964197277,
+    "furnishing_household": 4.8528751489965,
+    "health": 3.383717026968003,
+    "transport": 23.433505788487,
+    "communication": 6.940664383598243,
+    "recreation_culture": 2.8195214841191105,
+    "education": 4.59518510810619,
+    "restaurants_hotels": 3.6619198039053997,
+    "miscellaneous": 9.014497403911124,
+    "all_items": 100.0
+  }
+}

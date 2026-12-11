@@ -1,0 +1,1776 @@
+{
+  "units": "million pula (BWP); imports CIF, exports FOB",
+  "releases_found": 110,
+  "uploads_found": 111,
+  "releases_parsed": 110,
+  "not_parsed": [],
+  "release_month_differs_from_link": [],
+  "superseded_uploads": [
+    {
+      "release": "2023-02",
+      "kept": "https://www.statsbots.org.bw/sites/default/files/publications/IMTS%20Feruary%202023%20Revised.pdf",
+      "dropped": "https://www.statsbots.org.bw/sites/default/files/publications/IMTS%20Feruary%202023%20Revised_0.pdf"
+    }
+  ],
+  "blank_cells_rebuilt": [
+    {
+      "release": "2024-02",
+      "row": "2022-04",
+      "column": "re_exports"
+    },
+    {
+      "release": "2024-02",
+      "row": "2023-01",
+      "column": "re_exports"
+    },
+    {
+      "release": "2024-03",
+      "row": "2022-04",
+      "column": "re_exports"
+    },
+    {
+      "release": "2024-03",
+      "row": "2023-01",
+      "column": "re_exports"
+    },
+    {
+      "release": "2024-05",
+      "row": "2022-04",
+      "column": "re_exports"
+    },
+    {
+      "release": "2024-05",
+      "row": "2023-01",
+      "column": "re_exports"
+    },
+    {
+      "release": "2024-07",
+      "row": "2022-04",
+      "column": "re_exports"
+    },
+    {
+      "release": "2024-07",
+      "row": "2023-01",
+      "column": "re_exports"
+    },
+    {
+      "release": "2024-08",
+      "row": "2022-04",
+      "column": "re_exports"
+    },
+    {
+      "release": "2024-08",
+      "row": "2023-01",
+      "column": "re_exports"
+    },
+    {
+      "release": "2024-09",
+      "row": "2022-04",
+      "column": "re_exports"
+    },
+    {
+      "release": "2024-09",
+      "row": "2023-01",
+      "column": "re_exports"
+    },
+    {
+      "release": "2024-11",
+      "row": "2022-04",
+      "column": "re_exports"
+    },
+    {
+      "release": "2024-11",
+      "row": "2023-01",
+      "column": "re_exports"
+    },
+    {
+      "release": "2024-12",
+      "row": "2022-04",
+      "column": "re_exports"
+    },
+    {
+      "release": "2024-12",
+      "row": "2023-01",
+      "column": "re_exports"
+    },
+    {
+      "release": "2024-12",
+      "row": "2024-12",
+      "column": "re_exports"
+    },
+    {
+      "release": "2025-02",
+      "row": "2024-12",
+      "column": "re_exports"
+    },
+    {
+      "release": "2025-12",
+      "row": "2024-12",
+      "column": "re_exports"
+    },
+    {
+      "release": "2025-12",
+      "row": "2025-03",
+      "column": "re_exports"
+    },
+    {
+      "release": "2025-12",
+      "row": "2025-06",
+      "column": "re_exports"
+    },
+    {
+      "release": "2025-12",
+      "row": "2025-07",
+      "column": "re_exports"
+    },
+    {
+      "release": "2026-01",
+      "row": "2025-03",
+      "column": "re_exports"
+    },
+    {
+      "release": "2026-01",
+      "row": "2025-06",
+      "column": "re_exports"
+    },
+    {
+      "release": "2026-01",
+      "row": "2025-07",
+      "column": "re_exports"
+    },
+    {
+      "release": "2026-07",
+      "row": "2025-03",
+      "column": "re_exports"
+    },
+    {
+      "release": "2026-07",
+      "row": "2025-06",
+      "column": "re_exports"
+    },
+    {
+      "release": "2026-07",
+      "row": "2025-07",
+      "column": "re_exports"
+    },
+    {
+      "release": "2026-07",
+      "row": "2026-02",
+      "column": "re_exports"
+    }
+  ],
+  "first_month": "2012-01",
+  "last_month": "2026-09",
+  "diamonds_from": "2012-01",
+  "observations": 37442,
+  "download": {
+    "offline": true
+  },
+  "checks": {
+    "row_identities": {
+      "rows": 9422,
+      "failures": 31,
+      "problems": [
+        {
+          "table": "2.3",
+          "row": "2014-06",
+          "identity": "diamond exports = sum of HS codes",
+          "printed": 7194.9,
+          "from_parts": 7194.0,
+          "releases": 1,
+          "first_release": "2017-01",
+          "last_release": "2017-01"
+        },
+        {
+          "table": "1.0",
+          "row": "2017-02",
+          "identity": "balance = exports - imports",
+          "printed": 2488.9,
+          "from_parts": 2472.6,
+          "releases": 2,
+          "first_release": "2017-03",
+          "last_release": "2017-04"
+        },
+        {
+          "table": "2.3",
+          "row": "2017-Q1",
+          "identity": "diamond imports = sum of HS codes",
+          "printed": 3512.1,
+          "from_parts": 3457.6,
+          "releases": 1,
+          "first_release": "2017-03",
+          "last_release": "2017-03"
+        },
+        {
+          "table": "2.3",
+          "row": "2017-Q1",
+          "identity": "diamond exports = sum of HS codes",
+          "printed": 16084.1,
+          "from_parts": 16087.4,
+          "releases": 1,
+          "first_release": "2017-03",
+          "last_release": "2017-03"
+        },
+        {
+          "table": "1.0",
+          "row": "2017-Q1",
+          "identity": "balance = exports - imports",
+          "printed": 5445.3,
+          "from_parts": 5428.9,
+          "releases": 1,
+          "first_release": "2017-04",
+          "last_release": "2017-04"
+        },
+        {
+          "table": "2.3",
+          "row": "2016",
+          "identity": "diamond exports = sum of HS codes",
+          "printed": 70927.3,
+          "from_parts": 70923.9,
+          "releases": 1,
+          "first_release": "2019-02",
+          "last_release": "2019-02"
+        },
+        {
+          "table": "2.3",
+          "row": "2016-02",
+          "identity": "diamond exports = sum of HS codes",
+          "printed": 5454.4,
+          "from_parts": 5453.9,
+          "releases": 1,
+          "first_release": "2019-02",
+          "last_release": "2019-02"
+        },
+        {
+          "table": "2.3",
+          "row": "2016-03",
+          "identity": "diamond exports = sum of HS codes",
+          "printed": 5457.3,
+          "from_parts": 5456.9,
+          "releases": 1,
+          "first_release": "2019-02",
+          "last_release": "2019-02"
+        },
+        {
+          "table": "2.3",
+          "row": "2016-06",
+          "identity": "diamond exports = sum of HS codes",
+          "printed": 7539.6,
+          "from_parts": 7539.0,
+          "releases": 1,
+          "first_release": "2019-02",
+          "last_release": "2019-02"
+        },
+        {
+          "table": "2.3",
+          "row": "2016-08",
+          "identity": "diamond exports = sum of HS codes",
+          "printed": 4548.0,
+          "from_parts": 4547.5,
+          "releases": 1,
+          "first_release": "2019-02",
+          "last_release": "2019-02"
+        },
+        {
+          "table": "2.3",
+          "row": "2016-11",
+          "identity": "diamond exports = sum of HS codes",
+          "printed": 6728.8,
+          "from_parts": 6727.6,
+          "releases": 1,
+          "first_release": "2019-02",
+          "last_release": "2019-02"
+        },
+        {
+          "table": "2.3",
+          "row": "2016-Q1",
+          "identity": "diamond exports = sum of HS codes",
+          "printed": 17003.9,
+          "from_parts": 17003.1,
+          "releases": 1,
+          "first_release": "2019-02",
+          "last_release": "2019-02"
+        },
+        {
+          "table": "2.3",
+          "row": "2016-Q2",
+          "identity": "diamond exports = sum of HS codes",
+          "printed": 22741.4,
+          "from_parts": 22740.5,
+          "releases": 1,
+          "first_release": "2019-02",
+          "last_release": "2019-02"
+        },
+        {
+          "table": "2.3",
+          "row": "2016-Q3",
+          "identity": "diamond exports = sum of HS codes",
+          "printed": 16724.2,
+          "from_parts": 16723.7,
+          "releases": 1,
+          "first_release": "2019-02",
+          "last_release": "2019-02"
+        },
+        {
+          "table": "2.3",
+          "row": "2016-Q4",
+          "identity": "diamond exports = sum of HS codes",
+          "printed": 14457.9,
+          "from_parts": 14456.6,
+          "releases": 1,
+          "first_release": "2019-02",
+          "last_release": "2019-02"
+        },
+        {
+          "table": "1.0",
+          "row": "2019-Q1",
+          "identity": "balance = exports - imports",
+          "printed": -1983.5,
+          "from_parts": -1983.9,
+          "releases": 1,
+          "first_release": "2019-05",
+          "last_release": "2019-05"
+        },
+        {
+          "table": "1.0",
+          "row": "2019-09",
+          "identity": "balance = exports - imports",
+          "printed": -740.7,
+          "from_parts": -996.5,
+          "releases": 1,
+          "first_release": "2019-09",
+          "last_release": "2019-09"
+        },
+        {
+          "table": "1.0",
+          "row": "2019-Q3",
+          "identity": "balance = exports - imports",
+          "printed": -5247.8,
+          "from_parts": -5503.6,
+          "releases": 1,
+          "first_release": "2019-09",
+          "last_release": "2019-09"
+        },
+        {
+          "table": "1.0",
+          "row": "2018-09",
+          "identity": "cif = fob + freight + insurance",
+          "printed": 5393.5,
+          "from_parts": 5392.2,
+          "releases": 2,
+          "first_release": "2019-12",
+          "last_release": "2020-01"
+        },
+        {
+          "table": "1.0",
+          "row": "2018-Q3",
+          "identity": "cif = fob + freight + insurance",
+          "printed": 14944.5,
+          "from_parts": 14943.0,
+          "releases": 2,
+          "first_release": "2019-12",
+          "last_release": "2020-01"
+        },
+        {
+          "table": "1.0",
+          "row": "2018",
+          "identity": "cif = fob + freight + insurance",
+          "printed": 64525.5,
+          "from_parts": 64524.1,
+          "releases": 1,
+          "first_release": "2020-01",
+          "last_release": "2020-01"
+        },
+        {
+          "table": "1.0",
+          "row": "2020-Q1",
+          "identity": "balance = exports - imports",
+          "printed": -3738.7,
+          "from_parts": -3578.8,
+          "releases": 1,
+          "first_release": "2020-04",
+          "last_release": "2020-04"
+        },
+        {
+          "table": "2.3",
+          "row": "2025",
+          "identity": "diamond exports = sum of HS codes",
+          "printed": 53923.2,
+          "from_parts": 53965.1,
+          "releases": 1,
+          "first_release": "2026-02",
+          "last_release": "2026-02"
+        },
+        {
+          "table": "2.3",
+          "row": "2025-09",
+          "identity": "diamond exports = sum of HS codes",
+          "printed": 3582.4,
+          "from_parts": 3583.4,
+          "releases": 1,
+          "first_release": "2026-02",
+          "last_release": "2026-02"
+        },
+        {
+          "table": "2.3",
+          "row": "2025-12",
+          "identity": "diamond exports = sum of HS codes",
+          "printed": 3013.9,
+          "from_parts": 3054.8,
+          "releases": 1,
+          "first_release": "2026-02",
+          "last_release": "2026-02"
+        },
+        {
+          "table": "2.3",
+          "row": "2025-Q3",
+          "identity": "diamond exports = sum of HS codes",
+          "printed": 13258.8,
+          "from_parts": 13259.8,
+          "releases": 1,
+          "first_release": "2026-02",
+          "last_release": "2026-02"
+        },
+        {
+          "table": "2.3",
+          "row": "2025-Q4",
+          "identity": "diamond exports = sum of HS codes",
+          "printed": 12539.6,
+          "from_parts": 12580.4,
+          "releases": 1,
+          "first_release": "2026-02",
+          "last_release": "2026-02"
+        },
+        {
+          "table": "2.3",
+          "row": "2026-01",
+          "identity": "diamond exports = sum of HS codes",
+          "printed": 2624.6,
+          "from_parts": 2924.8,
+          "releases": 1,
+          "first_release": "2026-02",
+          "last_release": "2026-02"
+        }
+      ]
+    },
+    "subtotals": {
+      "checked": 2646,
+      "failures": 14,
+      "problems": [
+        {
+          "table": "2.3",
+          "row": "2014-Q2",
+          "columns": {
+            "diamond_exports_71023100": {
+              "printed": 16196.0,
+              "sum_of_months": 16195.2
+            }
+          },
+          "releases": 1,
+          "first_release": "2017-01",
+          "last_release": "2017-01"
+        },
+        {
+          "table": "1.0",
+          "row": "2017-Q1",
+          "columns": {
+            "trade_balance": {
+              "printed": 5428.9,
+              "sum_of_months": 5445.3
+            }
+          },
+          "releases": 1,
+          "first_release": "2017-03",
+          "last_release": "2017-03"
+        },
+        {
+          "table": "2.3",
+          "row": "2017-Q1",
+          "columns": {
+            "diamond_imports_71023100": {
+              "printed": 2442.3,
+              "sum_of_months": 2505.3
+            },
+            "diamond_imports_71023900": {
+              "printed": 146.4,
+              "sum_of_months": 137.9
+            },
+            "diamond_exports_71021000": {
+              "printed": 12.7,
+              "sum_of_months": 10.5
+            },
+            "diamond_exports_71022100": {
+              "printed": 55.4,
+              "sum_of_months": 57.5
+            },
+            "diamond_exports_71023100": {
+              "printed": 15012.1,
+              "sum_of_months": 15002.9
+            },
+            "diamond_exports_71023900": {
+              "printed": 1007.2,
+              "sum_of_months": 1013.1
+            }
+          },
+          "releases": 1,
+          "first_release": "2017-03",
+          "last_release": "2017-03"
+        },
+        {
+          "table": "1.0",
+          "row": "2017",
+          "columns": {
+            "imports_cif": {
+              "printed": 54827.8,
+              "sum_of_months": 55120.5
+            },
+            "imports_fob": {
+              "printed": 52595.2,
+              "sum_of_months": 52887.4
+            },
+            "domestic_exports": {
+              "printed": 59593.4,
+              "sum_of_months": 60876.5
+            },
+            "re_exports": {
+              "printed": 231.2,
+              "sum_of_months": 349.2
+            },
+            "total_exports": {
+              "printed": 59824.6,
+              "sum_of_months": 61225.5
+            },
+            "trade_balance": {
+              "printed": 4996.8,
+              "sum_of_months": 6105.2
+            }
+          },
+          "releases": 1,
+          "first_release": "2019-02",
+          "last_release": "2019-02"
+        },
+        {
+          "table": "2.3",
+          "row": "2019-Q1",
+          "columns": {
+            "diamond_imports_71023100": {
+              "printed": 2551.7,
+              "sum_of_months": 2558.3
+            },
+            "diamond_imports_71023900": {
+              "printed": 1095.3,
+              "sum_of_months": 1100.3
+            },
+            "diamond_imports": {
+              "printed": 5268.4,
+              "sum_of_months": 5280.0
+            },
+            "diamond_exports_71023100": {
+              "printed": 10876.3,
+              "sum_of_months": 11299.1
+            },
+            "diamond_exports_71023900": {
+              "printed": 2186.5,
+              "sum_of_months": 2190.6
+            },
+            "diamond_exports": {
+              "printed": 13087.3,
+              "sum_of_months": 13514.3
+            }
+          },
+          "releases": 1,
+          "first_release": "2019-03",
+          "last_release": "2019-03"
+        },
+        {
+          "table": "1.0",
+          "row": "2019-Q1",
+          "columns": {
+            "domestic_exports": {
+              "printed": 14668.3,
+              "sum_of_months": 14668.6
+            },
+            "total_exports": {
+              "printed": 14672.4,
+              "sum_of_months": 14672.9
+            }
+          },
+          "releases": 1,
+          "first_release": "2019-05",
+          "last_release": "2019-05"
+        },
+        {
+          "table": "1.0",
+          "row": "2018",
+          "columns": {
+            "imports_cif": {
+              "printed": 64524.0,
+              "sum_of_months": 64525.5
+            },
+            "trade_balance": {
+              "printed": 2647.0,
+              "sum_of_months": 2645.6
+            }
+          },
+          "releases": 1,
+          "first_release": "2019-12",
+          "last_release": "2019-12"
+        },
+        {
+          "table": "1.0",
+          "row": "2019-Q1",
+          "columns": {
+            "domestic_exports": {
+              "printed": 14665.9,
+              "sum_of_months": 14665.2
+            },
+            "total_exports": {
+              "printed": 14670.0,
+              "sum_of_months": 14669.4
+            },
+            "trade_balance": {
+              "printed": -2066.4,
+              "sum_of_months": -2066.9
+            }
+          },
+          "releases": 1,
+          "first_release": "2020-04",
+          "last_release": "2020-04"
+        },
+        {
+          "table": "1.0",
+          "row": "2020-Q1",
+          "columns": {
+            "domestic_exports": {
+              "printed": 13337.4,
+              "sum_of_months": 13177.5
+            },
+            "total_exports": {
+              "printed": 13347.5,
+              "sum_of_months": 13187.6
+            }
+          },
+          "releases": 1,
+          "first_release": "2020-04",
+          "last_release": "2020-04"
+        },
+        {
+          "table": "1.0",
+          "row": "2019-Q1",
+          "columns": {
+            "domestic_exports": {
+              "printed": 14665.9,
+              "sum_of_months": 14666.2
+            },
+            "trade_balance": {
+              "printed": -2066.5,
+              "sum_of_months": -2066.1
+            }
+          },
+          "releases": 1,
+          "first_release": "2020-09",
+          "last_release": "2020-09"
+        },
+        {
+          "table": "1.0",
+          "row": "2021",
+          "columns": {
+            "imports_cif": {
+              "printed": 91913.5,
+              "sum_of_months": 91685.7
+            },
+            "imports_fob": {
+              "printed": 88250.9,
+              "sum_of_months": 88032.3
+            },
+            "freight": {
+              "printed": 3643.1,
+              "sum_of_months": 3634.3
+            },
+            "domestic_exports": {
+              "printed": 81368.2,
+              "sum_of_months": 80598.0
+            },
+            "re_exports": {
+              "printed": 8.3,
+              "sum_of_months": 6.3
+            },
+            "total_exports": {
+              "printed": 81376.5,
+              "sum_of_months": 80604.1
+            },
+            "trade_balance": {
+              "printed": -10537.1,
+              "sum_of_months": -11081.7
+            }
+          },
+          "releases": 1,
+          "first_release": "2021-12",
+          "last_release": "2021-12"
+        },
+        {
+          "table": "1.0",
+          "row": "2021-Q4",
+          "columns": {
+            "imports_cif": {
+              "printed": 23931.9,
+              "sum_of_months": 23711.0
+            },
+            "imports_fob": {
+              "printed": 22909.7,
+              "sum_of_months": 22697.6
+            },
+            "freight": {
+              "printed": 1015.9,
+              "sum_of_months": 1007.4
+            },
+            "domestic_exports": {
+              "printed": 18825.3,
+              "sum_of_months": 18056.1
+            },
+            "re_exports": {
+              "printed": 4.9,
+              "sum_of_months": 3.0
+            },
+            "total_exports": {
+              "printed": 18830.2,
+              "sum_of_months": 18058.9
+            },
+            "trade_balance": {
+              "printed": -5101.7,
+              "sum_of_months": -5652.1
+            }
+          },
+          "releases": 1,
+          "first_release": "2021-12",
+          "last_release": "2021-12"
+        },
+        {
+          "table": "2.3",
+          "row": "2022",
+          "columns": {
+            "diamond_imports_71021000": {
+              "printed": 904.6,
+              "sum_of_months": 2901.9
+            },
+            "diamond_imports_71022100": {
+              "printed": 11.9,
+              "sum_of_months": 354.8
+            },
+            "diamond_imports_71023100": {
+              "printed": 2005.3,
+              "sum_of_months": 17347.9
+            },
+            "diamond_imports_71023900": {
+              "printed": 1380.5,
+              "sum_of_months": 6684.4
+            },
+            "diamond_imports": {
+              "printed": 4302.3,
+              "sum_of_months": 27289.0
+            },
+            "diamond_exports_71022100": {
+              "printed": 92.1,
+              "sum_of_months": 416.7
+            },
+            "diamond_exports_71023100": {
+              "printed": 12705.9,
+              "sum_of_months": 70787.9
+            },
+            "diamond_exports_71023900": {
+              "printed": 4253.0,
+              "sum_of_months": 18091.0
+            },
+            "diamond_exports": {
+              "printed": 17059.3,
+              "sum_of_months": 89303.9
+            }
+          },
+          "releases": 1,
+          "first_release": "2023-10",
+          "last_release": "2023-10"
+        },
+        {
+          "table": "1.0",
+          "row": "2026-Q1",
+          "columns": {
+            "imports_fob": {
+              "printed": 22171.8,
+              "sum_of_months": 21329.3
+            },
+            "freight": {
+              "printed": 0.0,
+              "sum_of_months": 838.2
+            },
+            "insurance": {
+              "printed": 0.0,
+              "sum_of_months": 4.5
+            },
+            "domestic_exports": {
+              "printed": 0.0,
+              "sum_of_months": 14535.7
+            },
+            "re_exports": {
+              "printed": 0.0,
+              "sum_of_months": 1.4
+            },
+            "total_exports": {
+              "printed": 0.0,
+              "sum_of_months": 14537.2
+            },
+            "trade_balance": {
+              "printed": -22171.8,
+              "sum_of_months": -7634.7
+            }
+          },
+          "releases": 1,
+          "first_release": "2026-09",
+          "last_release": "2026-09"
+        }
+      ]
+    },
+    "agreement_between_releases": {
+      "values_published_more_than_once": 1936,
+      "revised": 1430,
+      "revision_summary": {
+        "imports_cif": {
+          "months": 176,
+          "revised_after_first_print": 164,
+          "median_revision_pct": 1.71,
+          "median_abs_revision_pct": 2.13,
+          "largest_revision_pct": -29.56,
+          "median_months_to_settle": 24.0
+        },
+        "total_exports": {
+          "months": 176,
+          "revised_after_first_print": 158,
+          "median_revision_pct": 1.14,
+          "median_abs_revision_pct": 1.14,
+          "largest_revision_pct": 1064.71,
+          "median_months_to_settle": 20.0
+        }
+      },
+      "largest_revisions": [
+        {
+          "month": "2025-11",
+          "measure": "domestic_exports",
+          "by_release": {
+            "2025-11": 3857.2,
+            "2025-12": 8758.6,
+            "2026-01": 8765.8,
+            "2026-02": 8769.1,
+            "2026-03": 8797.6,
+            "2026-04": 8797.8,
+            "2026-05": 8822.5,
+            "2026-06": 8822.7,
+            "2026-07": 8822.7,
+            "2026-08": 8822.7,
+            "2026-09": 8824.0
+          }
+        },
+        {
+          "month": "2025-11",
+          "measure": "total_exports",
+          "by_release": {
+            "2025-11": 3861.3,
+            "2025-12": 8762.6,
+            "2026-01": 8769.8,
+            "2026-02": 8773.2,
+            "2026-03": 8801.7,
+            "2026-04": 8801.8,
+            "2026-05": 8826.6,
+            "2026-06": 8826.8,
+            "2026-07": 8826.8,
+            "2026-08": 8826.8,
+            "2026-09": 8828.1
+          }
+        },
+        {
+          "month": "2025-11",
+          "measure": "diamond_exports",
+          "by_release": {
+            "2025-11": 2288.8,
+            "2025-12": 7135.4,
+            "2026-01": 7135.4,
+            "2026-02": 7135.4,
+            "2026-03": 7163.8,
+            "2026-04": 7163.8,
+            "2026-05": 7188.5,
+            "2026-06": 7188.7,
+            "2026-07": 7188.7,
+            "2026-08": 7188.7,
+            "2026-09": 7188.7
+          }
+        },
+        {
+          "month": "2025-11",
+          "measure": "trade_balance",
+          "by_release": {
+            "2025-11": -3455.3,
+            "2025-12": 1234.9,
+            "2026-01": 1211.3,
+            "2026-02": 1214.4,
+            "2026-03": 1227.6,
+            "2026-04": 1227.7,
+            "2026-05": 1252.4,
+            "2026-06": 1252.61,
+            "2026-07": 1252.6,
+            "2026-08": 1252.5,
+            "2026-09": 1253.8
+          }
+        },
+        {
+          "month": "2021-05",
+          "measure": "diamond_exports",
+          "by_release": {
+            "2021-05": 4210.8,
+            "2021-06": 4280.0,
+            "2021-07": 4280.0,
+            "2021-09": 4280.0,
+            "2021-10": 4280.0,
+            "2021-11": 4280.0,
+            "2021-12": 4280.0,
+            "2022-01": 4280.0,
+            "2022-03": 4280.0,
+            "2022-04": 4280.0,
+            "2022-05": 7765.4,
+            "2022-06": 4280.0,
+            "2022-07": 4280.0,
+            "2022-08": 4280.0,
+            "2022-09": 4280.0,
+            "2022-10": 4280.0,
+            "2022-11": 4280.0,
+            "2022-12": 4280.0,
+            "2023-01": 4280.0,
+            "2023-02": 4280.0,
+            "2023-03": 4280.0,
+            "2023-04": 4280.0,
+            "2023-05": 4280.0,
+            "2023-07": 4280.0,
+            "2023-08": 4280.0,
+            "2023-09": 4280.0,
+            "2023-10": 4280.0,
+            "2023-11": 4280.0,
+            "2023-12": 4280.0
+          }
+        },
+        {
+          "month": "2021-05",
+          "measure": "non_diamond_exports",
+          "by_release": {
+            "2021-05": 599.0,
+            "2021-06": 619.7,
+            "2021-07": 626.9,
+            "2021-09": 605.5,
+            "2021-10": 605.3,
+            "2021-11": 606.4,
+            "2021-12": 606.4,
+            "2022-01": 606.5,
+            "2022-03": 606.7,
+            "2022-04": 618.1,
+            "2022-05": -2867.3,
+            "2022-06": 618.1,
+            "2022-07": 618.1,
+            "2022-08": 618.1,
+            "2022-09": 618.1,
+            "2022-10": 618.1,
+            "2022-11": 618.1,
+            "2022-12": 618.1,
+            "2023-01": 618.1,
+            "2023-02": 618.1,
+            "2023-03": 618.1,
+            "2023-04": 618.1,
+            "2023-05": 618.1,
+            "2023-07": 618.1,
+            "2023-08": 618.1,
+            "2023-09": 618.1,
+            "2023-10": 618.1,
+            "2023-11": 618.1,
+            "2023-12": 618.1
+          }
+        },
+        {
+          "month": "2020-05",
+          "measure": "total_exports",
+          "by_release": {
+            "2020-05": 274.6,
+            "2020-06": 3172.0,
+            "2020-07": 3172.2,
+            "2020-08": 3172.3,
+            "2020-09": 3174.2,
+            "2020-10": 3175.8,
+            "2020-11": 3175.8,
+            "2020-12": 3176.1,
+            "2021-01": 3176.1,
+            "2021-02": 3176.1,
+            "2021-03": 3176.1,
+            "2021-04": 3176.1,
+            "2021-05": 3176.1,
+            "2021-06": 3176.1,
+            "2021-07": 3176.1,
+            "2021-08": 3176.1,
+            "2021-09": 3176.5,
+            "2021-10": 3176.5,
+            "2021-11": 3198.3,
+            "2021-12": 3198.3,
+            "2022-01": 3198.3,
+            "2022-03": 3198.3,
+            "2022-04": 3198.3,
+            "2022-05": 3198.3,
+            "2022-06": 3198.3,
+            "2022-07": 3198.3,
+            "2022-08": 3198.3,
+            "2022-09": 3198.3,
+            "2022-10": 3198.3,
+            "2022-11": 3198.3,
+            "2022-12": 3198.3
+          }
+        },
+        {
+          "month": "2020-05",
+          "measure": "domestic_exports",
+          "by_release": {
+            "2020-05": 274.6,
+            "2020-06": 3171.9,
+            "2020-07": 3172.2,
+            "2020-08": 3172.3,
+            "2020-09": 3174.1,
+            "2020-10": 3175.8,
+            "2020-11": 3175.8,
+            "2020-12": 3176.0,
+            "2021-01": 3176.0,
+            "2021-02": 3176.0,
+            "2021-03": 3176.0,
+            "2021-04": 3176.0,
+            "2021-05": 3176.0,
+            "2021-06": 3176.0,
+            "2021-07": 3176.0,
+            "2021-08": 3176.0,
+            "2021-09": 3176.4,
+            "2021-10": 3176.4,
+            "2021-11": 3198.2,
+            "2021-12": 3198.2,
+            "2022-01": 3198.2,
+            "2022-03": 3198.2,
+            "2022-04": 3198.2,
+            "2022-05": 3198.2,
+            "2022-06": 3198.2,
+            "2022-07": 3198.2,
+            "2022-08": 3198.2,
+            "2022-09": 3198.2,
+            "2022-10": 3198.2,
+            "2022-11": 3198.2,
+            "2022-12": 3198.2
+          }
+        },
+        {
+          "month": "2018-10",
+          "measure": "total_exports",
+          "by_release": {
+            "2018-10": 3316.7,
+            "2018-11": 6213.4,
+            "2019-01": 6214.5,
+            "2019-02": 6215.0,
+            "2019-03": 6215.2,
+            "2019-04": 6215.2,
+            "2019-05": 6215.2,
+            "2019-06": 6215.2,
+            "2019-07": 6215.2,
+            "2019-08": 6215.2,
+            "2019-09": 6215.2,
+            "2019-10": 6215.2,
+            "2019-11": 6215.3,
+            "2019-12": 6215.3,
+            "2020-01": 6215.3,
+            "2020-03": 6215.7,
+            "2020-04": 6215.9,
+            "2020-05": 6215.9,
+            "2020-06": 6215.9,
+            "2020-07": 6215.9,
+            "2020-08": 6215.9,
+            "2020-09": 6215.9,
+            "2020-10": 6215.9,
+            "2020-11": 6215.9
+          }
+        },
+        {
+          "month": "2018-10",
+          "measure": "domestic_exports",
+          "by_release": {
+            "2018-10": 3314.4,
+            "2018-11": 6211.2,
+            "2019-01": 6212.2,
+            "2019-02": 6212.7,
+            "2019-03": 6212.9,
+            "2019-04": 6212.9,
+            "2019-05": 6212.9,
+            "2019-06": 6212.9,
+            "2019-07": 6212.9,
+            "2019-08": 6212.9,
+            "2019-09": 6212.9,
+            "2019-10": 6212.9,
+            "2019-11": 6213.0,
+            "2019-12": 6213.0,
+            "2020-01": 6213.0,
+            "2020-03": 6212.8,
+            "2020-04": 6213.0,
+            "2020-05": 6213.0,
+            "2020-06": 6213.0,
+            "2020-07": 6213.0,
+            "2020-08": 6213.0,
+            "2020-09": 6213.0,
+            "2020-10": 6213.0,
+            "2020-11": 6213.0
+          }
+        }
+      ]
+    },
+    "agency_revision_tables": {
+      "digests_with_table_a": 11,
+      "compared": 84,
+      "mismatches": 2,
+      "examples": [
+        {
+          "release": "2026-06",
+          "month": "2026-04",
+          "side": "previous digest",
+          "measure": "trade_balance",
+          "table_a": -2307.9,
+          "table_1": -2198.7,
+          "compared_with": "2026-05"
+        },
+        {
+          "release": "2026-06",
+          "month": "2026-05",
+          "side": "previous digest",
+          "measure": "trade_balance",
+          "table_a": -2307.9,
+          "table_1": -3248.0,
+          "compared_with": "2026-05"
+        }
+      ]
+    },
+    "pdf_vs_same_release_excel": {
+      "workbooks": 29,
+      "compared": 7496,
+      "mismatches": 8,
+      "mislinked": [],
+      "by_workbook": {
+        "2024-04": {
+          "compared": 280,
+          "mismatches": 0
+        },
+        "2024-05": {
+          "compared": 290,
+          "mismatches": 0
+        },
+        "2024-06": {
+          "compared": 300,
+          "mismatches": 0
+        },
+        "2024-07": {
+          "compared": 310,
+          "mismatches": 0
+        },
+        "2024-08": {
+          "compared": 320,
+          "mismatches": 0
+        },
+        "2024-09": {
+          "compared": 330,
+          "mismatches": 0
+        },
+        "2024-10": {
+          "compared": 340,
+          "mismatches": 0
+        },
+        "2024-11": {
+          "compared": 350,
+          "mismatches": 0
+        },
+        "2024-12": {
+          "compared": 360,
+          "mismatches": 0
+        },
+        "2025-01": {
+          "compared": 250,
+          "mismatches": 0
+        },
+        "2025-02": {
+          "compared": 260,
+          "mismatches": 0
+        },
+        "2025-03": {
+          "compared": 270,
+          "mismatches": 0
+        },
+        "2025-04": {
+          "compared": 280,
+          "mismatches": 0
+        },
+        "2025-05": {
+          "compared": 290,
+          "mismatches": 0
+        },
+        "2025-07": {
+          "compared": 310,
+          "mismatches": 0
+        },
+        "2025-08": {
+          "compared": 320,
+          "mismatches": 0
+        },
+        "2025-09": {
+          "compared": 330,
+          "mismatches": 0
+        },
+        "2025-10": {
+          "compared": 340,
+          "mismatches": 0
+        },
+        "2025-11": {
+          "compared": 230,
+          "mismatches": 0
+        },
+        "2025-12": {
+          "compared": 240,
+          "mismatches": 0
+        },
+        "2026-01": {
+          "compared": 130,
+          "mismatches": 5,
+          "examples": [
+            {
+              "workbook": "2026-01",
+              "month": "2025-09",
+              "measure": "diamond_exports",
+              "pdf": 3582.4,
+              "excel": 3583.399
+            },
+            {
+              "workbook": "2026-01",
+              "month": "2025-10",
+              "measure": "diamond_imports",
+              "pdf": 669.1,
+              "excel": 681.019
+            },
+            {
+              "workbook": "2026-01",
+              "month": "2025-11",
+              "measure": "diamond_imports",
+              "pdf": 699.5,
+              "excel": 719.216
+            },
+            {
+              "workbook": "2026-01",
+              "month": "2025-12",
+              "measure": "diamond_imports",
+              "pdf": 601.2,
+              "excel": 656.818
+            },
+            {
+              "workbook": "2026-01",
+              "month": "2025-12",
+              "measure": "diamond_exports",
+              "pdf": 3013.9,
+              "excel": 3054.774
+            }
+          ]
+        },
+        "2026-02": {
+          "compared": 140,
+          "mismatches": 3,
+          "examples": [
+            {
+              "workbook": "2026-02",
+              "month": "2025-09",
+              "measure": "diamond_exports",
+              "pdf": 3582.4,
+              "excel": 3583.399
+            },
+            {
+              "workbook": "2026-02",
+              "month": "2025-12",
+              "measure": "diamond_exports",
+              "pdf": 3013.9,
+              "excel": 3054.773
+            },
+            {
+              "workbook": "2026-02",
+              "month": "2026-01",
+              "measure": "diamond_exports",
+              "pdf": 2624.6,
+              "excel": 2924.855
+            }
+          ]
+        },
+        "2026-03": {
+          "compared": 150,
+          "mismatches": 0
+        },
+        "2026-04": {
+          "compared": 160,
+          "mismatches": 0
+        },
+        "2026-05": {
+          "compared": 136,
+          "mismatches": 0
+        },
+        "2026-06": {
+          "compared": 180,
+          "mismatches": 0
+        },
+        "2026-07": {
+          "compared": 190,
+          "mismatches": 0
+        },
+        "2026-08": {
+          "compared": 200,
+          "mismatches": 0
+        },
+        "2026-09": {
+          "compared": 210,
+          "mismatches": 0
+        }
+      },
+      "notes": [
+        {
+          "workbook": "2026-02",
+          "notes": [
+            "Table 1.0 in pula, divided by 1,000,000"
+          ]
+        }
+      ]
+    },
+    "series_vs_newest_excel": {
+      "compared": 210,
+      "mismatches": 0,
+      "examples": [],
+      "workbook": "2026-09"
+    },
+    "exports_by_group": {
+      "digests_read": 102,
+      "not_read": [
+        {
+          "release": "2023-01",
+          "reason": "header not understood (13 columns)"
+        },
+        {
+          "release": "2025-04",
+          "reason": "header not understood (13 columns)"
+        },
+        {
+          "release": "2025-11",
+          "reason": "header not understood (13 columns)"
+        }
+      ],
+      "dropped_too_many_failures": [
+        {
+          "release": "2017-12",
+          "rows": 36,
+          "failing": 36,
+          "columns": [
+            "iron_steel",
+            "hides_skins",
+            "machinery",
+            "meat",
+            "plastics",
+            "salt_soda_ash",
+            "vehicles",
+            "copper",
+            "other",
+            "diamonds",
+            "gold",
+            "textiles",
+            "total"
+          ]
+        },
+        {
+          "release": "2019-02",
+          "rows": 38,
+          "failing": 8,
+          "columns": [
+            "copper",
+            "diamonds",
+            "gold",
+            "hides_skins",
+            "iron_steel",
+            "machinery",
+            "meat",
+            "plastics",
+            "salt_soda_ash",
+            "textiles",
+            "vehicles",
+            "other",
+            "total"
+          ]
+        },
+        {
+          "release": "2024-02",
+          "rows": 26,
+          "failing": 16,
+          "columns": [
+            "coal",
+            "copper",
+            "diamonds",
+            "gold",
+            "iron_steel",
+            "live_cattle",
+            "machinery",
+            "meat",
+            "plastics",
+            "salt_soda_ash",
+            "textiles",
+            "vehicles",
+            "other",
+            "total"
+          ]
+        },
+        {
+          "release": "2026-02",
+          "rows": 14,
+          "failing": 3,
+          "columns": [
+            "coal",
+            "copper",
+            "diamonds",
+            "iron_steel",
+            "live_cattle",
+            "machinery",
+            "meat",
+            "plastics",
+            "salt_soda_ash",
+            "textiles",
+            "vehicles",
+            "other",
+            "total"
+          ]
+        },
+        {
+          "release": "2026-06",
+          "rows": 18,
+          "failing": 16,
+          "columns": [
+            "coal",
+            "copper",
+            "diamonds",
+            "iron_steel",
+            "live_cattle",
+            "machinery",
+            "meat",
+            "plastics",
+            "salt_soda_ash",
+            "textiles",
+            "vehicles",
+            "other",
+            "total"
+          ]
+        }
+      ],
+      "rows_checked": 3213,
+      "failures": 37,
+      "problems": [
+        {
+          "table": "2.2",
+          "row": "2014-05",
+          "identity": "groups add up to the total",
+          "printed": 6011.3,
+          "from_parts": 6010.9,
+          "releases": 9,
+          "first_release": "2016-06",
+          "last_release": "2017-04"
+        },
+        {
+          "table": "2.2",
+          "row": "2019-02",
+          "identity": "diamonds equal Table 2.3 diamond exports",
+          "printed": 3052.5,
+          "from_parts": 3051.4,
+          "releases": 1,
+          "first_release": "2021-09",
+          "last_release": "2021-09"
+        },
+        {
+          "table": "2.2",
+          "row": "2019-05",
+          "identity": "diamonds equal Table 2.3 diamond exports",
+          "printed": 5554.2,
+          "from_parts": 5553.9,
+          "releases": 1,
+          "first_release": "2021-09",
+          "last_release": "2021-09"
+        },
+        {
+          "table": "2.2",
+          "row": "2019-07",
+          "identity": "diamonds equal Table 2.3 diamond exports",
+          "printed": 2253.2,
+          "from_parts": 2252.9,
+          "releases": 1,
+          "first_release": "2021-09",
+          "last_release": "2021-09"
+        },
+        {
+          "table": "2.2",
+          "row": "2019-11",
+          "identity": "diamonds equal Table 2.3 diamond exports",
+          "printed": 4330.3,
+          "from_parts": 4330.0,
+          "releases": 1,
+          "first_release": "2021-09",
+          "last_release": "2021-09"
+        },
+        {
+          "table": "2.2",
+          "row": "2020-02",
+          "identity": "diamonds equal Table 2.3 diamond exports",
+          "printed": 2914.7,
+          "from_parts": 2912.9,
+          "releases": 1,
+          "first_release": "2021-09",
+          "last_release": "2021-09"
+        },
+        {
+          "table": "2.2",
+          "row": "2021-07",
+          "identity": "total equals Table 1.0 total exports",
+          "printed": 7822.7,
+          "from_parts": 7822.0,
+          "releases": 1,
+          "first_release": "2021-12",
+          "last_release": "2021-12"
+        },
+        {
+          "table": "2.2",
+          "row": "2021-09",
+          "identity": "total equals Table 1.0 total exports",
+          "printed": 6389.8,
+          "from_parts": 6389.6,
+          "releases": 1,
+          "first_release": "2021-12",
+          "last_release": "2021-12"
+        },
+        {
+          "table": "2.2",
+          "row": "2021-10",
+          "identity": "total equals Table 1.0 total exports",
+          "printed": 5015.5,
+          "from_parts": 5013.8,
+          "releases": 1,
+          "first_release": "2021-12",
+          "last_release": "2021-12"
+        },
+        {
+          "table": "2.2",
+          "row": "2021-11",
+          "identity": "total equals Table 1.0 total exports",
+          "printed": 6684.6,
+          "from_parts": 5915.0,
+          "releases": 1,
+          "first_release": "2021-12",
+          "last_release": "2021-12"
+        },
+        {
+          "table": "2.2",
+          "row": "2021-01",
+          "identity": "diamonds equal Table 2.3 diamond exports",
+          "printed": 8205.5,
+          "from_parts": 7648.2,
+          "releases": 2,
+          "first_release": "2022-04",
+          "last_release": "2022-05"
+        },
+        {
+          "table": "2.2",
+          "row": "2021-02",
+          "identity": "diamonds equal Table 2.3 diamond exports",
+          "printed": 5991.9,
+          "from_parts": 8024.3,
+          "releases": 2,
+          "first_release": "2022-04",
+          "last_release": "2022-05"
+        },
+        {
+          "table": "2.2",
+          "row": "2021-03",
+          "identity": "diamonds equal Table 2.3 diamond exports",
+          "printed": 8455.6,
+          "from_parts": 7525.8,
+          "releases": 2,
+          "first_release": "2022-04",
+          "last_release": "2022-05"
+        },
+        {
+          "table": "2.2",
+          "row": "2021-04",
+          "identity": "diamonds equal Table 2.3 diamond exports",
+          "printed": 4471.4,
+          "from_parts": 5523.4,
+          "releases": 2,
+          "first_release": "2022-04",
+          "last_release": "2022-05"
+        },
+        {
+          "table": "2.2",
+          "row": "2021-05",
+          "identity": "diamonds equal Table 2.3 diamond exports",
+          "printed": 4280.0,
+          "from_parts": 7765.4,
+          "releases": 1,
+          "first_release": "2022-05",
+          "last_release": "2022-05"
+        },
+        {
+          "table": "2.2",
+          "row": "2021-01",
+          "identity": "total equals Table 1.0 total exports",
+          "printed": 8689.4,
+          "from_parts": 8689.6,
+          "releases": 1,
+          "first_release": "2023-10",
+          "last_release": "2023-10"
+        },
+        {
+          "table": "2.2",
+          "row": "2021-02",
+          "identity": "total equals Table 1.0 total exports",
+          "printed": 6449.1,
+          "from_parts": 6449.4,
+          "releases": 1,
+          "first_release": "2023-10",
+          "last_release": "2023-10"
+        },
+        {
+          "table": "2.2",
+          "row": "2023-04",
+          "identity": "total equals Table 1.0 total exports",
+          "printed": 6633.0,
+          "from_parts": 6633.4,
+          "releases": 1,
+          "first_release": "2023-10",
+          "last_release": "2023-10"
+        },
+        {
+          "table": "2.2",
+          "row": "2023-06",
+          "identity": "total equals Table 1.0 total exports",
+          "printed": 7590.5,
+          "from_parts": 7592.7,
+          "releases": 1,
+          "first_release": "2023-10",
+          "last_release": "2023-10"
+        },
+        {
+          "table": "2.2",
+          "row": "2023-07",
+          "identity": "total equals Table 1.0 total exports",
+          "printed": 7686.5,
+          "from_parts": 7965.1,
+          "releases": 1,
+          "first_release": "2023-10",
+          "last_release": "2023-10"
+        },
+        {
+          "table": "2.2",
+          "row": "2023-07",
+          "identity": "diamonds equal Table 2.3 diamond exports",
+          "printed": 6294.3,
+          "from_parts": 6572.8,
+          "releases": 1,
+          "first_release": "2023-10",
+          "last_release": "2023-10"
+        },
+        {
+          "table": "2.2",
+          "row": "2023-08",
+          "identity": "total equals Table 1.0 total exports",
+          "printed": 6634.7,
+          "from_parts": 7680.1,
+          "releases": 1,
+          "first_release": "2023-10",
+          "last_release": "2023-10"
+        },
+        {
+          "table": "2.2",
+          "row": "2023-08",
+          "identity": "diamonds equal Table 2.3 diamond exports",
+          "printed": 5203.7,
+          "from_parts": 6192.6,
+          "releases": 1,
+          "first_release": "2023-10",
+          "last_release": "2023-10"
+        },
+        {
+          "table": "2.2",
+          "row": "2025-09",
+          "identity": "diamonds equal Table 2.3 diamond exports",
+          "printed": 3583.4,
+          "from_parts": 3582.4,
+          "releases": 1,
+          "first_release": "2026-01",
+          "last_release": "2026-01"
+        },
+        {
+          "table": "2.2",
+          "row": "2025-12",
+          "identity": "diamonds equal Table 2.3 diamond exports",
+          "printed": 3054.8,
+          "from_parts": 3013.9,
+          "releases": 1,
+          "first_release": "2026-01",
+          "last_release": "2026-01"
+        }
+      ],
+      "partner_months": 90,
+      "partner_months_from_shares": [
+        "2024-05",
+        "2024-06",
+        "2024-08",
+        "2024-09",
+        "2024-10",
+        "2024-11",
+        "2024-12",
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-05",
+        "2025-07",
+        "2025-09",
+        "2025-12",
+        "2026-01",
+        "2026-03",
+        "2026-04",
+        "2026-05",
+        "2026-07",
+        "2026-08"
+      ],
+      "partner_months_rejected": [
+        {
+          "release": "2016-12",
+          "total_row": null,
+          "table_1_total": 5151.6
+        },
+        {
+          "release": "2022-03",
+          "total_row": 8801.2,
+          "table_1_total": 8385.5
+        },
+        {
+          "release": "2023-07",
+          "total_row": 7587.0,
+          "table_1_total": 7612.0
+        },
+        {
+          "release": "2023-11",
+          "total_row": null,
+          "table_1_total": 2929.8
+        },
+        {
+          "release": "2023-12",
+          "total_row": null,
+          "table_1_total": 4623.3
+        }
+      ]
+    }
+  }
+}

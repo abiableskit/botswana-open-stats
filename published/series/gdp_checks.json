@@ -1,0 +1,108 @@
+{
+  "units": "million pula at constant prices",
+  "releases_found": 49,
+  "uploads_found": 52,
+  "releases_parsed": 46,
+  "not_parsed": [
+    {
+      "link_period": "2013-Q4",
+      "url": "https://www.statsbots.org.bw/sites/default/files/publications/GDP%20Q4%202013_.pdf",
+      "downloaded": true,
+      "reason": "Table 3 not read"
+    },
+    {
+      "link_period": "2014-Q1",
+      "url": "https://www.statsbots.org.bw/sites/default/files/publications/GDP%20%20Q1%202014.pdf",
+      "downloaded": true,
+      "reason": "Table 3 not read"
+    },
+    {
+      "link_period": "2014-Q1",
+      "url": "https://www.statsbots.org.bw/sites/default/files/publications/GDP%204%20Revised_JULY%202014.pdf",
+      "downloaded": true,
+      "reason": "Table 3 not read"
+    }
+  ],
+  "release_quarter_differs_from_link": [
+    {
+      "link_period": "2014-Q4",
+      "table_ends": "2015-Q4",
+      "url": "https://www.statsbots.org.bw/sites/default/files/publications/GDP%20Q4_2015.pdf"
+    },
+    {
+      "link_period": "2022-Q1",
+      "table_ends": "2021-Q4",
+      "url": "https://www.statsbots.org.bw/sites/default/files/publications/Gross%20Domestic%20Product%20%20Q1%202022.pdf"
+    },
+    {
+      "link_period": "2022-Q2",
+      "table_ends": "2021-Q4",
+      "url": "https://www.statsbots.org.bw/sites/default/files/publications/Gross%20Domestic%20Product%20Q2%202022.pdf"
+    }
+  ],
+  "bases": {
+    "2006": 26,
+    "2016": 20
+  },
+  "first_quarter": "2004-Q1",
+  "last_quarter": "2026-Q2",
+  "observations": 9543,
+  "download": {
+    "offline": true
+  },
+  "checks": {
+    "quarters_add_up_to_year": {
+      "checked": 1866,
+      "failures": 6,
+      "problems": [
+        {
+          "release": "2020-Q4",
+          "year": "2019",
+          "measure": "gdp",
+          "printed": 99455.9,
+          "sum_of_quarters": 99454.1
+        },
+        {
+          "release": "2024-Q1",
+          "year": "2014",
+          "measure": "gdp",
+          "printed": 161188.6,
+          "sum_of_quarters": 161191.9
+        },
+        {
+          "release": "2024-Q1",
+          "year": "2015",
+          "measure": "gdp",
+          "printed": 153368.8,
+          "sum_of_quarters": 153372.6
+        },
+        {
+          "release": "2024-Q1",
+          "year": "2017",
+          "measure": "gdp",
+          "printed": 171182.9,
+          "sum_of_quarters": 171180.7
+        },
+        {
+          "release": "2024-Q1",
+          "year": "2019",
+          "measure": "gdp",
+          "printed": 183760.5,
+          "sum_of_quarters": 183761.7
+        },
+        {
+          "release": "2024-Q1",
+          "year": "2020",
+          "measure": "gdp",
+          "printed": 167720.3,
+          "sum_of_quarters": 167725.9
+        }
+      ]
+    },
+    "agreement_between_releases": {
+      "values_published_more_than_once": 444,
+      "revised": 300,
+      "gdp_median_abs_revision_pct": 0.19
+    }
+  }
+}
