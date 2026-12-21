@@ -2390,3 +2390,27 @@
 "2026-09","USA",56.9,false
 "2026-09","Rest of the World",23.4,true
 "2026-09","Total",4745.9,true
+"2026-10","South Africa",475.3,false
+"2026-10","Namibia",152.3,false
+"2026-10","Eswatini",0,false
+"2026-10","Lesotho",0,false
+"2026-10","SACU",632.2,true
+"2026-10","Zimbabwe",147.7,false
+"2026-10","Other SADC",69.2,true
+"2026-10","SADC",844.5,true
+"2026-10","Other Africa",0,true
+"2026-10","Africa",844.5,true
+"2026-10","China",770.7,false
+"2026-10","UAE",659.9,false
+"2026-10","India",558.4,false
+"2026-10","Israel",115.4,false
+"2026-10","Other Asia",73.8,true
+"2026-10","Asia",2178.2,true
+"2026-10","Belgium",507.6,false
+"2026-10","Other EU",0,true
+"2026-10","EU",507.6,true
+"2026-10","Australia",489.2,false
+"2026-10","USA",484.6,false
+"2026-10","Anguilla",96.9,false
+"2026-10","Rest of the World",13.8,true
+"2026-10","Total",4614.8,true

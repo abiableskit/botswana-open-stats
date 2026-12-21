@@ -1986,5 +1986,33 @@
   "should_be": -7634.7,
   "difference": -14537.1,
   "evidence": "the sum of the months it covers, in the same table"
+ },
+ {
+  "series": "Trade",
+  "publication": "International Merchandise Trade Statistics monthly digest",
+  "first_release": "2026-10",
+  "last_release": "2026-10",
+  "releases": 1,
+  "table": "Table 2.2",
+  "period": "2025-10",
+  "what": "total equals Table 1.0 total exports",
+  "printed": 18200.6,
+  "should_be": 4345.7,
+  "difference": 13854.9,
+  "evidence": "other tables in the same digest"
+ },
+ {
+  "series": "Trade",
+  "publication": "International Merchandise Trade Statistics monthly digest",
+  "first_release": "2026-10",
+  "last_release": "2026-10",
+  "releases": 1,
+  "table": "Table 2.2",
+  "period": "2025-10",
+  "what": "diamonds equal Table 2.3 diamond exports",
+  "printed": 13259.8,
+  "should_be": 2394.0,
+  "difference": 10865.8,
+  "evidence": "other tables in the same digest"
  }
 ]

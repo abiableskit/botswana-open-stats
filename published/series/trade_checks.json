@@ -1,8 +1,8 @@
 {
   "units": "million pula (BWP); imports CIF, exports FOB",
-  "releases_found": 110,
-  "uploads_found": 111,
-  "releases_parsed": 110,
+  "releases_found": 111,
+  "uploads_found": 112,
+  "releases_parsed": 111,
   "not_parsed": [],
   "release_month_differs_from_link": [],
   "superseded_uploads": [
@@ -160,17 +160,17 @@
     }
   ],
   "first_month": "2012-01",
-  "last_month": "2026-09",
+  "last_month": "2026-10",
   "diamonds_from": "2012-01",
-  "observations": 37442,
+  "observations": 37681,
   "download": {
-    "new_versions": 0,
+    "new_versions": 1,
     "unchanged": 111,
     "failed": 0
   },
   "checks": {
     "row_identities": {
-      "rows": 9422,
+      "rows": 9481,
       "failures": 31,
       "problems": [
         {
@@ -456,7 +456,7 @@
       ]
     },
     "subtotals": {
-      "checked": 2646,
+      "checked": 2660,
       "failures": 14,
       "problems": [
         {
@@ -832,24 +832,24 @@
       ]
     },
     "agreement_between_releases": {
-      "values_published_more_than_once": 1936,
-      "revised": 1430,
+      "values_published_more_than_once": 1947,
+      "revised": 1440,
       "revision_summary": {
         "imports_cif": {
-          "months": 176,
-          "revised_after_first_print": 164,
-          "median_revision_pct": 1.71,
+          "months": 177,
+          "revised_after_first_print": 165,
+          "median_revision_pct": 1.73,
           "median_abs_revision_pct": 2.13,
           "largest_revision_pct": -29.56,
-          "median_months_to_settle": 24.0
+          "median_months_to_settle": 24
         },
         "total_exports": {
-          "months": 176,
-          "revised_after_first_print": 158,
-          "median_revision_pct": 1.14,
-          "median_abs_revision_pct": 1.14,
+          "months": 177,
+          "revised_after_first_print": 159,
+          "median_revision_pct": 1.19,
+          "median_abs_revision_pct": 1.19,
           "largest_revision_pct": 1064.71,
-          "median_months_to_settle": 20.0
+          "median_months_to_settle": 20
         }
       },
       "largest_revisions": [
@@ -867,7 +867,8 @@
             "2026-06": 8822.7,
             "2026-07": 8822.7,
             "2026-08": 8822.7,
-            "2026-09": 8824.0
+            "2026-09": 8824.0,
+            "2026-10": 8824.0
           }
         },
         {
@@ -884,7 +885,8 @@
             "2026-06": 8826.8,
             "2026-07": 8826.8,
             "2026-08": 8826.8,
-            "2026-09": 8828.1
+            "2026-09": 8828.1,
+            "2026-10": 8828.1
           }
         },
         {
@@ -901,7 +903,8 @@
             "2026-06": 7188.7,
             "2026-07": 7188.7,
             "2026-08": 7188.7,
-            "2026-09": 7188.7
+            "2026-09": 7188.7,
+            "2026-10": 7188.7
           }
         },
         {
@@ -918,7 +921,8 @@
             "2026-06": 1252.61,
             "2026-07": 1252.6,
             "2026-08": 1252.5,
-            "2026-09": 1253.8
+            "2026-09": 1253.8,
+            "2026-10": 1253.5
           }
         },
         {
@@ -1153,8 +1157,8 @@
       ]
     },
     "pdf_vs_same_release_excel": {
-      "workbooks": 29,
-      "compared": 7496,
+      "workbooks": 30,
+      "compared": 7714,
       "mismatches": 8,
       "mislinked": [],
       "by_workbook": {
@@ -1333,6 +1337,10 @@
         "2026-09": {
           "compared": 210,
           "mismatches": 0
+        },
+        "2026-10": {
+          "compared": 218,
+          "mismatches": 0
         }
       },
       "notes": [
@@ -1345,13 +1353,13 @@
       ]
     },
     "series_vs_newest_excel": {
-      "compared": 210,
+      "compared": 220,
       "mismatches": 0,
       "examples": [],
-      "workbook": "2026-09"
+      "workbook": "2026-10"
     },
     "exports_by_group": {
-      "digests_read": 102,
+      "digests_read": 103,
       "not_read": [
         {
           "release": "2023-01",
@@ -1469,8 +1477,8 @@
           ]
         }
       ],
-      "rows_checked": 3213,
-      "failures": 37,
+      "rows_checked": 3235,
+      "failures": 39,
       "problems": [
         {
           "table": "2.2",
@@ -1721,9 +1729,29 @@
           "releases": 1,
           "first_release": "2026-01",
           "last_release": "2026-01"
+        },
+        {
+          "table": "2.2",
+          "row": "2025-10",
+          "identity": "total equals Table 1.0 total exports",
+          "printed": 18200.6,
+          "from_parts": 4345.7,
+          "releases": 1,
+          "first_release": "2026-10",
+          "last_release": "2026-10"
+        },
+        {
+          "table": "2.2",
+          "row": "2025-10",
+          "identity": "diamonds equal Table 2.3 diamond exports",
+          "printed": 13259.8,
+          "from_parts": 2394.0,
+          "releases": 1,
+          "first_release": "2026-10",
+          "last_release": "2026-10"
         }
       ],
-      "partner_months": 90,
+      "partner_months": 91,
       "partner_months_from_shares": [
         "2024-05",
         "2024-06",
@@ -1744,7 +1772,8 @@
         "2026-04",
         "2026-05",
         "2026-07",
-        "2026-08"
+        "2026-08",
+        "2026-10"
       ],
       "partner_months_rejected": [
         {

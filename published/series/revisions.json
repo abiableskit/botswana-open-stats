@@ -1,43 +1,43 @@
 {
   "trade.total_exports": {
     "unit": "pct",
-    "months": 89,
-    "first_print_median_abs_gap": 1.986,
-    "first_print_p90_abs_gap": 17.457,
-    "first_print_within_1": 0.337,
+    "months": 90,
+    "first_print_median_abs_gap": 1.994,
+    "first_print_p90_abs_gap": 20.303,
+    "first_print_within_1": 0.333,
     "after_12_months_median_abs_gap": 0.016,
     "months_until_9_in_10_within_1": 9
   },
   "trade.imports_cif": {
     "unit": "pct",
-    "months": 89,
-    "first_print_median_abs_gap": 2.432,
+    "months": 90,
+    "first_print_median_abs_gap": 2.442,
     "first_print_p90_abs_gap": 11.461,
-    "first_print_within_1": 0.225,
-    "after_12_months_median_abs_gap": 0.013,
-    "months_until_9_in_10_within_1": 9
+    "first_print_within_1": 0.222,
+    "after_12_months_median_abs_gap": 0.014,
+    "months_until_9_in_10_within_1": 8
   },
   "trade.diamond_exports": {
     "unit": "pct",
-    "months": 88,
-    "first_print_median_abs_gap": 1.579,
-    "first_print_p90_abs_gap": 19.275,
-    "first_print_within_1": 0.466,
+    "months": 89,
+    "first_print_median_abs_gap": 1.617,
+    "first_print_p90_abs_gap": 21.729,
+    "first_print_within_1": 0.461,
     "after_12_months_median_abs_gap": 0.0,
     "months_until_9_in_10_within_1": 9
   },
   "trade.non_diamond_exports": {
     "unit": "pct",
-    "months": 88,
-    "first_print_median_abs_gap": 5.151,
+    "months": 89,
+    "first_print_median_abs_gap": 5.149,
     "first_print_p90_abs_gap": 16.188,
-    "first_print_within_1": 0.08,
-    "after_12_months_median_abs_gap": 0.133,
+    "first_print_within_1": 0.079,
+    "after_12_months_median_abs_gap": 0.131,
     "months_until_9_in_10_within_1": 23
   },
   "cpi.all_items": {
     "unit": "points",
-    "months": 144,
+    "months": 145,
     "first_print_median_abs_gap": 0.0,
     "first_print_p90_abs_gap": 0.0,
     "first_print_within_1": 1.0,

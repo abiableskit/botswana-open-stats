@@ -1,8 +1,8 @@
 {
   "units": "million pula at constant prices",
-  "releases_found": 49,
-  "uploads_found": 52,
-  "releases_parsed": 46,
+  "releases_found": 50,
+  "uploads_found": 54,
+  "releases_parsed": 47,
   "not_parsed": [
     {
       "link_period": "2013-Q4",
@@ -42,19 +42,19 @@
   ],
   "bases": {
     "2006": 26,
-    "2016": 20
+    "2016": 21
   },
   "first_quarter": "2004-Q1",
-  "last_quarter": "2026-Q2",
-  "observations": 9543,
+  "last_quarter": "2026-Q3",
+  "observations": 9747,
   "download": {
-    "new_versions": 0,
+    "new_versions": 2,
     "unchanged": 52,
     "failed": 0
   },
   "checks": {
     "quarters_add_up_to_year": {
-      "checked": 1866,
+      "checked": 1905,
       "failures": 6,
       "problems": [
         {
@@ -102,9 +102,9 @@
       ]
     },
     "agreement_between_releases": {
-      "values_published_more_than_once": 444,
-      "revised": 300,
-      "gdp_median_abs_revision_pct": 0.19
+      "values_published_more_than_once": 447,
+      "revised": 311,
+      "gdp_median_abs_revision_pct": 0.22
     }
   }
 }
