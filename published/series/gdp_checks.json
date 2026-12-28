@@ -48,8 +48,8 @@
   "last_quarter": "2026-Q3",
   "observations": 9747,
   "download": {
-    "new_versions": 2,
-    "unchanged": 52,
+    "new_versions": 0,
+    "unchanged": 54,
     "failed": 0
   },
   "checks": {

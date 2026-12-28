@@ -164,8 +164,8 @@
   "diamonds_from": "2012-01",
   "observations": 37681,
   "download": {
-    "new_versions": 1,
-    "unchanged": 111,
+    "new_versions": 0,
+    "unchanged": 112,
     "failed": 0
   },
   "checks": {
