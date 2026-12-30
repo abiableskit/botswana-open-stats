@@ -89,3 +89,16 @@ def test_run_writes_live_nowcast(tmp_path):
     assert live["likely_low"] <= live["nowcast"] <= live["likely_high"]
     saved = json.loads((tmp_path / "nowcast.json").read_text())
     assert saved["backtest"] and saved["all_quarters"]["quarters"] == len(saved["backtest"])
+
+
+def test_no_live_nowcast_when_gdp_has_caught_up(tmp_path):
+    """A past quarter with no first print is a gap in the record, not a quarter waiting for its release."""
+    g, t = _synthetic(live=False)
+    g = [r for r in g if r["release"] != "2022-Q2"]
+    for name, rows in (("gdp_all_vintages.csv", g), ("trade_all_vintages.csv", t)):
+        with open(tmp_path / name, "w", newline="") as f:
+            w = csv.DictWriter(f, fieldnames=list(rows[0]))
+            w.writeheader()
+            w.writerows(rows)
+    assert nc.run(tmp_path)["live"] is None
+    assert json.loads((tmp_path / "nowcast.json").read_text())["live"] is None

@@ -46,27 +46,7 @@
     ],
     "nowcast_closer": 13
   },
-  "live": {
-    "quarter": "2022-Q2",
-    "nowcast": 9.11,
-    "likely_low": -0.8,
-    "likely_high": 19.0,
-    "band_from": "80% of back-test errors were smaller",
-    "indicators": {
-      "diamond_exports": 47.0,
-      "non_diamond_exports": 76.8,
-      "imports_cif": 6.9
-    },
-    "coefficients": {
-      "intercept": 1.049,
-      "diamond_exports": 0.068,
-      "non_diamond_exports": 0.06,
-      "imports_cif": 0.031
-    },
-    "last_published_quarter": "2026-Q3",
-    "last_published_growth": -1.32,
-    "train_quarters": 35
-  },
+  "live": null,
   "backtest": [
     {
       "quarter": "2020-Q3",

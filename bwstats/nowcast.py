@@ -164,8 +164,11 @@ def run(series_dir: Path) -> dict:
     covid = {"2020-Q2", "2020-Q3", "2021-Q2"}
     calm = [r for r in rows if r["quarter"] not in covid]
 
-    # The live nowcast: the newest quarter with trade data but no GDP release yet.
-    open_q = sorted(q for q in feats if q not in first)
+    # The live nowcast: the newest quarter with trade data but no GDP release yet. Only quarters after the
+    # last published one count: 2022-Q1 and Q2 have no first print (their links hold another release), so
+    # they would otherwise look open for ever. When GDP has caught up with the digests, live is None.
+    last_gdp = max(first, default="")
+    open_q = sorted(q for q in feats if q > last_gdp)
     live = None
     if open_q:
         q = open_q[-1]
@@ -174,7 +177,6 @@ def run(series_dir: Path) -> dict:
         resid = [first[p] - predict(beta, [feats[p][f] for f in FEATURES]) for p in train]
         errs = sorted(abs(r["actual_first"] - r["nowcast"]) for r in rows) or sorted(abs(e) for e in resid)
         band = errs[int(0.8 * (len(errs) - 1))]
-        last_gdp = max(first, key=lambda p: (int(p[:4]), int(p[-1])))
         live = {"quarter": q, "nowcast": round(predict(beta, [feats[q][f] for f in FEATURES]), 2),
                 "likely_low": None, "likely_high": None, "band_from": "80% of back-test errors were smaller",
                 "indicators": {f: round(feats[q][f], 1) for f in FEATURES},

@@ -82,7 +82,7 @@ table from the newest workbook, and checks the result five independent ways:
 3. **The agency's spreadsheets**: since mid-2024 Statistics Botswana also publishes Excel tables. Each release's PDF values
    must be correct roundings of its own workbook, and the final series must match the newest workbook.
 4. **Groups add up to the headline**: since the December 2018 base, the all-items index must equal the weighted average
-   of the twelve group indices (94 months, largest gap under 0.001 index points).
+   of the twelve group indices (95 months, largest gap under 0.001 index points).
 5. **Contributions add up to inflation**: each group's contribution (weight × change in its index ÷ all-items index a
    year earlier) is recomputed and must sum to the PDF inflation rate; the agency's own contribution table is compared
    group by group.
@@ -109,8 +109,8 @@ python -m bwstats trade --offline  # re-parse digests already downloaded (no net
 ```
 
 The second series-specific parser reads Statistics Botswana's monthly *International Merchandise Trade Statistics*
-digests: 110 monthly releases from June 2016 to September 2026. Each one restates between 13 months and four and a half
-years, so the series runs from **January 2012 to September 2026** (177 months). Each digest gives two tables:
+digests: 111 monthly releases from June 2016 to October 2026. Each one restates between 13 months and four and a half
+years, so the series runs from **January 2012 to October 2026** (178 months). Each digest gives two tables:
 
 - **Table 1.0, total merchandise trade:** imports CIF and FOB, freight, insurance, domestic exports, re-exports,
   total exports and the trade balance, with quarter and year subtotals.
@@ -127,17 +127,17 @@ report.
 Trade figures are checked five ways:
 
 1. **Row identities.** Every printed row must satisfy CIF = FOB + freight + insurance, total exports = domestic
-   exports + re-exports, and balance = exports − imports, and each diamond total must equal its HS codes. 9,422 rows
+   exports + re-exports, and balance = exports − imports, and each diamond total must equal its HS codes. 9,481 rows
    were checked: 31 failures from 28 distinct problems, all in the agency's own printing. For example, the March 2017
    digest prints February's balance as 2,488.9 where exports minus imports is 2,472.6, and the February 2026 digest
    prints January 2026 diamond exports as 2,624.6 where its HS codes add up to 2,924.8.
-2. **Subtotals.** Every quarter row must equal its three months, and every year row its twelve. 2,646 were checked
+2. **Subtotals.** Every quarter row must equal its three months, and every year row its twelve. 2,660 were checked
    and 14 fail. These include the September 2026 digest's Q1 2026 row, which shows zero exports and freight (wrong in
    the PDF and the Excel alike); the 2021 and Q4 2021 rows of the December 2021 digest, which are about 230 million
    above their months; and an October 2023 "Total 2022" diamonds row that repeats Q4 2022.
-3. **Agreement across releases.** 1,936 values are published more than once, and 1,430 of them are revised at some
+3. **Agreement across releases.** 1,947 values are published more than once, and 1,440 of them are revised at some
    point. Trade data are revised routinely as late customs records arrive. The typical month's imports end up 2.1% away
-   from their first print, and exports 1.1%. Imports take a median of 24 months to stop changing, and exports 20
+   from their first print, and exports 1.2%. Imports take a median of 24 months to stop changing, and exports 20
    months. A few first prints are far off: May 2020 exports were first printed as 274.6 million and settled at
    3,198.3, and November 2025 exports rose from 3,861.3 to 8,826.8 as late diamond exports arrived. **First prints of
    recent months are provisional; use `trade_all_vintages` to see how far they usually move.**
@@ -145,21 +145,21 @@ Trade figures are checked five ways:
    to the new ones. Its old figures must match what the previous digest printed, and its new figures must match this
    digest's Table 1.0. 84 values were compared across 11 digests, and 2 mismatch: the June 2026 Table A prints the same
    balance (−2,307.9) for both April and May.
-5. **The agency's spreadsheets.** 29 workbooks (April 2024 onwards) were compared with their own PDFs: 7,496 values,
+5. **The agency's spreadsheets.** 30 workbooks (April 2024 onwards) were compared with their own PDFs: 7,714 values,
    8 mismatches. All 8 are diamond figures in the January and February 2026 digests, where the workbook is right and
    the PDF's diamonds table is wrong (the workbook values match the PDF's own HS codes). The final series matches the
-   newest workbook on all 210 values it covers.
+   newest workbook on all 220 values it covers.
 
 Outputs in `data/open/series/`:
 - `trade_monthly`: one value per month and measure, from the latest release that prints it.
-- `trade_all_vintages`: every value as each release printed it; 37,442 rows from 110 releases.
+- `trade_all_vintages`: every value as each release printed it; 37,681 rows from 111 releases.
 - `trade_checks.json`: the check report, with every problem found, the rebuilt cells and the dropped uploads.
 
 Each table has the columns `release, month, measure, value`. Measures: `imports_cif, imports_fob, freight, insurance,
 domestic_exports, re_exports, total_exports, trade_balance, diamond_imports, diamond_exports, non_diamond_exports`.
 
 What the data shows: diamonds were about 90% of exports from 2017 to 2021. They fell to 69% in 2024, and to 63% in
-January–September 2026. Non-diamond exports rose from 5.4 billion pula in 2019 to 20.5 billion in 2025, mostly copper.
+January–October 2026. Non-diamond exports rose from 5.4 billion pula in 2019 to 20.5 billion in 2025, mostly copper.
 Botswana has run a trade deficit in every year since 2023.
 
 ### Exports by commodity group and destination
@@ -187,7 +187,7 @@ python -m bwstats gdp --offline    # re-parse releases already downloaded
 ```
 
 The GDP parser reads Table 3 (value added by kind of economic activity at constant prices, million pula) from every
-quarterly release: 46 of 49 releases, first prints from 2014-Q2 to 2026-Q2, with history back to 2004. It keeps
+quarterly release: 47 of 50 releases, first prints from 2014-Q2 to 2026-Q3, with history back to 2004. It keeps
 agriculture, mining and GDP. Releases up to 2020-Q4 are at 2006 prices and later ones at 2016 prices; the price base is
 read from each table's title and stored with every value, and growth is only ever computed within one base.
 
@@ -195,10 +195,10 @@ The quarter a release covers is read from its table, not its link: one 2015 file
 linked as 2022-Q1 and 2022-Q2 actually hold the 2021-Q4 release, so those two quarters have no first print.
 
 Checks:
-1. **Quarters add up to the year** in the same table: 1,866 checked, 6 fail by 2–6 million pula (the 2020-Q4
+1. **Quarters add up to the year** in the same table: 1,905 checked, 6 fail by 2–6 million pula (the 2020-Q4
    release's 2019 GDP, and five years in the 2024-Q1 release). They are listed in `agency_errata`.
-2. **Agreement across releases** on the same base: 444 values are printed more than once and 300 of them are revised;
-   the typical GDP revision is 0.19%.
+2. **Agreement across releases** on the same base: 447 values are printed more than once and 311 of them are revised;
+   the typical GDP revision is 0.22%.
 
 Outputs: `gdp_quarterly` (latest value per period and measure, with its base), `gdp_all_vintages` (every value as each
 release printed it) and `gdp_checks.json`.
@@ -215,10 +215,13 @@ first printed (not as later revised), so it only uses what a reader had at the t
 looking at the results: ordinary least squares, refitted every quarter on all earlier quarters (at least 12), so every
 back-test error is out of sample. The baseline is "no change": the previous quarter's growth as first published.
 
-Result over 20 test quarters (2020-Q3 to 2026-Q2): a mean absolute error of 5.3 percentage points against 8.1 for "no
-change", and closer in 11 of 20 quarters. **The 95% bootstrap interval for the gain (−0.8 to 7.1 points) includes
+Result over 21 test quarters (2020-Q3 to 2026-Q3): a mean absolute error of 5.2 percentage points against 8.2 for "no
+change", and closer in 12 of 21 quarters. **The 95% bootstrap interval for the gain (−0.7 to 7.1 points) includes
 zero, so the test can't yet tell the nowcast from the baseline.** Leaving out the lockdown quarters gives 4.4 against
-6.0. Its inputs are values, not volumes, so diamond prices move them as well as output.
+6.2. Its inputs are values, not volumes, so diamond prices move them as well as output.
+
+`live` in `nowcast.json` is the estimate for the newest quarter still waiting for its GDP release. It is `null` when GDP
+has caught up with the digests, until the digest for the next quarter's last month comes out.
 
 ## How far first prints move
 
@@ -232,11 +235,11 @@ count, so recent months can't look settled just because they haven't had time to
 
 | Series | Months | Median gap at first print | First prints within 1% | Months until 9 in 10 are within 1% |
 |---|---|---|---|---|
-| Total exports | 89 | 2.0% | 34% | 9 |
-| Imports (CIF) | 89 | 2.4% | 23% | 9 |
-| Diamond exports | 88 | 1.6% | 47% | 9 |
-| Non-diamond exports | 88 | 5.2% | 8% | 23 |
-| CPI inflation rate | 144 | 0 points | 100% | 0 |
+| Total exports | 90 | 2.0% | 33% | 9 |
+| Imports (CIF) | 90 | 2.4% | 22% | 8 |
+| Diamond exports | 89 | 1.6% | 46% | 9 |
+| Non-diamond exports | 89 | 5.1% | 8% | 23 |
+| CPI inflation rate | 145 | 0 points | 100% | 0 |
 
 Inflation rates are never revised after publication; trade figures routinely are.
 
@@ -251,7 +254,7 @@ inflation rates the index doesn't support, rows that don't satisfy their identit
 their months or quarters, a revision table that disagrees with the digests it summarises, a PDF that disagrees with its
 own spreadsheet. Each entry has the release, table, period, the printed figure, what it should be and what it was
 checked against. Rounding is below the checks' tolerances and revisions aren't errors, so neither is listed. The
-current list has 142 entries (CPI 12, trade 124, GDP 6).
+current list has 144 entries (CPI 12, trade 126, GDP 6).
 
 ## Query it
 
