@@ -1,7 +1,7 @@
 name: neon-api
 
 # Loads published/series into Neon Postgres and deploys the API in api/ as a Neon Function.
-# Setup: repository variable NEON_PROJECT_ID and repository secret NEON_API_KEY.
+# Setup: repository secret NEON_API_KEY, a key limited to the project below.
 # Kept apart from refresh.yml, so a problem here can never block the data refresh.
 on:
   workflow_dispatch:            # load the data and deploy the API
@@ -17,7 +17,7 @@ concurrency: neon-api
 
 jobs:
   neon:
-    if: vars.NEON_PROJECT_ID != ''
+    if: github.repository == 'abiableskit/botswana-open-stats'  # not in forks
     runs-on: ubuntu-latest
     timeout-minutes: 20
     services:
@@ -28,7 +28,7 @@ jobs:
         ports: ["5432:5432"]
         options: --health-cmd pg_isready --health-interval 5s --health-timeout 5s --health-retries 10
     env:
-      NEON_PROJECT_ID: ${{ vars.NEON_PROJECT_ID }}
+      NEON_PROJECT_ID: young-band-98250770  # an identifier, not a secret
     defaults:
       run:
         working-directory: api

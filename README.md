@@ -64,8 +64,7 @@ uv run uvicorn main:app --reload      # then open http://127.0.0.1:8000/docs
 TEST_DATABASE_URL=postgresql://... uv run pytest   # works in its own temporary schema
 ```
 
-To put it on Neon, set the repository variable `NEON_PROJECT_ID` and the secret `NEON_API_KEY`, then run the `neon-api`
-workflow. It tests, loads the data and deploys. After each weekly refresh it reloads the data by itself.
+To put it on Neon, set the repository secret `NEON_API_KEY`, then run the `neon-api` workflow. It tests, loads the data and deploys. After each weekly refresh it reloads the data by itself.
 
 | Endpoint | Returns |
 |---|---|
