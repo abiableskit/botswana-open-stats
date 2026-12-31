@@ -1,12 +1,43 @@
+"""Needs a Postgres to test against: TEST_DATABASE_URL=... uv run pytest
+
+Uses its own schema (bwstats_test) and drops it afterwards. Skipped when the variable is not set, so
+the weekly data refresh never depends on the API.
+"""
 import csv
+import os
 
 import pytest
-from fastapi.testclient import TestClient
 
-from api import main
-from api.main import DATA, app
+TEST_URL = os.environ.get("TEST_DATABASE_URL")
+if not TEST_URL:
+    pytest.skip("TEST_DATABASE_URL is not set", allow_module_level=True)
+
+import psycopg
+from fastapi.testclient import TestClient
+from psycopg.conninfo import make_conninfo
+
+os.environ["DATABASE_URL"] = make_conninfo(TEST_URL, options="-csearch_path=bwstats_test")
+
+import load
+import main
+from load import DATA
+from main import app
 
 client = TestClient(app)
+
+
+@pytest.fixture(scope="module", autouse=True)
+def database():
+    with psycopg.connect(TEST_URL, autocommit=True) as con:
+        con.execute("DROP SCHEMA IF EXISTS bwstats_test CASCADE")
+        con.execute("CREATE SCHEMA bwstats_test")
+    with psycopg.connect(os.environ["DATABASE_URL"]) as con:
+        load.load(con)
+        load.load(con)  # a second load replaces the first
+    with client:
+        yield
+    with psycopg.connect(TEST_URL, autocommit=True) as con:
+        con.execute("DROP SCHEMA bwstats_test CASCADE")
 
 
 @pytest.fixture(autouse=True)
@@ -98,3 +129,25 @@ def test_every_data_response_credits_the_source(path):
     credit = get(path)["attribution"]
     assert credit["source"] == "Statistics Botswana"
     assert "own independent processing" in credit["notice"]
+
+
+def test_connection_is_read_only():
+    with pytest.raises(psycopg.errors.ReadOnlySqlTransaction):
+        main.rows("DELETE FROM errata")
+
+
+def test_failed_load_keeps_old_data(tmp_path):
+    before = get("/v1/series")
+    for f in DATA.glob("*.csv"):
+        text = f.read_text(encoding="utf-8")
+        (tmp_path / f.name).write_text(text.splitlines()[0] + "\n" if f.name.startswith("gdp") else text)
+    with psycopg.connect(os.environ["DATABASE_URL"]) as con, pytest.raises(SystemExit):
+        load.load(con, tmp_path)
+    assert get("/v1/series") == before
+
+
+def test_client_ip_header_uses_the_entry_the_proxy_added(monkeypatch):
+    monkeypatch.setattr(main, "RATE_LIMIT", 1)
+    monkeypatch.setattr(main, "CLIENT_IP_HEADER", "x-forwarded-for")
+    status = lambda v: client.get("/v1/errata", headers={"x-forwarded-for": v}).status_code
+    assert [status("1.1.1.1"), status("9.9.9.9, 1.1.1.1"), status("2.2.2.2")] == [200, 429, 200]

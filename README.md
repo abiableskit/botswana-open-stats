@@ -52,12 +52,20 @@ For exact package versions, install from `requirements-lock.txt`.
 
 ## API
 
-A small read-only API over `published/series`. It isn't hosted yet, so run it locally:
+A small read-only API over the published series, in [`api/`](api). It reads from Postgres and is built to run on
+[Neon](https://neon.com), as a Python function next to its database. It isn't live yet. To run it locally you need
+[uv](https://docs.astral.sh/uv/) and a Postgres database:
 
 ```bash
-pip install -r requirements.txt
-uvicorn api.main:app --reload     # then open http://127.0.0.1:8000/docs
+cd api
+export DATABASE_URL=postgresql://...
+uv run python load.py                 # replaces the contents of series, observations and errata
+uv run uvicorn main:app --reload      # then open http://127.0.0.1:8000/docs
+TEST_DATABASE_URL=postgresql://... uv run pytest   # works in its own temporary schema
 ```
+
+To put it on Neon, set the repository variable `NEON_PROJECT_ID` and the secret `NEON_API_KEY`, then run the `neon-api`
+workflow. It tests, loads the data and deploys. After each weekly refresh it reloads the data by itself.
 
 | Endpoint | Returns |
 |---|---|
@@ -70,8 +78,9 @@ uvicorn api.main:app --reload     # then open http://127.0.0.1:8000/docs
 `release` and `as_of` refer to the period a release reports on, not the day it was published. Where one release prints a
 period twice, `/revisions` shows both and the other endpoints use the first, as the pipeline does.
 
-Each IP address gets 60 requests a minute (`RATE_LIMIT` changes this). Counts are kept in memory, so run one process, and
-behind a proxy configure uvicorn to trust the proxy's client address, or all visitors share one limit.
+Each IP address gets 60 requests a minute (`RATE_LIMIT` changes this). The count is kept separately by each running copy of
+the function, so it's a brake on heavy use, not an exact cap. `CLIENT_IP_HEADER` names the header in which the host passes
+on the visitor's address; without it, visitors behind the host's proxy may share one limit.
 
 ## Quick start
 

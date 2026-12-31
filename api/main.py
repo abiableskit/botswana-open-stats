@@ -1,21 +1,25 @@
-"""Read-only API over published/series. Run: uvicorn api.main:app --reload"""
+"""Read-only API over the Postgres tables that load.py fills.
+
+    DATABASE_URL=... uv run uvicorn main:app --reload
+"""
 import math
 import os
 import time
-from pathlib import Path
+from contextlib import asynccontextmanager
 from typing import Annotated, Literal
 
-import duckdb
 from fastapi import FastAPI, HTTPException, Query, Request
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
-
-HERE = Path(__file__).resolve().parent
-DATA = Path(os.environ.get("BWSTATS_DATA", HERE.parent / "published" / "series"))
+from psycopg.rows import dict_row
+from psycopg_pool import ConnectionPool
 
 RATE_LIMIT = int(os.environ.get("RATE_LIMIT", 60))  # requests per client
 RATE_WINDOW = 60                                     # seconds
 MAX_CLIENTS = 10_000                                 # caps memory use
+# Header in which the host's proxy puts the visitor's address. Leave unset until you've confirmed
+# the host sets it: visitors can fake any other header.
+CLIENT_IP_HEADER = os.environ.get("CLIENT_IP_HEADER")
 
 # Both statements are required by https://www.statsbots.org.bw/terms-use
 ATTRIBUTION = {
@@ -27,58 +31,31 @@ ATTRIBUTION = {
                "Unofficial, and not endorsed by Statistics Botswana."),
 }
 
+Topic = Literal["cpi", "trade", "gdp"] | None
 Period = Annotated[str | None, Query(pattern=r"^\d{4}(-(0[1-9]|1[0-2])|-Q[1-4])?$")]
 
 
-def build(data: Path) -> duckdb.DuckDBPyConnection:
-    """Load the checked CSVs into an in-memory database."""
-    con = duckdb.connect()
-    con.execute((HERE / "schema.sql").read_text())
-
-    def csv(name):
-        path = str(data / name).replace("'", "''")
-        return f"read_csv('{path}', header=true, all_varchar=true)"
-
-    con.execute(f"""
-        CREATE TEMP TABLE raw AS
-        SELECT 'cpi' AS topic, measure || '.index' AS measure, 'index' AS unit,
-               'monthly' AS frequency, month AS period, release, base,
-               TRY_CAST("index" AS DOUBLE) AS value
-        FROM {csv('cpi_all_vintages.csv')}
-        UNION ALL
-        SELECT 'cpi', measure || '.inflation', '% on a year earlier',
-               'monthly', month, release, base, TRY_CAST(inflation AS DOUBLE)
-        FROM {csv('cpi_all_vintages.csv')}
-        UNION ALL
-        SELECT 'trade', measure, 'million pula', 'monthly', month, release, NULL,
-               TRY_CAST(value AS DOUBLE)
-        FROM {csv('trade_all_vintages.csv')}
-        UNION ALL
-        SELECT 'gdp',
-               measure || CASE WHEN period LIKE '%Q%' THEN '.quarterly' ELSE '.annual' END,
-               'million pula, constant prices',
-               CASE WHEN period LIKE '%Q%' THEN 'quarterly' ELSE 'annual' END,
-               period, release, base, TRY_CAST(value AS DOUBLE)
-        FROM {csv('gdp_all_vintages.csv')}
-    """)
-    con.execute("""INSERT INTO series
-        SELECT DISTINCT topic || '.' || measure, topic, measure, unit, frequency FROM raw""")
-    con.execute("""INSERT INTO observations
-        SELECT topic || '.' || measure, period, release, base, value,
-               row_number() OVER (PARTITION BY topic, measure, period, release ORDER BY rowid)
-        FROM raw WHERE value IS NOT NULL""")
-    con.execute(f"""INSERT INTO errata
-        SELECT lower(series), publication, first_release, last_release, "table",
-               period, what, printed, should_be, evidence
-        FROM {csv('agency_errata.csv')}""")
-    con.execute("DROP TABLE raw")
-    return con
+def configure(con):
+    con.read_only = True
 
 
-db = build(DATA)
-app = FastAPI(title="Botswana Open Stats API", version="0.1.0",
+# prepare_threshold=None: safe with Neon's pooled connection string.
+# Small pool: every running copy of the function opens its own.
+pool = ConnectionPool(os.environ["DATABASE_URL"], min_size=0, max_size=4, open=False, configure=configure,
+                      check=ConnectionPool.check_connection,
+                      kwargs={"row_factory": dict_row, "prepare_threshold": None})
+
+
+@asynccontextmanager
+async def lifespan(_):
+    pool.open()
+    yield
+    pool.close()
+
+
+app = FastAPI(title="Botswana Open Stats API", version="0.2.0", lifespan=lifespan,
               description=f"{ATTRIBUTION['notice']} Terms: {ATTRIBUTION['terms']}")
-hits: dict[str, tuple[int, int]] = {}  # client -> (window, requests); one process only
+hits: dict[str, tuple[int, int]] = {}  # client -> (window, requests); counted per running copy
 
 
 @app.middleware("http")
@@ -88,6 +65,8 @@ async def rate_limit(request: Request, call_next):
     now = time.time()
     window = int(now // RATE_WINDOW)
     client = request.client.host if request.client else "unknown"
+    if CLIENT_IP_HEADER and (forwarded := request.headers.get(CLIENT_IP_HEADER)):
+        client = forwarded.split(",")[-1].strip()  # the last entry is the one the proxy added
     seen, count = hits.get(client, (window, 0))
     count = count + 1 if seen == window else 1
     if client not in hits and len(hits) >= MAX_CLIENTS:
@@ -110,14 +89,13 @@ async def rate_limit(request: Request, call_next):
 app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["GET"])
 
 
-def rows(sql, params=()):
-    cur = db.cursor().execute(sql, params)
-    names = [c[0] for c in cur.description]
-    return [dict(zip(names, r)) for r in cur.fetchall()]
+def rows(sql, params=None):
+    with pool.connection() as con:
+        return con.execute(sql, params).fetchall()
 
 
 def get_series(series_id):
-    found = rows("SELECT * FROM series WHERE id = ?", [series_id])
+    found = rows("SELECT * FROM series WHERE id = %s", [series_id])
     if not found:
         raise HTTPException(404, f"Unknown series '{series_id}'. See /v1/series")
     return found[0]
@@ -131,11 +109,12 @@ def health():
 
 
 @app.get("/v1/series")
-def list_series(topic: Literal["cpi", "trade", "gdp"] | None = None):
+def list_series(topic: Topic = None):
     return {"attribution": ATTRIBUTION, "data": rows("""
         SELECT s.*, min(period) AS first_period, max(period) AS last_period
-        FROM series s JOIN observations ON id = series_id
-        WHERE ? IS NULL OR topic = ? GROUP BY ALL ORDER BY id""", [topic, topic])}
+        FROM series s JOIN observations ON s.id = series_id
+        WHERE %(topic)s::text IS NULL OR topic = %(topic)s
+        GROUP BY s.id ORDER BY s.id""", {"topic": topic})}
 
 
 @app.get("/v1/series/{series_id}")
@@ -145,14 +124,15 @@ def observations(series_id: str,
                  as_of: Period = None):
     """Latest values, or with as_of, the values as they stood at that release."""
     meta = get_series(series_id)
+    # '~' sorts after every character used in a period, so to=2020 includes all of 2020
     data = rows("""
-        SELECT period, value, base, release FROM observations
-        WHERE series_id = ?
-          AND (? IS NULL OR period >= ?)
-          AND (? IS NULL OR period <= ? || '~')
-          AND (? IS NULL OR release <= ? || '~')
-        QUALIFY row_number() OVER (PARTITION BY period ORDER BY release DESC, printing) = 1
-        ORDER BY period""", [series_id, start, start, end, end, as_of, as_of])
+        SELECT DISTINCT ON (period) period, value, base, release FROM observations
+        WHERE series_id = %(id)s
+          AND (%(start)s::text IS NULL OR period >= %(start)s)
+          AND (%(end)s::text IS NULL OR period <= %(end)s || '~')
+          AND (%(as_of)s::text IS NULL OR release <= %(as_of)s || '~')
+        ORDER BY period, release DESC, printing""",
+        {"id": series_id, "start": start, "end": end, "as_of": as_of})
     return {"attribution": ATTRIBUTION, "series": meta, "as_of": as_of, "count": len(data), "data": data}
 
 
@@ -161,13 +141,14 @@ def revisions(series_id: str, period: str):
     """Every value printed for one period, oldest release first."""
     meta = get_series(series_id)
     data = rows("""SELECT release, printing, base, value FROM observations
-        WHERE series_id = ? AND period = ? ORDER BY release, printing""", [series_id, period])
+        WHERE series_id = %s AND period = %s ORDER BY release, printing""", [series_id, period])
     if not data:
         raise HTTPException(404, f"No values for {period}")
     return {"attribution": ATTRIBUTION, "series": meta, "period": period, "data": data}
 
 
 @app.get("/v1/errata")
-def errata(topic: Literal["cpi", "trade", "gdp"] | None = None):
-    return {"attribution": ATTRIBUTION, "data": rows("""SELECT * FROM errata WHERE ? IS NULL OR topic = ?
-        ORDER BY topic, first_release, period""", [topic, topic])}
+def errata(topic: Topic = None):
+    return {"attribution": ATTRIBUTION, "data": rows("""
+        SELECT * FROM errata WHERE %(topic)s::text IS NULL OR topic = %(topic)s
+        ORDER BY topic, first_release, period""", {"topic": topic})}
