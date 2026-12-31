@@ -50,6 +50,29 @@ The workflow commits only when the tests and every series step have succeeded, s
 
 For exact package versions, install from `requirements-lock.txt`.
 
+## API
+
+A small read-only API over `published/series`. It isn't hosted yet, so run it locally:
+
+```bash
+pip install -r requirements.txt
+uvicorn api.main:app --reload     # then open http://127.0.0.1:8000/docs
+```
+
+| Endpoint | Returns |
+|---|---|
+| `/v1/series?topic=cpi` | the available series, with units and date ranges |
+| `/v1/series/{id}?from=2020&to=2026-06&as_of=2025-12` | latest values, or with `as_of`, the values as they stood at that release |
+| `/v1/series/{id}/revisions/{period}` | every value printed for one period |
+| `/v1/errata` | errors found in the agency's tables |
+| `/health` | the latest release loaded |
+
+`release` and `as_of` refer to the period a release reports on, not the day it was published. Where one release prints a
+period twice, `/revisions` shows both and the other endpoints use the first, as the pipeline does.
+
+Each IP address gets 60 requests a minute (`RATE_LIMIT` changes this). Counts are kept in memory, so run one process, and
+behind a proxy configure uvicorn to trust the proxy's client address, or all visitors share one limit.
+
 ## Quick start
 
 ```bash
