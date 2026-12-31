@@ -1,0 +1,62 @@
+name: neon-api
+
+# Loads published/series into Neon Postgres and deploys the API in api/ as a Neon Function.
+# Setup: repository secret NEON_API_KEY, a key limited to the project below.
+# Kept apart from refresh.yml, so a problem here can never block the data refresh.
+on:
+  workflow_dispatch:            # load the data and deploy the API
+  workflow_run:                 # after each weekly refresh: load the data only
+    workflows: [refresh-open-data]
+    types: [completed]
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency: neon-api
+
+jobs:
+  neon:
+    if: github.repository == 'abiableskit/botswana-open-stats'  # not in forks
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_PASSWORD: test
+        ports: ["5432:5432"]
+        options: --health-cmd pg_isready --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      NEON_PROJECT_ID: young-band-98250770  # an identifier, not a secret
+    defaults:
+      run:
+        working-directory: api
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - run: pip install uv && npm install -g neon@9.26.0
+      - name: Test against a throwaway Postgres
+        run: uv run pytest -q
+        env:
+          TEST_DATABASE_URL: postgresql://postgres:test@localhost:5432/postgres
+      - name: Load the series into Neon
+        run: |
+          DATABASE_URL="$(neon connection-string --project-id "$NEON_PROJECT_ID")"
+          echo "::add-mask::$DATABASE_URL"
+          export DATABASE_URL
+          uv run python load.py
+        env:
+          NEON_API_KEY: ${{ secrets.NEON_API_KEY }}
+      - name: Deploy the API
+        if: github.event_name == 'workflow_dispatch'
+        run: neon functions deploy bwstats --src . --runtime python314 --project-id "$NEON_PROJECT_ID"
+        env:
+          NEON_API_KEY: ${{ secrets.NEON_API_KEY }}

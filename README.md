@@ -50,6 +50,37 @@ The workflow commits only when the tests and every series step have succeeded, s
 
 For exact package versions, install from `requirements-lock.txt`.
 
+## API
+
+A small read-only API over the published series, in [`api/`](api). It reads from Postgres and is built to run on
+[Neon](https://neon.com), as a Python function next to its database. It isn't live yet. To run it locally you need
+[uv](https://docs.astral.sh/uv/) and a Postgres database:
+
+```bash
+cd api
+export DATABASE_URL=postgresql://...
+uv run python load.py                 # replaces the contents of series, observations and errata
+uv run uvicorn main:app --reload      # then open http://127.0.0.1:8000/docs
+TEST_DATABASE_URL=postgresql://... uv run pytest   # works in its own temporary schema
+```
+
+To put it on Neon, set the repository secret `NEON_API_KEY`, then run the `neon-api` workflow. It tests, loads the data and deploys. After each weekly refresh it reloads the data by itself.
+
+| Endpoint | Returns |
+|---|---|
+| `/v1/series?topic=cpi` | the available series, with units and date ranges |
+| `/v1/series/{id}?from=2020&to=2026-06&as_of=2025-12` | latest values, or with `as_of`, the values as they stood at that release |
+| `/v1/series/{id}/revisions/{period}` | every value printed for one period |
+| `/v1/errata` | errors found in the agency's tables |
+| `/health` | the latest release loaded |
+
+`release` and `as_of` refer to the period a release reports on, not the day it was published. Where one release prints a
+period twice, `/revisions` shows both and the other endpoints use the first, as the pipeline does.
+
+Each IP address gets 60 requests a minute (`RATE_LIMIT` changes this). The count is kept separately by each running copy of
+the function, so it's a brake on heavy use, not an exact cap. `CLIENT_IP_HEADER` names the header in which the host passes
+on the visitor's address; without it, visitors behind the host's proxy may share one limit.
+
 ## Quick start
 
 ```bash
